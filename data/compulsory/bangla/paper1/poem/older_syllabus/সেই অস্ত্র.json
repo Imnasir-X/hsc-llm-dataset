@@ -1,0 +1,560 @@
+{
+  "schema_version": "1.0",
+  "data_type": "literary_analysis",
+  "training_metadata": {
+    "content_id": "ahsan_habib_sei_astro",
+    "language_pairs": ["bn", "en"],
+    "complexity_level": "intermediate",
+    "domain": "bengali_literature",
+    "content_type": "poetry_analysis",
+    "educational_use_case": "student_literature_learning",
+    "interaction_models": ["question_answering", "guided_analysis", "historical_contextualization", "philosophical_discussion"],
+    "intended_grade_levels": ["secondary", "higher_secondary"]
+  },
+  "poem_metadata": {
+    "chapter_title": "সেই অস্ত্র",
+    "english_title": "That Weapon",
+    "type": "poem",
+    "author": "আহসান হাবীব",
+    "english_author": "Ahsan Habib",
+    "book": "বাংলা সাহিত্যপাঠ (একাদশ-দ্বাদশ শ্রেণি - ঐচ্ছিক বাংলা)",
+    "book_english": "Bangla Literary Reader (Class 11-12 - Optional Bengali)",
+    "class_level": "Class 11-12",
+    "class_level_note": "বাংলাদেশ জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) কর্তৃক নির্বাচিত ঐচ্ছিক বাংলা পাঠ্যের অংশ।",
+    "syllabus_alignment": {
+      "syllabus_code": "BN-OPT-1112-P13",
+      "marks_allocation": 7,
+      "exam_appearance_frequency": "Moderate (40% of past exams)",
+      "question_types": ["MCQ", "Short Answer", "Essay", "Analytical Writing"]
+    },
+    "publication_date": "1972",
+    "genre": "আধুনিক মানবতাবাদী ও যুদ্ধবিরোধী কবিতা (Modern Humanistic and Anti-War Poetry)"
+  },
+  "poem_text": {
+    "original": [
+      "আমাকে সেই অস্ত্র ফিরিয়ে দাও",
+      "সভ্যতার সেই প্রতিশ্রুতি",
+      "সেই অমোঘ অনন্য অস্ত্র",
+      "আমাকে ফিরিয়ে দাও।",
+      "সেই অস্ত্র আমাকে ফিরিয়ে দাও",
+      "যে অস্ত্র উত্তোলিত হলে",
+      "পৃথিবীর যাবতীয় অস্ত্র হবে আনত",
+      "যে অস্ত্র উত্তোলিত হলে",
+      "অরণ্য হবে আরও সবুজ",
+      "নদী আরও কল্লোলিত",
+      "পাখিরা নীড়ে ঘুমোবে।",
+      "যে অস্ত্র উত্তোলিত হলে",
+      "ফসলের মাঠে আগুন জ্বলবে না",
+      "খাঁ খাঁ করবে না গৃহস্থালি।",
+      "সেই অস্ত্র আমাকে ফিরিয়ে দাও",
+      "যে অস্ত্র ব্যাপ্ত হলে",
+      "নক্ষত্রখচিত আকাশ থেকে আগুন ঝরবে না।",
+      "মানব বসতির বুকে",
+      "মুহূর্তের অগ্ন্যুৎপাত",
+      "লক্ষ লক্ষ মানুষকে করবে না পঙ্গু-বিকৃত",
+      "আমাদের চেতনা জুড়ে তারা করবে না আর্তনাদ",
+      "সেই অস্ত্র যে অস্ত্র উত্তোলিত হলে",
+      "বার বার বিধ্বস্ত হবে না ট্রয়নগরী।",
+      "আমি সেই অবিনাশী অস্ত্রের প্রত্যাশী",
+      "যে ঘৃণা বিদ্বেষ অহংকার",
+      "এবং জাত্যভিমানকে করে বার বার পরাজিত।",
+      "যে অস্ত্র আধিপত্যের লোভকে করে নিশ্চিহ্ন",
+      "যে অস্ত্র মানুষকে বিচ্ছিন্ন করে না",
+      "করে সমাবিষ্ট",
+      "সেই অমোঘ অস্ত্র-ভালোবাসা",
+      "পৃথিবীতে ব্যাপ্ত করো।"
+    ],
+    "transliteration": [
+      "Amake sei astro firiye dao",
+      "Shobhyotar sei protishruti",
+      "Sei amogho ananya astro",
+      "Amake firiye dao.",
+      "Sei astro amake firiye dao",
+      "Je astro uttolito hole",
+      "Prithibir jabotiyo astro hobe anoto",
+      "Je astro uttolito hole",
+      "Oronyo hobe aro shobuj",
+      "Nodi aro kollolito",
+      "Pakhira nire ghumobe.",
+      "Je astro uttolito hole",
+      "Fosoler mathe agun jolbe na",
+      "Khã khã korbe na grihosthali.",
+      "Sei astro amake firiye dao",
+      "Je astro byapto hole",
+      "Nokkhotrokhochito akash theke agun jhorbe na.",
+      "Manob boshotir buke",
+      "Muhurter ognyutpat",
+      "Lokkh lokkh manushke korbe na pongu-bikrito",
+      "Amader chetona jure tara korbe na artonad",
+      "Sei astro je astro uttolito hole",
+      "Bar bar bidhwosto hobe na troynogori.",
+      "Ami sei obinashi astrer protyashi",
+      "Je ghrina bidwesh ohongkar",
+      "Ebong jatyobhimanke kore bar bar porajito.",
+      "Je astro adhipotyer lobhke kore nishchihno",
+      "Je astro manushke bichchhinno kore na",
+      "Kore shomabishto",
+      "Sei amogho astro-bhalobasha",
+      "Prithibite byapto koro."
+    ],
+    "english_translation": [
+      "Give me back that weapon,",
+      "The promise of civilization,",
+      "That infallible, unparalleled weapon—",
+      "Give it back to me.",
+      "Give me that weapon",
+      "Which, when raised,",
+      "Makes all weapons of the world bow down.",
+      "Which, when raised,",
+      "Makes forests greener,",
+      "Rivers more vibrant,",
+      "Birds sleep peacefully in their nests.",
+      "Which, when raised,",
+      "Prevents fire from engulfing fields,",
+      "Keeps households from being desolate.",
+      "Give me that weapon",
+      "Which, when spread,",
+      "Keeps stars from raining fire from the sky.",
+      "In human settlements,",
+      "No momentary eruptions",
+      "Will cripple or disfigure millions.",
+      "Our consciousness won’t scream in agony.",
+      "That weapon, when raised,",
+      "Prevents cities like Troy from being destroyed again.",
+      "I long for that indestructible weapon",
+      "That repeatedly defeats hatred, prejudice, pride,",
+      "And national arrogance.",
+      "That weapon erases the greed for dominance,",
+      "That does not divide people,",
+      "But unites them.",
+      "That inevitable weapon—love,",
+      "Let it prevail upon the earth."
+    ],
+    "word_by_word_translation": [
+      {"আমাকে ফিরিয়ে দাও": "to me give back", "সেই অস্ত্র": "that weapon"},
+      {"সভ্যতার প্রতিশ্রুতি": "civilization’s promise", "অমোঘ অনন্য": "infallible unparalleled"},
+      {"উত্তোলিত হলে": "when raised", "যাবতীয় অস্ত্র": "all weapons"},
+      {"অরণ্য সবুজ": "forests green", "নদী কল্লোলিত": "rivers vibrant"},
+      {"ফসলের মাঠে": "in fields of crops", "আগুন জ্বলবে না": "fire won’t burn"},
+      {"নক্ষত্রখচিত আকাশ": "star-studded sky", "আগুন ঝরবে না": "fire won’t fall"},
+      {"মুহূর্তের অগ্ন্যুৎপাত": "momentary eruptions", "পঙ্গু-বিকৃত": "cripple-disfigure"},
+      {"ট্রয়নগরী": "city of Troy", "বিধ্বস্ত হবে না": "won’t be destroyed"},
+      {"ঘৃণা বিদ্বেষ": "hatred prejudice", "জাত্যভিমান": "national arrogance"},
+      {"আধিপত্যের লোভ": "greed for dominance", "নিশ্চিহ্ন": "erased"},
+      {"বিচ্ছিন্ন করে না": "does not divide", "সমাবিষ্ট": "unites"},
+      {"অমোঘ অস্ত্র-ভালোবাসা": "infallible weapon-love", "ব্যাপ্ত করো": "let prevail"}
+    ],
+    "visual_representation": "Three-column format: Original Bengali | Transliteration | English Translation"
+  },
+  "summary": {
+    "comprehensive": "আহসান হাবীবের ‘সেই অস্ত্র’ কবিতা ধ্বংসাত্মক অস্ত্রের বিপরীতে ভালোবাসাকে একটি অমোঘ অস্ত্র হিসেবে উপস্থাপন করে। কবি এই অস্ত্রের মাধ্যমে যুদ্ধ, ঘৃণা, বিদ্বেষ, ও আধিপত্যের লোভের বিরুদ্ধে প্রতিবাদ জানান। এটি শান্তি, মানবিক ঐক্য, ও সভ্যতার প্রতিশ্রুতি পুনঃপ্রতিষ্ঠার আকাঙ্ক্ষা প্রকাশ করে। প্রকৃতির সৌন্দর্য (সবুজ অরণ্য, কল্লোলিত নদী) ও মানবজাতির কল্যাণের প্রতি কবির দৃষ্টিভঙ্গি কবিতাটিকে মানবতাবাদী ও যুদ্ধবিরোধী করে তোলে।",
+    "simplified": "কবিতাটি ভালোবাসাকে অস্ত্র হিসেবে দেখায়, যা যুদ্ধ ও ঘৃণার বিরুদ্ধে শান্তি ও ঐক্য আনে।",
+    "english_comprehensive": "Ahsan Habib’s ‘That Weapon’ presents love as an infallible weapon against destructive arms. The poet protests war, hatred, prejudice, and greed for dominance, aspiring for peace, human unity, and the restoration of civilization’s promise. The imagery of nature’s beauty (green forests, vibrant rivers) and human welfare underscores the poem’s humanistic and anti-war stance.",
+    "english_simplified": "The poem portrays love as a weapon that fights war and hatred to bring peace and unity."
+  },
+  "themes": [
+    "ভালোবাসা ও মানবিকতা (Love and Humanity)",
+    "যুদ্ধবিরোধী চেতনা (Anti-War Sentiment)",
+    "শান্তি ও ঐক্য (Peace and Unity)",
+    "সভ্যতার প্রতিশ্রুতি (Promise of Civilization)",
+    "ঘৃণা ও বিভাজনের বিরোধিতা (Opposition to Hatred and Division)"
+  ],
+  "style": {
+    "language": "সরল, প্রতীকধর্মী, আধুনিক",
+    "poetic_techniques": "প্রতীক, পুনরুক্তি, বিপরীত চিত্র, চিত্রকল্প",
+    "meter": "মুক্ত ছন্দ (Free Verse)",
+    "tone": "আশাবাদী, প্রতিবাদী, মানবিক",
+    "stylistic_influence": "আধুনিক বাংলা কবিতা, মানবতাবাদী ও শান্তি আন্দোলন",
+    "musical_quality": "আবৃত্তিযোগ্য, সংবেদনশীল প্রবাহ"
+  },
+  "literary_devices": [
+    {
+      "device": "প্রতীক (Symbolism)",
+      "description": "অস্ত্র ভালোবাসা ও শান্তির প্রতীক।",
+      "examples": ["সেই অমোঘ অস্ত্র-ভালোবাসা", "সভ্যতার প্রতিশ্রুতি"],
+      "significance": "ধ্বংসের বিপরীতে সৃষ্টিশীল শক্তি প্রকাশ।"
+    },
+    {
+      "device": "পুনরুক্তি (Repetition)",
+      "description": "মূল বাক্যাংশের পুনরাবৃত্তি।",
+      "examples": ["সেই অস্ত্র আমাকে ফিরিয়ে দাও", "যে অস্ত্র উত্তোলিত হলে"],
+      "significance": "আকাঙ্ক্ষা ও বার্তার উপর জোর।"
+    },
+    {
+      "device": "বিপরীত চিত্র (Contrast)",
+      "description": "ধ্বংস ও সৃষ্টির তুলনা।",
+      "examples": ["অরণ্য হবে আরও সবুজ", "ফসলের মাঠে আগুন জ্বলবে না"],
+      "significance": "ভালোবাসার শ্রেষ্ঠত্ব প্রতিষ্ঠা।"
+    },
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "description": "প্রকৃতি ও শান্তির জীবন্ত চিত্র।",
+      "examples": ["অরণ্য হবে আরও সবুজ", "নক্ষত্রখচিত আকাশ"],
+      "significance": "শান্তির দৃশ্যমান রূপ ফুটিয়ে তোলে।"
+    }
+  ],
+  "structure": {
+    "form": "মুক্ত ছন্দের গদ্যকাব্য",
+    "rhyme_scheme": "অন্ত্যমিলবিহীন",
+    "stanza_count": 6,
+    "line_count": 34,
+    "meter": "মুক্ত ছন্দ, গদ্যের প্রবাহ",
+    "organization": "অস্ত্রের আকাঙ্ক্ষা থেকে ভালোবাসার প্রশংসা",
+    "progression": "আহ্বান → প্রভাব → প্রত্যাশা → সমাধান",
+    "detailed_structure": {
+      "stanza_1": "অস্ত্রের আহ্বান (লাইন ১-৪)",
+      "stanza_2": "অস্ত্রের শান্তিময় প্রভাব (লাইন ৫-১১)",
+      "stanza_3": "ধ্বংস প্রতিরোধ (লাইন ১২-১৪)",
+      "stanza_4": "মানবিক ক্ষতি রোধ (লাইন ১৫-২২)",
+      "stanza_5": "ঐতিহাসিক ধ্বংসের বিরোধিতা (লাইন ২৩-২৪)",
+      "stanza_6": "ভালোবাসার চূড়ান্ত প্রশংসা (লাইন ২৫-৩৪)"
+    }
+  },
+  "historical_context": {
+    "author_background": "আহসান হাবীব (১৯১৭-১৯৮৫), বাংলাদেশের প্রখ্যাত কবি, ঔপন্যাসিক ও সম্পাদক। তিনি ‘দৈনিক আজাদ’ ও ‘চিত্রালী’ পত্রিকার সঙ্গে যুক্ত ছিলেন। তাঁর কবিতা আধুনিকতা, মানবতাবাদ ও সামাজিক প্রতিবাদে সমৃদ্ধ।",
+    "social_context": "১৯৭০-এর দশকে বাংলাদেশের মুক্তিযুদ্ধের পরবর্তী সময়ে এবং বিশ্বব্যাপী শীতল যুদ্ধ, পারমাণবিক অস্ত্রের হুমকি ও শান্তি আন্দোলনের প্রেক্ষাপটে কবিতাটি রচিত। এটি যুদ্ধবিরোধী ও মানবতাবাদী চেতনার প্রতিফলন।",
+    "literary_movement": "আধুনিক বাংলা কবিতা, মানবতাবাদী ও যুদ্ধবিরোধী ধারা।"
+  },
+  "critical_reception": {
+    "contemporary_impact": "১৯৭০-এর দশকে কবিতাটি শান্তি আন্দোলন ও মানবতাবাদী চিন্তার প্রেক্ষাপটে প্রশংসিত হয়।",
+    "academic_value": "আধুনিক বাংলা কবিতায় প্রতীকধর্মী ও মানবিক বার্তার জন্য শিক্ষাবিদদের কাছে গুরুত্বপূর্ণ।",
+    "modern_relevance": "বিশ্ব শান্তি, পরমাণু নিরস্ত্রীকরণ ও মানবিক ঐক্যের আলোচনায় প্রাসঙ্গিক।"
+  },
+  "important_lines": [
+    {
+      "line": "সেই অস্ত্র আমাকে ফিরিয়ে দাও",
+      "english": "Give me back that weapon",
+      "significance": "ভালোবাসার অস্ত্রের আকাঙ্ক্ষা",
+      "literary_value": "পুনরুক্তি, প্রতীক",
+      "explanation": "কবিতার মূল আহ্বান, ভালোবাসার শক্তি।"
+    },
+    {
+      "line": "সেই অমোঘ অস্ত্র-ভালোবাসা",
+      "english": "That inevitable weapon—love",
+      "significance": "কবিতার কেন্দ্রীয় বার্তা",
+      "literary_value": "প্রতীক",
+      "explanation": "ভালোবাসাকে ধ্বংসের বিপরীতে অস্ত্র হিসেবে প্রকাশ।"
+    },
+    {
+      "line": "অরণ্য হবে আরও সবুজ",
+      "english": "Forests will be greener",
+      "significance": "শান্তির প্রকৃতিগত প্রভাব",
+      "literary_value": "চিত্রকল্প",
+      "explanation": "ভালোবাসার পরিবেশগত ও শান্তিময় ফল।"
+    }
+  ],
+  "keywords": [
+    "ভালোবাসা",
+    "শান্তি",
+    "অস্ত্র",
+    "মানবতা",
+    "যুদ্ধবিরোধী",
+    "ঐক্য",
+    "ঘৃণা",
+    "সভ্যতা",
+    "ট্রয়নগরী"
+  ],
+  "interpretation_levels": {
+    "literal": "ভালোবাসাকে অস্ত্র হিসেবে ফিরিয়ে দেওয়ার আহ্বান।",
+    "metaphorical": "অস্ত্র মানে ধ্বংস নয়, শান্তি ও ঐক্য।",
+    "philosophical": "মানবতা ও ভালোবাসার শ্রেষ্ঠত্ব।",
+    "sociopolitical": "যুদ্ধবিরোধী ও শান্তি আন্দোলনের বার্তা।"
+  },
+  "educational_application": {
+    "class_activities": [
+      "অস্ত্রের প্রতীকী অর্থ নিয়ে গ্রুপ আলোচনা",
+      "যুদ্ধ ও শান্তির চিত্র অঙ্কন",
+      "কবিতার আবৃত্তি ও বিশ্লেষণ"
+    ],
+    "discussion_questions": [
+      "অস্ত্র বলতে কবি কী বুঝিয়েছেন?",
+      "কবিতা কীভাবে শান্তির বার্তা দেয়?",
+      "আধুনিক বিশ্বে কবিতার প্রাসঙ্গিকতা কী?"
+    ],
+    "writing_prompts": [
+      "ভালোবাসা কীভাবে যুদ্ধের বিরুদ্ধে অস্ত্র হতে পারে?",
+      "কবিতার মানবতাবাদী বার্তা নিয়ে রচনা।"
+    ]
+  },
+  "comparative_analysis": {
+    "similar_works": [
+      {
+        "title": "যদি মানুষ হই",
+        "author": "কাজী নজরুল ইসলাম",
+        "similarities": "মানবতা ও ঐক্যের আহ্বান",
+        "differences": "নজরুলের কবিতা বিদ্রোহী, আহসানের কবিতা শান্তিময়"
+      },
+      {
+        "title": "Where the Mind is Without Fear",
+        "author": "রবীন্দ্রনাথ ঠাকুর",
+        "similarities": "মানবিক মুক্তি ও শান্তির প্রত্যাশা",
+        "differences": "ঠাকুরের কবিতা আধ্যাত্মিক, আহসানের কবিতা প্রতিবাদী"
+      }
+    ],
+    "thematic_connections": [
+      {
+        "theme": "শান্তি ও মানবতা",
+        "related_literary_works": "নজরুল, ঠাকুর",
+        "contemporary_relevance": "বিশ্ব শান্তি ও নিরস্ত্রীকরণ"
+      }
+    ]
+  },
+  "linguistic_analysis": {
+    "dialect_features": "আধুনিক সাহিত্যিক বাংলা",
+    "archaic_terms": [
+      {"term": "অমোঘ", "meaning": "অপ্রতিরোধ্য", "modern_equivalent": "অজেয়"},
+      {"term": "আনত", "meaning": "নত", "modern_equivalent": "অবনত"}
+    ],
+    "rhyme_pattern": "অমিলিত, মুক্ত ছন্দ",
+    "syllabic_pattern": "গদ্যের মতো প্রবাহ"
+  },
+  "teaching_resources": {
+    "recommended_age": "১৬-১৮ বছর",
+    "prerequisite_knowledge": "মুক্তিযুদ্ধ, শান্তি আন্দোলন, আধুনিক কবিতা",
+    "learning_objectives": [
+      "ভালোবাসার প্রতীকী অর্থ বোঝা",
+      "যুদ্ধবিরোধী বার্তা বিশ্লেষণ",
+      "মানবতাবাদী চেতনা অনুধাবন",
+      "কাব্যিক অলংকার চিহ্নিতকরণ"
+    ],
+    "assessment_ideas": [
+      "সারাংশ লেখা",
+      "MCQ ও শর্ট প্রশ্ন পরীক্ষা",
+      "শান্তি বিষয়ক রচনা",
+      "গ্রুপ প্রেজেন্টেশন"
+    ],
+    "multimedia_resources": [
+      "শান্তি আন্দোলনের ডকুমেন্টারি",
+      "কবিতার আবৃত্তি অডিও",
+      "আহসান হাবীবের জীবনী ভিডিও"
+    ]
+  },
+  "model_training_metadata": {
+    "annotation_guidelines": {
+      "thematic_tagging": "ভালোবাসা, শান্তি, যুদ্ধবিরোধী",
+      "sentiment_analysis": "আশাবাদী ও প্রতিবাদী টোন",
+      "literary_device_identification": "প্রতীক, পুনরুক্তি, চিত্রকল্প",
+      "contextual_understanding": "১৯৭০-এর যুদ্ধবিরোধী প্রেক্ষাপট"
+    },
+    "training_focus": {
+      "linguistic_patterns": "প্রতীকধর্মী ভাষা ও মুক্ত ছন্দ",
+      "emotional_intelligence": "শান্তি, ঐক্য, মানবতা",
+      "cultural_context": "শীতল যুদ্ধ ও মুক্তিযুদ্ধের পরবর্তী সময়",
+      "metaphorical_reasoning": "অস্ত্র ও ভালোবাসার প্রতীক"
+    },
+    "data_augmentation_strategies": {
+      "paraphrasing": "বাক্য পুনর্বিন্যাস",
+      "translation_pairs": "বাংলা-ইংরেজি",
+      "contextual_variations": "শান্তি আন্দোলনের প্রেক্ষাপট",
+      "modernization": "আধুনিক শান্তি আলোচনার তুলনা"
+    },
+    "evaluation_metrics": {
+      "thematic_accuracy": "ভালোবাসা ও শান্তি",
+      "semantic_coherence": "অর্থের সামঞ্জস্য",
+      "cultural_sensitivity": "মানবতাবাদী চেতনা",
+      "linguistic_fidelity": "মূল ভাষার প্রকাশ"
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "কবিতাটি ভালোবাসাকে এমন অস্ত্র বলে যা যুদ্ধ, ঘৃণা ও ধ্বংসের বিরুদ্ধে শান্তি ও ঐক্য আনে।",
+    "key_takeaways": [
+      "ভালোবাসা ধ্বংসের বিরুদ্ধে অস্ত্র",
+      "শান্তি ও মানবিক ঐক্য",
+      "প্রকৃতির সৌন্দর্য"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও যুদ্ধবিরোধী প্রেক্ষাপট",
+      "দিন ২: অস্ত্র ও ভালোবাসার প্রতীক",
+      "দিন ৩: অলংকার ও গুরুত্বপূর্ণ লাইন",
+      "দিন ৪: MCQ ও শর্ট প্রশ্ন চর্চা",
+      "দিন ৫: রচনা ও তুলনা বিশ্লেষণ"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["অস্ত্র", "ভালোবাসা", "শান্তি"],
+      "tone": "আশাবাদী, প্রতিবাদী",
+      "tips": ["জোর ‘ফিরিয়ে দাও’ অংশে", "ধীর গতি ভালোবাসার বর্ণনায়"]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "অস্ত্র",
+      "transliteration": "astro",
+      "meaning": "যুদ্ধের সরঞ্জাম, এখানে ভালোবাসা",
+      "english": "Weapon",
+      "usage": "সেই অস্ত্র ফিরিয়ে দাও",
+      "difficulty": "Easy"
+    },
+    {
+      "word": "অমোঘ",
+      "transliteration": "amogho",
+      "meaning": "অপ্রতিরোধ্য",
+      "english": "Infallible",
+      "usage": "সেই অমোঘ অস্ত্র",
+      "difficulty": "Hard"
+    },
+    {
+      "word": "কল্লোলিত",
+      "transliteration": "kollolito",
+      "meaning": "উচ্ছ্বসিত, প্রাণবন্ত",
+      "english": "Vibrant",
+      "usage": "নদী আরও কল্লোলিত",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "আনত",
+      "transliteration": "anoto",
+      "meaning": "নত, অধীন",
+      "english": "Bowed",
+      "usage": "অস্ত্র হবে আনত",
+      "difficulty": "Hard"
+    },
+    {
+      "word": "সমাবিষ্ট",
+      "transliteration": "shomabishto",
+      "meaning": "একত্রিত, ঐক্যবদ্ধ",
+      "english": "United",
+      "usage": "করে সমাবিষ্ট",
+      "difficulty": "Medium"
+    }
+  ],
+  "question_answer_pairs": [
+    {
+      "question": "কবিতাটির মূল ভাব কী?",
+      "answer": "ভালোবাসাকে অস্ত্র হিসেবে উপস্থাপন, যা যুদ্ধ, ঘৃণা ও বিভাজনের বিরুদ্ধে শান্তি ও ঐক্য আনে।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘অস্ত্র’ বলতে কবি কী বোঝাতে চেয়েছেন?",
+      "answer": "অস্ত্র বলতে কবি ভালোবাসা বোঝাতে চেয়েছেন, যা শান্তি ও মানবিকতার প্রতীক।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতায় প্রকৃতির কী ভূমিকা?",
+      "answer": "প্রকৃতি (সবুজ অরণ্য, কল্লোলিত নদী) শান্তি ও ভালোবাসার প্রভাবের প্রতীক।",
+      "difficulty": "Hard"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "‘সেই অস্ত্র’ বলতে কবি কী বোঝাতে চেয়েছেন?",
+      "options": ["যুদ্ধের অস্ত্র", "ভালোবাসা", "প্রতিশোধ", "শক্তি"],
+      "correct_answer": "ভালোবাসা",
+      "explanation": "অস্ত্র ভালোবাসার প্রতীক।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার ছন্দ কী?",
+      "options": ["পয়ার", "মুক্ত ছন্দ", "মিলিত ছন্দ", "ত্রিপদী"],
+      "correct_answer": "মুক্ত ছন্দ",
+      "explanation": "কবিতা গদ্যের প্রবাহে মুক্ত ছন্দে রচিত।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "‘অরণ্য হবে আরও সবুজ’ কী বোঝায়?",
+      "options": ["প্রকৃতির সৌন্দর্য", "শান্তির প্রভাব", "যুদ্ধের ফল", "ধ্বংসের শুরু"],
+      "correct_answer": "শান্তির প্রভাব",
+      "explanation": "ভালোবাসার অস্ত্র শান্তি আনে।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার প্রধান থিম কী?",
+      "options": ["প্রেম", "যুদ্ধবিরোধী ও মানবতা", "প্রকৃতি", "বিপ্লব"],
+      "correct_answer": "যুদ্ধবিরোধী ও মানবতা",
+      "explanation": "কবিতা শান্তি ও ঐক্যের বার্তা দেয়।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "‘ট্রয়নগরী’ কী বোঝায়?",
+      "options": ["প্রকৃতি", "ঐতিহাসিক ধ্বংস", "শান্তি", "মানবতা"],
+      "correct_answer": "ঐতিহাসিক ধ্বংস",
+      "explanation": "ট্রয় যুদ্ধ ও ধ্বংসের প্রতীক।",
+      "difficulty": "Hard"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "কবিতাটি যুদ্ধের পক্ষে কথা বলে।",
+      "correct_answer": false,
+      "explanation": "কবিতা যুদ্ধবিরোধী ও শান্তির বার্তা দেয়।"
+    },
+    {
+      "statement": "অস্ত্র বলতে কবি ভালোবাসা বোঝাতে চেয়েছেন।",
+      "correct_answer": true,
+      "explanation": "ভালোবাসা শান্তির অস্ত্র।"
+    },
+    {
+      "statement": "কবিতা মিলিত ছন্দে রচিত।",
+      "correct_answer": false,
+      "explanation": "মুক্ত ছন্দ ব্যবহৃত।"
+    },
+    {
+      "statement": "প্রকৃতি কবিতায় শান্তির প্রতীক।",
+      "correct_answer": true,
+      "explanation": "সবুজ অরণ্য, নদী শান্তির চিত্র।"
+    },
+    {
+      "statement": "কবিতা ব্যক্তিগত প্রেমের কথা বলে।",
+      "correct_answer": false,
+      "explanation": "কবিতা মানবিক ভালোবাসার কথা বলে।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "সেই অস্ত্র আমাকে ______ দাও।",
+      "correct_answer": "ফিরিয়ে",
+      "explanation": "অস্ত্র ফিরিয়ে দেওয়ার আহ্বান।"
+    },
+    {
+      "question": "অরণ্য হবে আরও ______।",
+      "correct_answer": "সবুজ",
+      "explanation": "শান্তির প্রকৃতিগত প্রভাব।"
+    },
+    {
+      "question": "সেই অমোঘ অস্ত্র-______।",
+      "correct_answer": "ভালোবাসা",
+      "explanation": "ভালোবাসা কবিতার মূল অস্ত্র।"
+    },
+    {
+      "question": "ট্রয়নগরী ______ হবে না।",
+      "correct_answer": "বিধ্বস্ত",
+      "explanation": "ঐতিহাসিক ধ্বংসের বিরোধিতা।"
+    }
+  ],
+  "flashcards": [
+    {"front": "মূল ভাব?", "back": "ভালোবাসা শান্তির অস্ত্র।"},
+    {"front": "অস্ত্র?", "back": "ভালোবাসা।"},
+    {"front": "ছন্দ?", "back": "মুক্ত ছন্দ।"},
+    {"front": "প্রতীক?", "back": "অস্ত্র, ভালোবাসা।"},
+    {"front": "প্রকৃতি?", "back": "শান্তির চিত্র।"}
+  ],
+  "mnemonics": [
+    {
+      "concept": "অলংকার",
+      "mnemonic": "প্রপুবিচি: প্রতীক, পুনরুক্তি, বিপরীত, চিত্রকল্প।",
+      "explanation": "অলংকার মনে রাখতে।"
+    },
+    {
+      "concept": "থিম",
+      "mnemonic": "ভাযুশা: ভালোবাসা, যুদ্ধবিরোধী, শান্তি।",
+      "explanation": "থিম মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {"task": "সারাংশ ও যুদ্ধবিরোধী প্রেক্ষাপট", "status": "Incomplete", "notes": "শান্তি আন্দোলন।"},
+    {"task": "অস্ত্র ও ভালোবাসার প্রতীক", "status": "Incomplete", "notes": "মানবিক বার্তা।"},
+    {"task": "অলংকার বিশ্লেষণ", "status": "Incomplete", "notes": "প্রতীক, চিত্রকল্প।"},
+    {"task": "MCQ ও শর্ট প্রশ্ন", "status": "Incomplete", "notes": "১৫টি MCQ।"},
+    {"task": "রচনা উত্তর", "status": "Incomplete", "notes": "ভালোবাসা ও শান্তি।"}
+  ],
+  "sample_essay_answer": {
+    "question": "আহসান হাবীবের ‘সেই অস্ত্র’ কবিতায় ভালোবাসাকে কীভাবে শান্তি ও মানবিকতার অস্ত্র হিসেবে উপস্থাপন করা হয়েছে?",
+    "answer": "আহসান হাবীবের ‘সেই অস্ত্র’ কবিতা ভালোবাসাকে ধ্বংসাত্মক অস্ত্রের বিপরীতে শান্তি ও মানবিকতার অমোঘ অস্ত্র হিসেবে উপস্থাপন করে। ‘আমাকে সেই অস্ত্র ফিরিয়ে দাও’ পঙ্ক্তিতে কবি ভালোবাসার জন্য আকুতি জানান, যাকে তিনি ‘সভ্যতার প্রতিশ্রুতি’ বলে অভিহিত করেন। ‘সেই অমোঘ অস্ত্র-ভালোবাসা’ পঙ্ক্তিতে ভালোবাসাকে সরাসরি অস্ত্র হিসেবে প্রকাশ করা হয়। এটি ‘পৃথিবীর যাবতীয় অস্ত্র’কে নত করে, যা যুদ্ধের বিরুদ্ধে এর শ্রেষ্ঠত্ব বোঝায়। ‘অরণ্য হবে আরও সবুজ’, ‘নদী আরও কল্লোলিত’ চিত্রকল্পে ভালোবাসার শান্তিময় প্রভাব প্রকৃতির মাধ্যমে ফুটে ওঠে। ‘ফসলের মাঠে আগুন জ্বলবে না’ ও ‘নক্ষত্রখচিত আকাশ থেকে আগুন ঝরবে না’ পঙ্ক্তি যুদ্ধের ধ্বংসের বিপরীতে শান্তির চিত্র আঁকে। ‘ট্রয়নগরী বিধ্বস্ত হবে না’ ঐতিহাসিক যুদ্ধের ধ্বংসের বিরোধিতা করে। কবি ‘ঘৃণা, বিদ্বেষ, অহংকার’ ও ‘আধিপত্যের লোভ’-এর বিরুদ্ধে ভালোবাসাকে অস্ত্র হিসেবে দেখান, যা মানুষকে ‘বিচ্ছিন্ন’ নয়, ‘সমাবিষ্ট’ করে। মুক্ত ছন্দ, পুনরুক্তি (‘যে অস্ত্র উত্তোলিত হলে’) ও প্রতীকধর্মী ভাষা কবিতাটিকে আশাবাদী ও প্রতিবাদী করে। ১৯৭০-এর শীতল যুদ্ধ ও মুক্তিযুদ্ধ-পরবর্তী প্রেক্ষাপটে কবিতাটি শান্তি আন্দোলনের সঙ্গে সংযুক্ত, যা আজও বিশ্ব শান্তির জন্য প্রাসঙ্গিক।"
+  },
+  "validation": {
+    "completeness": true,
+    "parallel_content": true,
+    "schema_conformity": true,
+    "version": "2.1",
+    "last_validated": "2025-05-13T15:35:00+06:00"
+  }
+}

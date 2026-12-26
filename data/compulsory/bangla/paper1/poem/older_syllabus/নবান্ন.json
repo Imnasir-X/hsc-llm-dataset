@@ -1,0 +1,509 @@
+{
+  "chapter_title": "নবান্ন",
+  "type": "poem",
+  "author": "যতীন্দ্রনাথ সেনগুপ্ত",
+  "author_transliteration": "Jatindranath Sengupta",
+  "book": "সাহিত্য পাঠ (একাদশ-দ্বাদশ শ্রেণি - ঐচ্ছিক বাংলা)",
+  "class_level": "Class 11-12",
+  "class_level_note": "বাংলাদেশ জাতীয় শিক্ষাক্রমের একাদশ-দ্বাদশ শ্রেণির ঐচ্ছিক বাংলা পাঠ্য।",
+  "poem_text": {
+    "original": [
+      "এসেছ বন্ধু? তোমার কথাই জাগছিল ভাই প্রাণে,–",
+      "কাল রাতে মোর মই প’ড়ে গেছে ক্ষেতভরা পাকা ধানে।",
+      "ধান্যের ঘ্রাণে ভরা অঘ্রানে শুভ নবান্ন আজ,",
+      "পাড়ায় পাড়ায় উঠে উৎসব, বন্ধ মাঠের কাজ।",
+      "লেপিয়া আঙিনা দ্যায় আল্পনা ভরা মরাইএর পাশে;",
+      "লক্ষ্মী বোধ হয় বাণিজ্য ত্যাজি’ এবার নিবসে চাষে।",
+      "এমন বছরে রাতারাতি মোর পাকা ধানে পড়ে মই!",
+      "দাওয়ার খুঁটিতে ঠেস্ দিয়ে বসো,– সে দুখের কথা কই;",
+      "বোশেখ, জ্যষ্টি, আষাঢ়, শ্রাবণ, ভাদ্দর, আশ্বিন,–",
+      "আশা-আতঙ্কে খেয়াল ছিল না কোথা দিয়ে কাটে দিন।",
+      "দুর্যোগে সবে বালির বাঁধনে বাঁধিনু বন্যাধারা,",
+      "বুকের রক্ত জল কোরে কভু সেচিনু পাণ্ডু চারা।",
+      "কার্তিকে দেখি চারিদিকে,– একি! এবার ত নহে ফাঁকি!",
+      "পাঁচরঙা ধানে ছক্-কাটা মাঠ জুড়ায় চাষার আঁখি।",
+      "অঘ্রানে থাকে থাকে কাটিয়া তোলায় খামারে গোলায় যাহার যেমন পাকে।",
+      "আমি রোজ ভাবি– ফসলটা নাবি, আরও ক’টা দিন যাক্,",
+      "ভরা অঘ্রানে ঘটেনা– ত কোনো দৈব দুর্বিপাক।",
+      "মরাই-সারাই শেষ কোরে, সবে খামারে দিইছি হাত,",
+      "কাল্কে হঠাৎ,– বন্ধু, দোহাই, তুলোনাকো হাই, হইনু অপ্রগল্ভ,–",
+      "ক্ষমা করো সখা, বন্ধ করিনু তুচ্ছ ধানের গল্প।"
+    ],
+    "transliteration": [
+      "Esechho bondhu? Tomar kothai jagchhilo bhai prane,–",
+      "Kal rate mor moi pore geche khetbhora paka dhane.",
+      "Dhanyer ghrane bhora oghrane shubho nabanna aj,",
+      "Paray paray uthe utsob, bondho mather kaj.",
+      "Lepiya angina dyay alpana bhora moraier pashe;",
+      "Lokkhi bodh hoy banijjo tyaji’ ebar nibose chase.",
+      "Emon bochhore ratarati mor paka dhane pore moi!",
+      "Daoyar khutite thes diye boso,– se dukher kotha koi;",
+      "Boshekh, Jyeshti, Asharh, Srabon, Bhaddor, Ashwin,–",
+      "Asha-atanke kheyal chhilo na kotha diye kate din.",
+      "Durjoge sobe balir bandhone bandhinu bonyadhara,",
+      "Buker rokto jol kore kobhu sechinu pandu chara.",
+      "Kartike dekhi charidike,– eki! Ebar to nohe fanki!",
+      "Panchranga dhane chhok-kata math juray chashar ankhi.",
+      "Oghrane thake thake katiya tolay khamare golay jahar jemon pake.",
+      "Ami roj bhabi– fosolta nabi, aro kota din jak,",
+      "Bhora oghrane ghotena– to kono daibo durbipak.",
+      "Morai-sarai shesh kore, sobe khamare diichhi hat,",
+      "Kalke hothat,– bondhu, dohai, tulonako hai, hoinu oprogolbho,–",
+      "Khoma koro sokha, bondho korinu tuchchho dhaner golpo."
+    ],
+    "translation_english": [
+      "Have you come, friend? Your thoughts stirred in my heart,–",
+      "Last night, blight struck my ripened rice fields.",
+      "In scent-filled Aghran, auspicious Nabanna today,",
+      "Festivities rise in villages, field work paused.",
+      "The courtyard adorned with alpana by the granary;",
+      "Lakshmi, forsaking trade, dwells in farming now.",
+      "In such a year, blight hits my rice overnight!",
+      "Lean on the porch post,– hear my tale of sorrow;",
+      "Baishakh, Jyestha, Asharh, Srabon, Bhadra, Ashwin,–",
+      "In hope and fear, days passed unnoticed.",
+      "In crises, we bound floods with sand barriers,",
+      "Watered pale saplings with heart’s blood.",
+      "In Kartik, I saw– what! No deception this time!",
+      "Five-colored rice fields delight the farmer’s eyes.",
+      "In Aghran, we harvest and store as it ripens.",
+      "I thought daily– I’ll harvest soon, a few more days,",
+      "In full Aghran, may no misfortune strike.",
+      "Finished threshing, just turned to the barn,",
+      "Yesterday, suddenly,– friend, don’t sigh, I’m humbled,–",
+      "Forgive me, friend, I stop this trivial rice tale."
+    ],
+    "word_by_word_translation": [
+      {"এসেছ": "have come", "বন্ধু": "friend", "প্রাণে": "in heart"},
+      {"ধান্যের": "of grains", "অঘ্রানে": "in Aghran", "নবান্ন": "Nabanna"},
+      {"লক্ষ্মী": "Lakshmi", "চাষে": "in farming"},
+      {"পাঁচরঙা": "five-colored", "ধানে": "with rice", "আঁখি": "eyes"}
+    ]
+  },
+  "historical_context": {
+    "period": "Early 20th century (1920s)",
+    "year_composed": "1920s",
+    "author_life": "যতীন্দ্রনাথ সেনগুপ্ত (১৮৮৫–১৯৫৪), কবি ও ব্যঙ্গ-সাহিত্যিক, গ্রামীণ জীবনের বাস্তবধর্মী চিত্রায়ণে পরিচিত।",
+    "literary_movement": "Romantic-Realist, rural consciousness",
+    "political_context": "British colonial rule, rural economic struggles.",
+    "cultural_significance": "Nabanna festival symbolizes Bengal’s agrarian prosperity.",
+    "influence": "Bengali folk culture, realist poetry."
+  },
+  "summary": {
+    "comprehensive": "‘নবান্ন’ কবিতায় কৃষকের কণ্ঠে গ্রামীণ জীবনের পরিশ্রম, আশা, দুর্যোগ ও উৎসব বর্ণিত। বছরব্যাপী সংগ্রামের পর নবান্নের আনন্দ ছাপিয়ে ফসলে মই পড়ার দুঃখ প্রকাশিত।",
+    "simplified": "কৃষকের পরিশ্রম, নবান্ন উৎসবের আনন্দ ও ফসলের ক্ষতির গল্প।",
+    "academic_analysis": "কবিতাটি বাংলার কৃষিভিত্তিক সমাজের বাস্তব ও সাংস্কৃতিক চিত্র তুলে ধরে।"
+  },
+  "theme": [
+    {"name": "কৃষকজীবনের বাস্তবতা", "english": "Farmers’ realities", "explanation": "পরিশ্রম ও দুর্যোগ।"},
+    {"name": "নবান্ন উৎসব", "english": "Nabanna festival", "explanation": "গ্রামীণ সমৃদ্ধি।"},
+    {"name": "প্রকৃতি-মানুষ সম্পর্ক", "english": "Nature-human bond", "explanation": "কৃষির অঙ্গাঙ্গী সম্পর্ক।"}
+  ],
+  "style": {
+    "language": "গ্রামীণ কথ্য বাংলা, আবেগপ্রবণ",
+    "poetic_techniques": "চিত্রকল্প, রূপক, অনুপ্রাস, আলাপচারিতা",
+    "meter": "অক্ষরবৃত্ত, ১৪-১২ মাত্রা",
+    "tone": "আন্তরিক, আবেগময়",
+    "distinctive_features": {
+      "conversational": "বন্ধুত্বপূর্ণ পরিবেশ",
+      "imagery": "গ্রামীণ জীবনের চিত্র"
+    }
+  },
+  "literary_devices": [
+    {"device": "চিত্রকল্প", "example": "পাঁচরঙা ধানে ছক্-কাটা মাঠ", "effect": "ক্ষেত্রের রঙিন চিত্র।"},
+    {"device": "রূপক", "example": "লক্ষ্মী বাণিজ্য ত্যাজি’", "effect": "কৃষির সমৃদ্ধি।"},
+    {"device": "অনুপ্রাস", "example": "ধান্যের ঘ্রাণে", "effect": "শ্রুতিমধুরতা।"},
+    {"device": "বিপরীতার্থক প্রকাশ", "example": "এমন বছরে... পড়ে মই!", "effect": "দুর্যোগের বেদনা।"}
+  ],
+  "structure": {
+    "form": "আলাপভঙ্গি কবিতা",
+    "rhyme_scheme": "অন্ত্যমিল",
+    "stanza_count": 5,
+    "line_count": 19,
+    "meter": "অক্ষরবৃত্ত, ১৪-১২ মাত্রা",
+    "organization": "অভ্যর্থনা, সংগ্রাম, দুর্যোগ, আত্মোপলব্ধি"
+  },
+  "vocabulary": [
+    {"word": "নবান্ন", "meaning": "নতুন ফসলের উৎসব", "english": "Harvest festival", "difficulty": "Medium"},
+    {"word": "মই", "meaning": "ফসলের রোগ", "english": "Blight", "difficulty": "Medium"},
+    {"word": "অঘ্রান", "meaning": "বাংলা মাস", "english": "Harvest month", "difficulty": "Medium"},
+    {"word": "আল্পনা", "meaning": "মেঝে শিল্প", "english": "Floor art", "difficulty": "Easy"}
+  ],
+  "keywords": [
+    "নবান্ন",
+    "কৃষক",
+    "অঘ্রান",
+    "আল্পনা",
+    "লক্ষ্মী",
+    "মই",
+    "চিত্রকল্প",
+    "অক্ষরবৃত্ত"
+  ],
+  "important_lines": [
+    {"line": "এসেছ বন্ধু? তোমার কথাই...", "significance": "আলাপচারিতার সূচনা।"},
+    {"line": "পাঁচরঙা ধানে ছক্-কাটা মাঠ...", "significance": "ফসলের আনন্দ।"},
+    {"line": "ক্ষমা করো সখা, বন্ধ করিনু...", "significance": "আত্মোপলব্ধি।"}
+  ],
+  "comparative_context": {
+    "similar_works": [
+      {"title": "কৃষকের গান", "author": "রবীন্দ্রনাথ ঠাকুর", "comparison": "কৃষকের শ্রম।"},
+      {"title": "ধান কাটা", "author": "জীবনানন্দ দাশ", "comparison": "গ্রামীণ চিত্র।"}
+    ],
+    "literary_tradition": {
+      "precursors": "বাংলা লোকগীতি",
+      "contemporary": "গ্রামীণ বাস্তবধর্মী কবিতা",
+      "successors": "জীবনানন্দ, সুকান্ত"
+    }
+  },
+  "modern_relevance": {
+    "educational_context": "কৃষি ও গ্রামীণ সংস্কৃতির শিক্ষা।",
+    "socio_political_context": {
+      "agriculture": "কৃষকের চ্যালেঞ্জ।",
+      "cultural_preservation": "নবান্নের ঐতিহ্য।"
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "কৃষক ফসল কাটার আনন্দ ও মই রোগের দুঃখ বন্ধুকে বলে।",
+    "key_takeaways": [
+      "নবান্ন: ফসলের উৎসব",
+      "কৃষক: পরিশ্রমী",
+      "ছন্দ: অক্ষরবৃত্ত"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও প্রেক্ষাপট",
+      "দিন ২: শব্দার্থ ও অলংকার",
+      "দিন ৩: MCQ চর্চা",
+      "দিন ৪: তুলনা ও প্রেক্ষাপট",
+      "দিন ৫: লং প্রশ্নের উত্তর"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["আন্তরিকতা", "ফসলের আনন্দ", "দুঃখের সুর"],
+      "tone": "আবেগময়, গ্রামীণ",
+      "tips": ["কৃষকের কণ্ঠে পড়ুন", "শেষে ধীরে"]
+    }
+  },
+  "short_notes": {
+    "high_yield_topics": [
+      {"topic": "নবান্ন উৎসব", "rationale": "সাংস্কৃতিক গুরুত্ব"},
+      {"topic": "কৃষকের সংগ্রাম", "rationale": "বাস্তবতা"},
+      {"topic": "চিত্রকল্প", "rationale": "গ্রামীণ চিত্র"}
+    ],
+    "themes": "কৃষকজীবন, নবান্ন, প্রকৃতি",
+    "literary_devices": "চিত্রকল্প, রূপক, আলাপচারিতা",
+    "structure": "৫ স্তবক, ১৯ লাইন",
+    "key_lines": "পাঁচরঙা ধানে..."
+  },
+  "question_answer_pairs": [
+    {
+      "question": "কৃষকের জীবনের কোন দিক ফুটে উঠেছে?",
+      "answer": "পরিশ্রম, দুর্যোগ, নবান্নের আনন্দ ও মই রোগের দুঃখ।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "নবান্ন উৎসবের বর্ণনা কেমন?",
+      "answer": "আনন্দ, আল্পনা, মরাই ভর্তি, লক্ষ্মীর আগমন।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কৃষকের আত্মোপলব্ধি কীভাবে প্রকাশিত?",
+      "answer": "‘তুচ্ছ ধানের গল্প’ বলে ক্ষমা চেয়ে।",
+      "difficulty": "Medium"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "‘নবান্ন’ কবিতার রচয়িতা কে?",
+      "options": ["যতীন্দ্রনাথ সেনগুপ্ত", "রবীন্দ্রনাথ", "নজরুল", "জীবনানন্দ"],
+      "correct_answer": "যতীন্দ্রনাথ সেনগুপ্ত",
+      "explanation": "গ্রামীণ জীবনের বাস্তবধর্মী রচনা।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "নবান্ন উৎসব কোন মাসে?",
+      "options": ["কার্তিক", "অঘ্রান", "আশ্বিন", "ভাদ্র"],
+      "correct_answer": "অঘ্রান",
+      "explanation": "‘ধান্যের ঘ্রাণে ভরা অঘ্রানে’।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘মই’ শব্দটি কী বোঝায়?",
+      "options": ["ফসলের রোগ", "সরঞ্জাম", "বৃষ্টির অভাব", "শস্যভাণ্ডার"],
+      "correct_answer": "ফসলের রোগ",
+      "explanation": "কৃষকের দুঃখের কারণ।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার ছন্দ কী?",
+      "options": ["মাত্রাবৃত্ত", "অক্ষরবৃত্ত", "অমিত্রাক্ষর", "স্বরবৃত্ত"],
+      "correct_answer": "অক্ষরবৃত্ত",
+      "explanation": "১৪-১২ মাত্রার চরণ।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কৃষকের সংগ্রাম কীভাবে ফুটে উঠেছে?",
+      "options": ["বন্যার বিরুদ্ধে লড়াই", "শহরে কাজ", "বাজারে বিক্রি", "যন্ত্র ব্যবহার"],
+      "correct_answer": "বন্যার বিরুদ্ধে লড়াই",
+      "explanation": "বন্যাধারা বাঁধা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘পাঁচরঙা ধানে’ লাইনে কোন অলংকার?",
+      "options": ["উপমা", "চিত্রকল্প", "প্রতীক", "পুনরুক্তি"],
+      "correct_answer": "চিত্রকল্প",
+      "explanation": "রঙিন ফসলের চিত্র।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতায় কয়টি স্তবক?",
+      "options": ["৩", "৫", "৭", "৯"],
+      "correct_answer": "৫",
+      "explanation": "মোট ৫ স্তবক।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "‘লক্ষ্মী’ শব্দটি কী বোঝায়?",
+      "options": ["দেবী", "সমৃদ্ধি", "ফসল", "আল্পনা"],
+      "correct_answer": "সমৃদ্ধি",
+      "explanation": "কৃষির সমৃদ্ধি।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতাটি কোন সাহিত্যিক আন্দোলনের?",
+      "options": ["মধ্যযুগীয়", "রোমান্টিক-বাস্তবধর্মী", "পরাবাস্তবতা", "আধুনিকতাবাদ"],
+      "correct_answer": "রোমান্টিক-বাস্তবধর্মী",
+      "explanation": "গ্রামীণ চিত্রায়ণ।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার টোন কী?",
+      "options": ["বিষাদময়", "আন্তরিক", "হাস্যকর", "রোমান্টিক"],
+      "correct_answer": "আন্তরিক",
+      "explanation": "কৃষকের আবেগপ্রবণ কণ্ঠ।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘আল্পনা’ কী?",
+      "options": ["শস্যভাণ্ডার", "মেঝে শিল্প", "সরঞ্জাম", "রোগ"],
+      "correct_answer": "মেঝে শিল্প",
+      "explanation": "উৎসবের সজ্জা।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "কবিতায় কয়টি লাইন?",
+      "options": ["১৫", "১৯", "২৩", "২৭"],
+      "correct_answer": "১৯",
+      "explanation": "মোট ১৯ লাইন।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "কৃষকের আশা কীভাবে প্রকাশিত?",
+      "options": ["ফসল ঘরে তোলা", "বাজারে বিক্রি", "জমি কেনা", "চাকরি"],
+      "correct_answer": "ফসল ঘরে তোলা",
+      "explanation": "‘ফসলটা নাবি’।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘বুকের রক্ত জল কোরে’ লাইনে কোন অলংকার?",
+      "options": ["রূপক", "অতিশয়োক্তি", "উপমা", "চিত্রকল্প"],
+      "correct_answer": "অতিশয়োক্তি",
+      "explanation": "তীব্র পরিশ্রম।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কোন মাসের উল্লেখ নেই?",
+      "options": ["বৈশাখ", "ফাল্গুন", "আষাঢ়", "শ্রাবণ"],
+      "correct_answer": "ফাল্গুন",
+      "explanation": "ফাল্গুন বাদে অন্য মাস উল্লিখিত।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কৃষকের দুঃখের প্রধান কারণ?",
+      "options": ["মই পড়া", "বিক্রি না হওয়া", "বৃষ্টির অভাব", "জমি হারানো"],
+      "correct_answer": "মই পড়া",
+      "explanation": "‘মই প’ড়ে গেছে’।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘মরাই’ শব্দটি কী?",
+      "options": ["শস্যভাণ্ডার", "রোগ", "সরঞ্জাম", "সজ্জা"],
+      "correct_answer": "শস্যভাণ্ডার",
+      "explanation": "ধান মাড়াইয়ের স্থান।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "নবান্ন উৎসবের অংশ নয় কোনটি?",
+      "options": ["আল্পনা", "মরাই", "মাঠের কাজ", "আনন্দ"],
+      "correct_answer": "মাঠের কাজ",
+      "explanation": "‘বন্ধ মাঠের কাজ’।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কৃষকের আবেগ কী?",
+      "options": ["আশা ও আতঙ্ক", "ঈর্ষা", "গর্ব", "উদাসীনতা"],
+      "correct_answer": "আশা ও আতঙ্ক",
+      "explanation": "‘আশা-আতঙ্কে’।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘দাওয়ার খুঁটিতে ঠেস্ দিয়ে বসো’ কী বোঝায়?",
+      "options": ["আলাপের আমন্ত্রণ", "বিরতি", "অসম্মান", "দুঃখ"],
+      "correct_answer": "আলাপের আমন্ত্রণ",
+      "explanation": "আন্তরিক গল্পের শুরু।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কৃষকের পরিশ্রমের ফল কী?",
+      "options": ["পাঁচরঙা ধান", "বন্যাধারা", "আল্পনা", "মই"],
+      "correct_answer": "পাঁচরঙা ধান",
+      "explanation": "ফসলের সাফল্য।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "ফসল কাটার ঋতু কোনটি?",
+      "options": ["বর্ষা", "হেমন্ত", "শরৎ", "গ্রীষ্ম"],
+      "correct_answer": "হেমন্ত",
+      "explanation": "অঘ্রানে ফসল কাটা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কৃষকের কোন কাজ উল্লেখিত?",
+      "options": ["বন্যাধারা বাঁধা", "বাজারে বিক্রি", "জমি কেনা", "শহরে যাওয়া"],
+      "correct_answer": "বন্যাধারা বাঁধা",
+      "explanation": "‘বালির বাঁধনে’।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "গ্রামীণ সংস্কৃতির অংশ কোনটি?",
+      "options": ["আল্পনা", "মই", "বন্যাধারা", "খামার"],
+      "correct_answer": "আল্পনা",
+      "explanation": "উৎসবের সজ্জা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কৃষকের আত্মোপলব্ধি কোন লাইনে?",
+      "options": ["ক্ষমা করো সখা...", "পাঁচরঙা ধানে...", "ধান্যের ঘ্রাণে...", "এসেছ বন্ধু..."],
+      "correct_answer": "ক্ষমা করো সখা...",
+      "explanation": "‘তুচ্ছ ধানের গল্প’।",
+      "difficulty": "Medium"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "নবান্ন কার্তিক মাসে হয়।",
+      "correct_answer": false,
+      "explanation": "অঘ্রান মাসে।"
+    },
+    {
+      "statement": "ফসল মই রোগে ক্ষতিগ্রস্ত।",
+      "correct_answer": true,
+      "explanation": "‘মই প’ড়ে গেছে’।"
+    },
+    {
+      "statement": "কবিতা মাত্রাবৃত্ত ছন্দে।",
+      "correct_answer": false,
+      "explanation": "অক্ষরবৃত্ত।"
+    },
+    {
+      "statement": "আল্পনা উৎসবের অংশ।",
+      "correct_answer": true,
+      "explanation": "আঙিনায় সজ্জা।"
+    },
+    {
+      "statement": "কৃষক গল্প তুচ্ছ মনে করে।",
+      "correct_answer": true,
+      "explanation": "‘তুচ্ছ ধানের গল্প’।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "নবান্ন উৎসব ______ মাসে হয়।",
+      "correct_answer": "অঘ্রান",
+      "explanation": "‘ধান্যের ঘ্রাণে ভরা অঘ্রানে’।"
+    },
+    {
+      "question": "ফসল ______ রোগে ক্ষতিগ্রস্ত।",
+      "correct_answer": "মই",
+      "explanation": "‘মই প’ড়ে গেছে’।"
+    },
+    {
+      "question": "কবিতা ______ ছন্দে রচিত।",
+      "correct_answer": "অক্ষরবৃত্ত",
+      "explanation": "১৪-১২ মাত্রা।"
+    },
+    {
+      "question": "______ শব্দটি সমৃদ্ধির প্রতীক।",
+      "correct_answer": "লক্ষ্মী",
+      "explanation": "কৃষির সমৃদ্ধি।"
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "নবান্ন কী?",
+      "back": "নতুন ফসলের উৎসব, অঘ্রান মাসে।"
+    },
+    {
+      "front": "কবিতার ছন্দ?",
+      "back": "অক্ষরবৃত্ত, ১৪-১২ মাত্রা।"
+    },
+    {
+      "front": "‘মই’ শব্দের অর্থ?",
+      "back": "ফসলের রোগ, ক্ষতির কারণ।"
+    },
+    {
+      "front": "প্রধান চিত্রকল্প?",
+      "back": "পাঁচরঙা ধানে ছক্-কাটা মাঠ।"
+    },
+    {
+      "front": "কৃষকের আত্মোপলব্ধি?",
+      "back": "‘তুচ্ছ ধানের গল্প’ বলে ক্ষমা।"
+    }
+  ],
+  "mnemonics": [
+    {
+      "concept": "নবান্ন উৎসবের উপাদান",
+      "mnemonic": "আআমল: আল্পনা, আনন্দ, মরাই, লক্ষ্মী।",
+      "explanation": "নবান্নের প্রধান উপাদান মনে রাখতে।"
+    },
+    {
+      "concept": "কবিতার ছন্দ",
+      "mnemonic": "অক্ষর ১৪-১২: অক্ষরবৃত্ত, ১৪-১২ মাত্রা।",
+      "explanation": "ছন্দের গঠন মনে রাখতে।"
+    },
+    {
+      "concept": "কৃষকের সংগ্রাম",
+      "mnemonic": "ববপা: বন্যা, বালির বাঁধ, পাণ্ডু চারা।",
+      "explanation": "কৃষকের কাজ মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {
+      "task": "কবিতার সারাংশ ও প্রেক্ষাপট",
+      "status": "Incomplete",
+      "notes": "গ্রামীণ জীবন ও নবান্ন বোঝা।"
+    },
+    {
+      "task": "গুরুত্বপূর্ণ লাইন ও অলংকার",
+      "status": "Incomplete",
+      "notes": "চিত্রকল্প, রূপক মুখস্থ।"
+    },
+    {
+      "task": "MCQ ও T/F চর্চা",
+      "status": "Incomplete",
+      "notes": "২৫টি MCQ সমাধান।"
+    },
+    {
+      "task": "লং প্রশ্নের উত্তর",
+      "status": "Incomplete",
+      "notes": "কৃষকের জীবন ও উৎসবের উত্তর লিখুন।"
+    },
+    {
+      "task": "শব্দার্থ ও তুলনা",
+      "status": "Incomplete",
+      "notes": "নবান্ন, মই, রবীন্দ্রনাথের সঙ্গে তুলনা।"
+    }
+  ],
+  "sample_essay_answer": {
+    "question": "‘নবান্ন’ কবিতায় কৃষকজীবনের বাস্তবতা কীভাবে ফুটে উঠেছে?",
+    "answer": "যতীন্দ্রনাথ সেনগুপ্তের ‘নবান্ন’ কবিতায় কৃষকজীবনের বাস্তবতা পরিশ্রম, দুর্যোগ ও আনন্দ-দুঃখের দ্বৈততার মাধ্যমে ফুটে উঠেছে। কৃষক বৈশাখ থেকে আশ্বিন পর্যন্ত বন্যা ও খরার বিরুদ্ধে লড়াই করে, ‘বুকের রক্ত জল কোরে’ চারা সেচে। ‘পাঁচরঙা ধানে ছক্-কাটা মাঠ’ তার পরিশ্রমের ফল, কিন্তু ‘মই’ রোগে ফসল নষ্ট হয়। নবান্ন উৎসবে আল্পনা ও মরাই ভর্তি শস্য গ্রামীণ সমৃদ্ধি দেখায়, তবে দুর্যোগের বেদনা কৃষকের জীবনের অংশ। আলাপচারিতা ও চিত্রকল্পে কবিতা গ্রামীণ জীবনের সত্যতা তুলে ধরে।"
+  }
+}

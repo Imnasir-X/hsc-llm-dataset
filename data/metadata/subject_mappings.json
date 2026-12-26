@@ -1,0 +1,14 @@
+{
+  "science": [
+    "physics", "chemistry", "biology", "higher_math", "statistics"
+  ],
+  "commerce": [
+    "accounting", "finance_banking_insurance", "business_org_management", "economics", "production_management_marketing", "statistics"
+  ],
+  "arts": [
+    "history", "islamic_history", "civics_good_governance", "economics", "sociology", "logic", "social_work", "home_science", "statistics"
+  ],
+  "compulsory": [
+    "bangla", "english", "ict"
+  ]
+}

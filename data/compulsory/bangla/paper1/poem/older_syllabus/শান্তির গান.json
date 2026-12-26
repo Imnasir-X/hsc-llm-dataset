@@ -1,0 +1,552 @@
+{
+  "poem_metadata": {
+    "chapter_title": "শান্তির গান",
+    "english_title": "Song of Peace",
+    "type": "poem",
+    "author": "মহাদেব সাহা",
+    "english_author": "Mahadev Saha",
+    "book": "বাংলা সাহিত্যপাঠ (একাদশ-দ্বাদশ শ্রেণি)",
+    "book_english": "Bengali Literature Reader (Grades 11-12)",
+    "class_level": "Class 11-12",
+    "class_level_note": "এই কবিতাটি বাংলাদেশের জাতীয় শিক্ষাক্রম অনুযায়ী একাদশ-দ্বাদশ শ্রেণির পাঠ্যসূচিতে অন্তর্ভুক্ত।",
+    "publication_date": "1980s",
+    "genre": "আধুনিক রাজনৈতিক কবিতা (Modern Political Poetry)"
+  },
+  "poem_text": {
+    "original": [
+      "এই পৃথিবীতে আমরা শান্তি চাই",
+      "আমরা এশিয়ার কৃষক",
+      "এই পৃথিবীতে আমরা শান্তি চাই",
+      "আমরা আফ্রিকার শ্রমিক",
+      "এই পৃথিবীতে আমরা শান্তি চাই",
+      "আমরা ইউরোপের শিশু",
+      "আমরা শান্তি চাই;",
+      "আমাদের সকলের সমবেত প্রার্থনা আজ – শান্তি।",
+      "এই শান্তির জন্যে মিউনিখ শহরে তোলপাড় করেছি আমরা",
+      "এই শান্তির জন্যে ইতালির রাজপথে করেছি দীর্ঘ মিছিল",
+      "এই শান্তির জন্যে নিউইয়র্ক শহরে বিক্ষোভ করেছি অসংখ্য মানুষ",
+      "এই শান্তির জন্যে আমরা আফ্রিকার শিশু",
+      "প্যালেস্টাইনের কিশোর আর নামিবিয়ার যুবক কতো বিনিদ্র রাত কাটিয়েছি,",
+      "আবার এই শান্তির জন্যে বাংলার দুঃখিনী মায়ের চোখে ঘুম নেই।",
+      "সবুজ শস্যক্ষেত, সদ্যফোটা ফুল ও শিশুর হাসির জন্যে",
+      "পৃথিবী জুড়ে আমরা চাই শান্তিকল্যাণ।",
+      "শান্তি চাই যারা শিশুদের ভালোবাসি",
+      "শান্তি চাই যারা রাজা গোলাপ ভালোবাসি:",
+      "শান্তি চাই যারা লুমুম্বা, আলেন্দে ও শেখ মুজিবের নির্মম মৃত্যুর জন্য কাঁদি",
+      "শান্তি চাই যারা পিকাসোর গোয়ের্নিকার কথা ভাবি",
+      "এই পৃথিবীতে আমরা শান্তি চাই—",
+      "শিশুদের পদধ্বনির মতো শান্তি",
+      "বকুল ঝরে পড়ার মতো শান্তি",
+      "রজনীগন্ধার খোলা পাপড়ির মতো শান্তি।",
+      "আমরা হিরোশিমা-নাগাসাকির ব্যথিত আত্মা",
+      "আমরা শান্তি চাই;",
+      "আমরা ভিয়েতনাম ও বাংলাদেশের স্বাধীনতা যুদ্ধের শহিদ",
+      "আমরা শান্তি চাই;",
+      "আমরা শোকাহত মায়ের চোখের জল",
+      "বোনের ক্রন্দন, স্ত্রীর শোকাশ্র",
+      "আমরা শান্তি চাই;",
+      "আমরা কবিতা ভালোবাসি",
+      "আমরা শান্তি চাই;",
+      "আমরা শিল্প ও জীবন ভালোবাসি",
+      "আমরা শান্তি চাই;",
+      "আমরা এখনো মানুষের হৃদয় ও মনুষ্যত্বে সমান বিশ্বাসী",
+      "আমরা শান্তি চাই।"
+    ],
+    "transliteration": [
+      "Ei prithibite amra shanti chai",
+      "Amra eshiar krishok",
+      "Ei prithibite amra shanti chai",
+      "Amra afrikar shromik",
+      "Ei prithibite amra shanti chai",
+      "Amra europ-er shishu",
+      "Amra shanti chai;",
+      "Amader shokoler shombeto prarthana aj – shanti.",
+      "Ei shantir jonnye munich shohore tolpod korechi amra",
+      "Ei shantir jonnye itali-r rajpothe korechi dirgho michil",
+      "Ei shantir jonnye newyork shohore bikkhobh korechi oshonkhyo manush",
+      "Ei shantir jonnye amra afrikar shishu",
+      "Palestiner kishor ar namibiar jubok koto binidro raat katiyechi,",
+      "Abar ei shantir jonnye banglar dukhini mayer chokhe ghum nei.",
+      "Shobuj shosyokhet, soddophota phul o shishur hasir jonnye",
+      "Prithibi jure amra chai shantikollan.",
+      "Shanti chai jara shishuder bhalobashi",
+      "Shanti chai jara raja golap bhalobashi:",
+      "Shanti chai jara lumumba, allende o sheikh mujiber nirmom mrityur jonnye kandi",
+      "Shanti chai jara picasso-r guernica-r kotha bhabi",
+      "Ei prithibite amra shanti chai—",
+      "Shishuder pododhwonir moto shanti",
+      "Bokul jhore porar moto shanti",
+      "Rojonigandhar khola paprir moto shanti.",
+      "Amra hiroshima-nagasakir byathito atma",
+      "Amra shanti chai;",
+      "Amra vietnam o bangladesher swadhinota juddher shohid",
+      "Amra shanti chai;",
+      "Amra shokahoto mayer chokher jol",
+      "Boner krondon, strir shokashru",
+      "Amra shanti chai;",
+      "Amra kobita bhalobashi",
+      "Amra shanti chai;",
+      "Amra shilpo o jibon bhalobashi",
+      "Amra shanti chai;",
+      "Amra ekhono manusher hridoy o monushyotwe shoman bisshashi",
+      "Amra shanti chai."
+    ],
+    "english_translation": [
+      "In this world, we want peace",
+      "We, the farmers of Asia",
+      "In this world, we want peace",
+      "We, the workers of Africa",
+      "In this world, we want peace",
+      "We, the children of Europe",
+      "We want peace;",
+      "Our collective prayer today – peace.",
+      "For this peace, we stirred Munich city",
+      "For this peace, we marched long processions on Italy’s streets",
+      "For this peace, countless people protested in New York city",
+      "For this peace, we, the children of Africa",
+      "The youth of Palestine and Namibia spent countless sleepless nights,",
+      "And for this peace, the sorrowful mothers of Bengal have no sleep in their eyes.",
+      "For green fields, freshly bloomed flowers, and children’s smiles",
+      "Across the world, we seek the welfare of peace.",
+      "We want peace, those who love children",
+      "We want peace, those who love king roses:",
+      "We want peace, those who weep for the brutal deaths of Lumumba, Allende, and Sheikh Mujib",
+      "We want peace, those who think of Picasso’s Guernica",
+      "In this world, we want peace—",
+      "Peace like the sound of children’s footsteps",
+      "Peace like the falling of bokul flowers",
+      "Peace like the open petals of tuberose.",
+      "We, the anguished souls of Hiroshima-Nagasaki",
+      "We want peace;",
+      "We, the martyrs of Vietnam and Bangladesh’s liberation wars",
+      "We want peace;",
+      "We, the tears in the eyes of grieving mothers",
+      "The cries of sisters, the sorrowful tears of wives",
+      "We want peace;",
+      "We love poetry",
+      "We want peace;",
+      "We love art and life",
+      "We want peace;",
+      "We still believe equally in the human heart and humanity",
+      "We want peace."
+    ],
+    "word_by_word_translation": [
+      {"পৃথিবীতে": "in the world", "শান্তি": "peace", "চাই": "want"},
+      {"কৃষক": "farmer", "শ্রমিক": "worker", "শিশু": "child"},
+      {"মিছিল": "procession", "বিক্ষোভ": "protest", "বিনিদ্র": "sleepless"},
+      {"শস্যক্ষেত": "grain field", "সদ্যফোটা": "freshly bloomed", "কল্যাণ": "welfare"},
+      {"পদধ্বনি": "sound of footsteps", "পাপড়ি": "petal", "ব্যথিত": "anguished"}
+    ]
+  },
+  "summary": {
+    "comprehensive": "মহাদেব সাহার ‘শান্তির গান’ কবিতা বিশ্বব্যাপী শান্তির জন্য মানুষের সম্মিলিত আকাঙ্ক্ষা প্রকাশ করে। এশিয়ার কৃষক, আফ্রিকার শ্রমিক, ইউরোপের শিশু, বাংলার মা—সবাই শান্তি চায়। কবি যুদ্ধ, হিংসা ও নির্যাতনের বিরুদ্ধে প্রতিবাদ জানিয়ে শিশুর হাসি, ফুলের সৌন্দর্য ও মানবতার পক্ষে দাঁড়িয়েছেন। হিরোশিমা, ভিয়েতনাম, শেখ মুজিবের মৃত্যুর উল্লেখের মাধ্যমে কবি শান্তির জন্য ঐতিহাসিক ত্যাগের কথা স্মরণ করেন। উপমা ও পুনরাবৃত্তির মাধ্যমে শান্তিকে কোমল ও সর্বজনীন রূপে তুলে ধরা হয়েছে।",
+    "simplified": "কবিতায় কবি বলেন, সবাই শান্তি চায়—যুদ্ধ নয়, ভালোবাসা ও মানবতা চায়।",
+    "english_comprehensive": "Mahadev Saha’s ‘Song of Peace’ articulates humanity’s collective yearning for peace. Farmers of Asia, workers of Africa, children of Europe, and mothers of Bengal—all seek peace. The poet protests against war, violence, and oppression, advocating for children’s smiles, the beauty of flowers, and humanity. References to Hiroshima, Vietnam, and Sheikh Mujib’s death recall historical sacrifices for peace. Through similes and repetition, peace is portrayed as gentle and universal.",
+    "english_simplified": "The poem says everyone wants peace, not war, but love and humanity."
+  },
+  "theme": [
+    "বিশ্ব শান্তি ও মানবতা",
+    "যুদ্ধবিরোধী প্রতিবাদ",
+    "রাজনৈতিক সচেতনতা",
+    "শিশু ও নিরীহদের অধিকার",
+    "শিল্প ও সৌন্দর্যের প্রতি ভালোবাসা",
+    "ঐতিহাসিক ত্যাগের স্মরণ"
+  ],
+  "style": {
+    "language": "সহজ, সরাসরি, আবেগঘন",
+    "poetic_techniques": "পুনরাবৃত্তি, উপমা, ঐতিহাসিক অনুষঙ্গ, চিত্রকল্প",
+    "meter": "গদ্যছন্দ (Free verse)",
+    "tone": "আবেদনময়, প্রতিবাদী, আশাবাদী",
+    "stylistic_influence": "আধুনিক রাজনৈতিক ও মানবিক কবিতা",
+    "musical_quality": "আবৃত্তির জন্য উপযোগী"
+  },
+  "literary_devices": [
+    {
+      "device": "পুনরাবৃত্তি (Repetition)",
+      "description": "‘আমরা শান্তি চাই’ বাক্যের পুনরাবৃত্তি শান্তির আকাঙ্ক্ষাকে জোরালো করে।",
+      "examples": ["এই পৃথিবীতে আমরা শান্তি চাই", "আমরা শান্তি চাই"],
+      "significance": "শান্তির সর্বজনীন দাবি তুলে ধরে।"
+    },
+    {
+      "device": "উপমা (Simile)",
+      "description": "শান্তিকে কোমল বস্তুর সঙ্গে তুলনা।",
+      "examples": ["শিশুদের পদধ্বনির মতো শান্তি", "বকুল ঝরে পড়ার মতো শান্তি"],
+      "significance": "শান্তির নরম ও সুন্দর রূপ প্রকাশ।"
+    },
+    {
+      "device": "ঐতিহাসিক অনুষঙ্গ (Historical Allusion)",
+      "description": "ইতিহাসের ঘটনা ও ব্যক্তির উল্লেখ।",
+      "examples": ["হিরোশিমা-নাগাসাকি", "লুমুম্বা, আলেন্দে, শেখ মুজিব"],
+      "significance": "শান্তির জন্য ত্যাগের গুরুত্ব স্মরণ।"
+    },
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "description": "দৃশ্যমান চিত্র সৃষ্টি।",
+      "examples": ["সবুজ শস্যক্ষেত, সদ্যফোটা ফুল", "শোকাহত মায়ের চোখের জল"],
+      "significance": "শান্তির প্রয়োজনীয়তা দৃশ্যমান করে।"
+    },
+    {
+      "device": "অনুপ্রাস (Alliteration)",
+      "description": "একই ধ্বনির পুনরাবৃত্তি।",
+      "examples": ["শান্তি... শিশুদের", "বকুল... পড়ার"],
+      "significance": "কবিতার সংগীতময়তা বাড়ায়।"
+    }
+  ],
+  "structure": {
+    "form": "মুক্ত কবিতা (Free verse)",
+    "rhyme_scheme": "নেই",
+    "stanza_count": 1,
+    "line_count": 36,
+    "meter": "গদ্যছন্দ",
+    "organization": "বিশ্বব্যাপী শান্তির দাবি থেকে কোমল উপমায় উত্তরণ",
+    "progression": "রাজনৈতিক প্রতিবাদ থেকে নান্দনিক ও মানবিক আবেদন",
+    "detailed_structure": {
+      "part_1": "বিভিন্ন শ্রেণির মানুষের শান্তির দাবি (লাইন ১-৮)",
+      "part_2": "শান্তির জন্য বিশ্বব্যাপী প্রতিবাদ ও ত্যাগ (লাইন ৯-১৪)",
+      "part_3": "শান্তির জন্য প্রাকৃতিক ও মানবিক সৌন্দর্যের আকাঙ্ক্ষা (লাইন ১৫-২০)",
+      "part_4": "শান্তির কোমল উপমা ও ঐতিহাসিক স্মরণ (লাইন ২১-২৪)",
+      "part_5": "যুদ্ধের ক্ষতি ও শান্তির জন্য বিভিন্ন গোষ্ঠীর আকাঙ্ক্ষা (লাইন ২৫-৩৬)"
+    }
+  },
+  "historical_context": {
+    "author_background": "মহাদেব সাহা (জ. ১৯৪৪), বাংলাদেশের বিশিষ্ট কবি, মানবতা, শান্তি ও রাজনৈতিক সচেতনতার কবিতার জন্য পরিচিত। তাঁকে ‘মানবতার কবি’ বলা হয়।",
+    "social_context": "১৯৮০-এর দশকে বিশ্বব্যাপী শীতল যুদ্ধ, পারমাণবিক হুমকি, এবং আঞ্চলিক সংঘাত (প্যালেস্টাইন, নামিবিয়া) শান্তি আন্দোলনকে উস্কে দেয়। বাংলাদেশে মুক্তিযুদ্ধের স্মৃতি ও সামাজিক অস্থিরতা কবিতার পটভূমি।",
+    "literary_movement": "আধুনিক বাংলা সাহিত্যে রাজনৈতিক ও মানবিক সচেতনতা, শান্তিবাদী কবিতার উত্থান।"
+  },
+  "critical_reception": {
+    "contemporary_impact": "১৯৮০-এর দশকে কবিতাটি শান্তি আন্দোলনের প্রতীক হিসেবে জনপ্রিয়তা লাভ করে, বিশেষত তরুণদের মাঝে।",
+    "academic_value": "শিক্ষাবিদরা কবিতার সর্বজনীন আবেদন, ঐতিহাসিক উল্লেখ ও সাহিত্যিক কৌশলের প্রশংসা করেন।",
+    "modern_relevance": "আজকের বিশ্বে যুদ্ধ, সংঘাত ও পরিবেশগত সংকটের মুখে শান্তি ও মানবতার বার্তা প্রাসঙ্গিক।"
+  },
+  "important_lines": [
+    {
+      "line": "এই পৃথিবীতে আমরা শান্তি চাই",
+      "english": "In this world, we want peace",
+      "significance": "কবিতার কেন্দ্রীয় আহ্বান",
+      "literary_value": "পুনরাবৃত্তি ও সর্বজনীনতা",
+      "explanation": "বিভিন্ন শ্রেণির মানুষের শান্তির দাবিকে একত্রিত করে।"
+    },
+    {
+      "line": "শিশুদের পদধ্বনির মতো শান্তি",
+      "english": "Peace like the sound of children’s footsteps",
+      "significance": "শান্তির কোমল রূপ",
+      "literary_value": "উপমা ও চিত্রকল্প",
+      "explanation": "শান্তিকে শিশুর নরম পদধ্বনির সঙ্গে তুলনা করে এর সৌন্দর্য তুলে ধরে।"
+    },
+    {
+      "line": "আমরা হিরোশিমা-নাগাসাকির ব্যথিত আত্মা",
+      "english": "We, the anguished souls of Hiroshima-Nagasaki",
+      "significance": "যুদ্ধের ক্ষতির স্মরণ",
+      "literary_value": "ঐতিহাসিক অনুষঙ্গ",
+      "explanation": "যুদ্ধের ভয়াবহতা স্মরণ করে শান্তির প্রয়োজনীয়তা জোর দেয়।"
+    },
+    {
+      "line": "আমরা এখনো মানুষের হৃদয় ও মনুষ্যত্বে সমান বিশ্বাসী",
+      "english": "We still believe equally in the human heart and humanity",
+      "significance": "মানবতার প্রতি আশা",
+      "literary_value": "আশাবাদী টোন",
+      "explanation": "হিংসা সত্ত্বেও মানবতার প্রতি বিশ্বাস প্রকাশ করে।"
+    }
+  ],
+  "keywords": [
+    "শান্তি",
+    "মহাদেব সাহা",
+    "মানবতা",
+    "যুদ্ধবিরোধী",
+    "রাজনৈতিক সচেতনতা",
+    "হিরোশিমা",
+    "শেখ মুজিব",
+    "শিশু",
+    "উপমা",
+    "গদ্যছন্দ",
+    "প্রতিবাদ",
+    "বাংলা সাহিত্যপাঠ"
+  ],
+  "interpretation_levels": {
+    "literal": "বিশ্বের বিভিন্ন মানুষ শান্তি চায়।",
+    "metaphorical": "শান্তি হলো প্রকৃতি ও শিশুর সৌন্দর্যের প্রতীক।",
+    "philosophical": "যুদ্ধ ও হিংসার বিরুদ্ধে মানবতার জয়।",
+    "sociocultural": "১৯৮০-এর দশকে শান্তি আন্দোলনের প্রতিফলন।"
+  },
+  "educational_application": {
+    "class_activities": [
+      "কবিতার লাইন ব্যাখ্যা",
+      "ঐতিহাসিক উল্লেখ নিয়ে আলোচনা",
+      "শান্তির প্রাসঙ্গিকতা নিয়ে বিতর্ক"
+    ],
+    "discussion_questions": [
+      "কবিতায় শান্তির উপমাগুলো কী বোঝায়?",
+      "হিরোশিমা-নাগাসাকির উল্লেখ কেন গুরুত্বপূর্ণ?",
+      "আজকের বিশ্বে কবিতার বার্তা কতটা প্রাসঙ্গিক?"
+    ],
+    "writing_prompts": [
+      "শান্তির জন্য তোমার প্রতিবাদের গল্প লেখো।",
+      "কবিতার মানবতার বার্তা ব্যাখ্যা করো।"
+    ]
+  },
+  "comparative_analysis": {
+    "similar_works": [
+      {
+        "title": "সাম্যের গান",
+        "author": "কাজী নজরুল ইসলাম",
+        "similarities": "মানবতা ও সমতার বার্তা",
+        "differences": "নজরুলের কবিতা বিদ্রোহী, সাহার কবিতা শান্তিপ্রিয়"
+      },
+      {
+        "title": "প্রতিদান",
+        "author": "জসীমউদ্দীন",
+        "similarities": "মানবিক মূল্যবোধের উপর জোর",
+        "differences": "জসীমউদ্দীনের কবিতা গ্রামীণ, সাহার কবিতা বিশ্বব্যাপী"
+      }
+    ],
+    "thematic_connections": [
+      {
+        "theme": "শান্তি ও মানবতা",
+        "related_literary_works": "নজরুলের ‘বিদ্রোহী’, রবীন্দ্রনাথের ‘একলা চলো রে’",
+        "contemporary_relevance": "বিশ্বব্যাপী সংঘাতে শান্তির প্রয়োজন"
+      }
+    ]
+  },
+  "linguistic_analysis": {
+    "dialect_features": "মানক বাংলা, আন্তর্জাতিক শব্দের প্রভাব",
+    "archaic_terms": [
+      {"term": "শান্তিকল্যাণ", "meaning": "শান্তির মঙ্গল", "modern_equivalent": "শান্তি"}
+    ],
+    "rhyme_pattern": "নেই, মুক্ত কবিতা",
+    "syllabic_pattern": "অনিয়মিত, গদ্যছন্দ"
+  },
+  "teaching_resources": {
+    "recommended_age": "১৬-১৮ বছর",
+    "prerequisite_knowledge": "মুক্ত কবিতা ও রাজনৈতিক কবিতার ধারণা",
+    "learning_objectives": [
+      "শান্তির বার্তা বোঝা",
+      "ঐতিহাসিক উল্লেখ বিশ্লেষণ",
+      "সাহিত্যিক কৌশল চিহ্নিতকরণ",
+      "আধুনিক প্রাসঙ্গিকতা আলোচনা"
+    ],
+    "assessment_ideas": [
+      "সারাংশ লেখা",
+      "উপমা ব্যাখ্যা",
+      "শান্তি নিয়ে রচনা",
+      "MCQ পরীক্ষা"
+    ],
+    "multimedia_resources": [
+      "কবিতার আবৃত্তি",
+      "হিরোশিমা-নাগাসাকির প্রামাণ্য চিত্র",
+      "শান্তি আন্দোলনের ভিডিও"
+    ]
+  },
+  "model_training_metadata": {
+    "annotation_guidelines": {
+      "thematic_tagging": "শান্তি ও প্রতিবাদের ভাব চিহ্নিতকরণ",
+      "sentiment_analysis": "আবেগ ও প্রতিবাদী টোন নির্ধারণ",
+      "literary_device_identification": "উপমা ও অনুষঙ্গ চিহ্নিতকরণ",
+      "contextual_understanding": "১৯৮০-এর দশকের প্রেক্ষাপট"
+    },
+    "training_focus": {
+      "linguistic_patterns": "মানক বাংলা ও আন্তর্জাতিক শব্দ",
+      "emotional_intelligence": "প্রতিবাদ ও আশার মিশ্রণ",
+      "cultural_context": "শান্তি আন্দোলনের পটভূমি",
+      "metaphorical_reasoning": "উপমার অর্থ উদ্ধার"
+    },
+    "data_augmentation_strategies": {
+      "paraphrasing": "বিভিন্ন বাক্যে একই অর্থ",
+      "translation_pairs": "বাংলা-ইংরেজি জোড়",
+      "dialect_variations": "উপভাষায় রূপান্তর",
+      "modernization": "প্রাচীন শব্দের সমতুল্য"
+    },
+    "evaluation_metrics": {
+      "thematic_accuracy": "শান্তির ভাব চিহ্নিতকরণ",
+      "semantic_coherence": "অর্থগত সামঞ্জস্য",
+      "cultural_sensitivity": "ঐতিহাসিক সংবেদনশীলতা",
+      "linguistic_fidelity": "মূল ভাষার বৈশিষ্ট্য"
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "কবি বলেন, সবাই শান্তি চায়—কৃষক, শ্রমিক, শিশু, মা। যুদ্ধের বদলে ভালোবাসা চাই।",
+    "key_takeaways": [
+      "শান্তি: সবার স্বপ্ন",
+      "মুক্ত কবিতা: গদ্যছন্দ",
+      "উপমা: শান্তির সৌন্দর্য"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও প্রেক্ষাপট",
+      "দিন ২: উপমা ও অনুষঙ্গ",
+      "দিন ৩: MCQ চর্চা",
+      "দিন ৪: তুলনা ও প্রাসঙ্গিকতা",
+      "দিন ৫: লং প্রশ্নের উত্তর"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["শান্তি চাই", "উপমা", "প্রতিবাদ"],
+      "tone": "আবেগময় ও আবেদনময়",
+      "tips": ["পুনরুক্তিতে জোর", "ধীরে পড়ুন"]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "শান্তিকল্যাণ",
+      "transliteration": "shantikollan",
+      "meaning": "শান্তির মঙ্গল",
+      "english": "Welfare of peace",
+      "usage": "পৃথিবী জুড়ে আমরা চাই শান্তিকল্যাণ",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "বিনিদ্র",
+      "transliteration": "binidro",
+      "meaning": "নিদ্রাহীন",
+      "english": "Sleepless",
+      "usage": "বিনিদ্র রাত কাটিয়েছি",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "পদধ্বনি",
+      "transliteration": "pododhwoni",
+      "meaning": "পায়ের শব্দ",
+      "english": "Sound of footsteps",
+      "usage": "শিশুদের পদধ্বনির মতো শান্তি",
+      "difficulty": "High"
+    },
+    {
+      "word": "শোকাশ্র",
+      "transliteration": "shokashru",
+      "meaning": "শোকের অশ্রু",
+      "english": "Tears of sorrow",
+      "usage": "স্ত্রীর শোকাশ্র",
+      "difficulty": "High"
+    }
+  ],
+  "question_answer_pairs": [
+    {
+      "question": "‘শান্তির গান’ কবিতার মূল ভাব কী?",
+      "answer": "বিশ্বব্যাপী শান্তি ও মানবতার জন্য সম্মিলিত আকাঙ্ক্ষা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতায় শান্তির উপমাগুলো কী কী?",
+      "answer": "শিশুদের পদধ্বনি, বকুল ঝরা, রজনীগন্ধার পাপড়ি।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতায় কোন ঐতিহাসিক ঘটনার উল্লেখ আছে?",
+      "answer": "হিরোশিমা-নাগাসাকি, ভিয়েতনাম ও বাংলাদেশের মুক্তিযুদ্ধ।",
+      "difficulty": "Medium"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "‘শান্তির গান’ কবিতার মূল ভাব কী?",
+      "options": ["প্রেম", "শান্তি", "বিদ্রোহ", "প্রকৃতি"],
+      "correct_answer": "শান্তি",
+      "explanation": "শান্তির জন্য আকাঙ্ক্ষা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার ছন্দ কী?",
+      "options": ["পয়ার", "গদ্যছন্দ", "অক্ষরবৃত্ত", "মাত্রাবৃত্ত"],
+      "correct_answer": "গদ্যছন্দ",
+      "explanation": "মুক্ত কবিতা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কোনটি শান্তির উপমা?",
+      "options": ["শস্যক্ষেত", "পদধ্বনি", "মিছিল", "শহিদ"],
+      "correct_answer": "পদধ্বনি",
+      "explanation": "‘শিশুদের পদধ্বনির মতো’।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কোন ঐতিহাসিক ঘটনার উল্লেখ আছে?",
+      "options": ["প্রথম বিশ্বযুদ্ধ", "হিরোশিমা", "ফরাসি বিপ্লব", "রুশ বিপ্লব"],
+      "correct_answer": "হিরোশিমা",
+      "explanation": "হিরোশিমা-নাগাসাকি।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কোনটি পুনরাবৃত্তির উদাহরণ?",
+      "options": ["আমরা শান্তি চাই", "শিশুদের পদধ্বনি", "সবুজ শস্যক্ষেত", "শোকাহত মায়ের"],
+      "correct_answer": "আমরা শান্তি চাই",
+      "explanation": "বারবার পুনরাবৃত্তি।",
+      "difficulty": "Medium"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "কবিতা গদ্যছন্দে রচিত।",
+      "correct_answer": true,
+      "explanation": "মুক্ত কবিতা।"
+    },
+    {
+      "statement": "কবিতায় পয়ার ছন্দ আছে।",
+      "correct_answer": false,
+      "explanation": "গদ্যছন্দ।"
+    },
+    {
+      "statement": "হিরোশিমার উল্লেখ আছে।",
+      "correct_answer": true,
+      "explanation": "ঐতিহাসিক অনুষঙ্গ।"
+    },
+    {
+      "statement": "কবিতার মূল ভাব প্রতিশোধ।",
+      "correct_answer": false,
+      "explanation": "শান্তি প্রধান।"
+    },
+    {
+      "statement": "শিশুদের পদধ্বনি শান্তির উপমা।",
+      "correct_answer": true,
+      "explanation": "কোমল উপমা।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "কবিতা ______ ছন্দে রচিত।",
+      "correct_answer": "গদ্যছন্দ",
+      "explanation": "মুক্ত কবিতা।"
+    },
+    {
+      "question": "শান্তির উপমা হলো ______।",
+      "correct_answer": "পদধ্বনি",
+      "explanation": "শিশুদের পদধ্বনি।"
+    },
+    {
+      "question": "কবিতায় ______-এর উল্লেখ আছে।",
+      "correct_answer": "হিরোশিমা",
+      "explanation": "ঐতিহাসিক ঘটনা।"
+    },
+    {
+      "question": "কবির নাম ______।",
+      "correct_answer": "মহাদেব সাহা",
+      "explanation": "কবিতার রচয়িতা।"
+    }
+  ],
+  "flashcards": [
+    {"front": "মূল ভাব?", "back": "শান্তি ও মানবতা।"},
+    {"front": "ছন্দ?", "back": "গদ্যছন্দ।"},
+    {"front": "উপমা?", "back": "পদধ্বনি, বকুল।"},
+    {"front": "ঐতিহাসিক ঘটনা?", "back": "হিরোশিমা, মুজিব।"},
+    {"front": "কবির উপাধি?", "back": "মানবতার কবি।"}
+  ],
+  "mnemonics": [
+    {
+      "concept": "উপমা",
+      "mnemonic": "পবর: পদধ্বনি, বকুল, রজনীগন্ধা।",
+      "explanation": "শান্তির উপমা মনে রাখতে।"
+    },
+    {
+      "concept": "ঐতিহাসিক উল্লেখ",
+      "mnemonic": "হিভি: হিরোশিমা, ভিয়েতনাম।",
+      "explanation": "ঘটনা মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {"task": "সারাংশ ও প্রেক্ষাপট", "status": "Incomplete", "notes": "শান্তি বোঝা।"},
+    {"task": "উপমা ও অনুষঙ্গ", "status": "Incomplete", "notes": "ঐতিহাসিক ঘটনা।"},
+    {"task": "MCQ চর্চা", "status": "Incomplete", "notes": "২০টি MCQ।"},
+    {"task": "লং প্রশ্ন", "status": "Incomplete", "notes": "শান্তির উত্তর।"},
+    {"task": "তুলনা", "status": "Incomplete", "notes": "নজরুল ও সাহা।"}
+  ],
+  "sample_essay_answer": {
+    "question": "‘শান্তির গান’ কবিতায় মহাদেব সাহা কীভাবে শান্তি ও মানবতার বার্তা তুলে ধরেছেন?",
+    "answer": "মহাদেব সাহার ‘শান্তির গান’ কবিতা শান্তি ও মানবতার সর্বজনীন বার্তা প্রচার করে। কবি ‘এই পৃথিবীতে আমরা শান্তি চাই’ লাইনের পুনরাবৃত্তির মাধ্যমে কৃষক, শ্রমিক, শিশু, মায়েদের শান্তির আকাঙ্ক্ষাকে একত্রিত করেন। উপমা যেমন ‘শিশুদের পদধ্বনির মতো শান্তি’ শান্তির কোমল রূপ তুলে ধরে। হিরোশিমা-নাগাসাকি, শেখ মুজিবের মৃত্যুর উল্লেখ ঐতিহাসিক ত্যাগ ও যুদ্ধের ক্ষতি স্মরণ করে। চিত্রকল্প (‘সবুজ শস্যক্ষেত, সদ্যফোটা ফুল’) শান্তির সৌন্দর্য ফুটিয়ে তোলে। ‘আমরা এখনো মানুষের হৃদয় ও মনুষ্যত্বে সমান বিশ্বাসী’ লাইনে কবি হিংসার মাঝেও মানবতার প্রতি আশা প্রকাশ করেন। গদ্যছন্দে রচিত এই কবিতা শান্তি আন্দোলনের প্রতীক হয়ে ওঠে।"
+  }
+}

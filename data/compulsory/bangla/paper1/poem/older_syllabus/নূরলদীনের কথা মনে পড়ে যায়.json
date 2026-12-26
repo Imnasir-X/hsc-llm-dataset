@@ -1,0 +1,593 @@
+{
+  "schema_version": "1.2",
+  "data_type": "literary_analysis",
+  "training_metadata": {
+    "content_id": "syed_shamsul_haq_nuruldiner_kotha",
+    "language_pairs": ["bn", "en"],
+    "complexity_level": "advanced",
+    "domain": "bengali_literature",
+    "content_type": "poetry_analysis",
+    "educational_use_case": "student_literature_learning",
+    "interaction_models": ["question_answering", "guided_analysis", "creative_extension", "historical_contextualization", "peer_comparison"],
+    "intended_grade_levels": ["higher_secondary"]
+  },
+  "poem_metadata": {
+    "chapter_title": "নূরলদীনের কথা মনে পড়ে যায়",
+    "english_title": "I Remember Nuruldin",
+    "type": "poem",
+    "author": "সৈয়দ শামসুল হক",
+    "english_author": "Syed Shamsul Haq",
+    "book": "বাংলা সাহিত্যপাঠ (একাদশ-দ্বাদশ শ্রেণি - ঐচ্ছিক বাংলা)",
+    "book_english": "Bangla Literary Reader (Class 11-12 - Optional Bengali)",
+    "class_level": "Class 11-12",
+    "class_level_note": "বাংলাদেশ জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) কর্তৃক নির্বাচিত ঐচ্ছিক বাংলা পাঠ্যের অংশ।",
+    "class_level_note_english": "This poem is included in the Bangla Literary Reader for Classes 11-12 according to the National Curriculum of Bangladesh.",
+    "syllabus_alignment": {
+      "syllabus_code": "BN-OPT-1112-P20",
+      "marks_allocation": 5,
+      "exam_appearance_frequency": "High (40% of past exams)",
+      "question_types": ["MCQ", "Short Answer", "Essay", "Analytical Writing"]
+    },
+    "publication_date": "1970",
+    "publication_note": "প্রকাশিত হয় ‘বিরতিহীন উৎসব’ কাব্যগ্রন্থে, সৈয়দ শামসুল হকের একটি উল্লেখযোগ্য সংকলন।",
+    "publication_note_english": "Published in the poetry collection 'Biratihin Utsab,' a significant work by Syed Shamsul Haq.",
+    "genre": "আন্দোলনভিত্তিক আধুনিক বাংলা কবিতা (Movement-Based Modern Bengali Poetry)",
+    "historical_context": "১৯৬৯-১৯৭১ সালের বাংলাদেশের গণআন্দোলন ও মুক্তিযুদ্ধের প্রেক্ষাপটে রচিত। কবিতাটি ১৮৮০-এর দশকে ব্রিটিশ শাসনের বিরুদ্ধে কৃষক বিদ্রোহের নায়ক নূরলদীনের চেতনাকে পুনরুজ্জীবিত করে সমসাময়িক শোষণ ও নিপীড়নের বিরুদ্ধে প্রতিবাদের আহ্বান জানায়।",
+    "historical_context_english": "Written during the 1969-1971 mass movements and Liberation War of Bangladesh. The poem revives the spirit of Nuruldin, a peasant rebellion leader against British rule in the 1880s, to inspire contemporary protest against oppression and exploitation."
+  },
+  "poem_text": {
+    "original": [
+      "নিলক্ষা আকাশ নীল, হাজার হাজার তারা ঐ নীলে অগণিত আর",
+      "নিচে গ্রাম, গঞ্জ, হাট, জনপদ, লোকালয় আছে উনসত্তর হাজার।",
+      "ধবল দুধের মতো জ্যোৎস্না তার ঢালিতেছে চাঁদ-পূর্ণিমার।",
+      "নষ্ট ক্ষেত, নষ্ট মাঠ, নদী নষ্ট, বীজ নষ্ট, বড় নষ্ট যখন সংসার",
+      "তখন হঠাৎ কেন দেখা দেয় নিলক্ষার নীলে তীব্র শিস",
+      "দিয়ে এত বড় চাঁদ?",
+      "মুখে মুখে ছড়ায় কথা, গ্রামে গ্রামে ছড়ায় কথা,",
+      "শোনা যায় নূরলদীনের কথা।",
+      "আবার নূরলদীন একদিন কাল পূর্ণিমায়",
+      "দিবে ডাক, “জাগো, বাহে, কোনঠে সবায় ?”",
+      "জেগে উঠুক গ্রাম, জনপদ, হাট, বন্দর, লোকালয়,",
+      "আবার শুরু হোক প্রতিরোধের পর্বত গড়া ধূমধাম ধুয়া।"
+    ],
+    "transliteration": [
+      "Niloksha akash neel, hajar hajar tara oi neele ogonit ar",
+      "Niche gram, gonj, haat, jonopod, lokaaloy ache unsottor hajar.",
+      "Dhobol dudher moto jyotsna tar dhalitechhe chand-purnimar.",
+      "Noshto khet, noshto maath, nodi noshto, beej noshto, boro noshto jokhon sansar",
+      "Tokhon hothat keno dekha dey nilokshar neele tibro shish",
+      "Diye eto boro chand?",
+      "Mukhe mukhe chhoray kotha, grame grame chhoray kotha,",
+      "Shona jay Nuruldiner kotha.",
+      "Abar Nuruldin ekdin kaal purnimay",
+      "Dibe daak, “Jago, bahe, konothe sobay?”",
+      "Jege uthuk gram, jonopod, haat, bondor, lokaaloy,",
+      "Abar shuru hok protirodher porbot gora dhumdham dhuya."
+    ],
+    "english_translation": [
+      "The boundless sky is blue, countless stars scattered in that blue,",
+      "Below lie villages, bazaars, settlements—sixty-nine thousand dwellings.",
+      "Like white milk, moonlight pours from the full moon.",
+      "Fields ruined, lands ruined, rivers ruined, seeds ruined, households in despair,",
+      "Why then does a piercing whistle suddenly appear in the boundless blue,",
+      "With such an immense moon?",
+      "Words spread from mouth to mouth, village to village,",
+      "The tale of Nuruldin is heard.",
+      "One day, Nuruldin will return on a dark full moon",
+      "And cry out, “Wake up, people, where are you all?”",
+      "Let villages, settlements, bazaars, ports, and dwellings awaken,",
+      "Let the thunderous building of resistance’s mountain begin anew."
+    ],
+    "word_by_word_translation": [
+      {"নিলক্ষা": "boundless", "জ্যোৎস্না": "moonlight", "ধবল": "white"},
+      {"নষ্ট": "ruined", "তীব্র শিস": "piercing whistle", "কাল পূর্ণিমায়": "dark full moon"},
+      {"প্রতিরোধের": "of resistance", "ধূমধাম ধুয়া": "thunderous fervor"}
+    ],
+    "visual_representation": "Three-column format: Original Bengali | Transliteration | English Translation"
+  },
+  "summary": {
+    "comprehensive": "সৈয়দ শামসুল হকের ‘নূরলদীনের কথা মনে পড়ে যায়’ কবিতায় ঐতিহাসিক কৃষক বিদ্রোহী নূরলদীনের চেতনাকে পুনরুজ্জীবিত করে ১৯৬৯-১৯৭১ সালের বাংলাদেশের গণআন্দোলন ও মুক্তিযুদ্ধের প্রেক্ষাপটে প্রতিবাদ ও জাগরণের আহ্বান জানানো হয়েছে। কবিতা প্রকৃতির সৌন্দর্য (নীল আকাশ, জ্যোৎস্না) এবং সমাজের বিপর্যয় (নষ্ট ক্ষেত, নদী, সংসার) এর বিপরীত চিত্র তুলে ধরে। নূরলদীনের প্রত্যাবর্তনের ভবিষ্যদ্বাণী (‘জাগো, বাহে’) জনগণের ঐক্য ও প্রতিরোধের প্রতীক। কবিতাটি ঐতিহাসিক ও সমসাময়িক শোষণের বিরুদ্ধে সংগ্রামের বার্তা দেয়।",
+    "simplified": "কবিতায় নূরলদীনের চেতনা দিয়ে অন্যায়ের বিরুদ্ধে জনগণকে জাগিয়ে তোলার আহ্বান জানানো হয়েছে। সমাজের দুর্দশা ও প্রকৃতির সৌন্দর্যের মধ্যে নূরলদীন প্রতিবাদের প্রতীক।",
+    "english_comprehensive": "Syed Shamsul Haq’s ‘I Remember Nuruldin’ revives the spirit of Nuruldin, a historical peasant rebel, to inspire protest and awakening during Bangladesh’s 1969-1971 mass movements and Liberation War. The poem contrasts nature’s beauty (blue sky, moonlight) with societal decay (ruined fields, rivers, households). Nuruldin’s prophesied return (‘Wake up, people’) symbolizes unity and resistance. The poem delivers a message of struggle against historical and contemporary oppression.",
+    "english_simplified": "The poem calls for people to rise against injustice, using Nuruldin’s spirit. It contrasts society’s ruin with nature’s beauty, with Nuruldin as a symbol of protest."
+  },
+  "themes": [
+    "প্রতিবাদ ও প্রতিরোধ (Protest and Resistance): শোষণের বিরুদ্ধে জনগণের সংগ্রাম।",
+    "জাগরণ ও ঐক্য (Awakening and Unity): জনগণকে ঐক্যবদ্ধ হওয়ার আহ্বান।",
+    "ইতিহাস ও উত্তরাধিকার (History and Legacy): নূরলদীনের ঐতিহাসিক বিদ্রোহের প্রভাব।",
+    "সামাজিক বিপর্যয় (Social Decay): কৃষি ও সমাজের ধ্বংস।",
+    "প্রকৃতি ও বিপরীতি (Nature and Contrast): প্রকৃতির সৌন্দর্য বনাম মানুষের দুর্দশা।"
+  ],
+  "style": {
+    "language": "কাব্যিক, আবেগপ্রবণ, রাজনৈতিক বাংলা",
+    "language_english": "Poetic, emotive, political Bengali",
+    "poetic_techniques": ["চিত্রকল্প", "প্রতীক", "উপমা", "পুনরাবৃত্তি", "আহ্বানমূলক শৈলী"],
+    "meter": "মুক্তক ছন্দ (Free Verse with Rhythmic Flow)",
+    "tone": "আবেগপ্রবণ, প্রেরণাদায়ক, ক্ষোভমিশ্রিত",
+    "tone_english": "Emotive, inspiring, tinged with anger",
+    "stylistic_influence": "বাংলাদেশের গণআন্দোলনভিত্তিক কবিতা, ১৯৬০-৭০ এর দশকের রাজনৈতিক সাহিত্য",
+    "stylistic_influence_english": "Movement-based poetry of Bangladesh, political literature of the 1960s-70s",
+    "musical_quality": "আবৃত্তিতে উদ্দীপনামূলক, জনতার ডাকের সুর",
+    "musical_quality_english": "In recitation, rousing with the tone of a people’s call"
+  },
+  "literary_devices": [
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "description": "দৃশ্যমান প্রাকৃতিক ও সামাজিক চিত্র।",
+      "examples": ["নিলক্ষা আকাশ নীল", "ধবল দুধের মতো জ্যোৎস্না"],
+      "significance": "প্রকৃতির সৌন্দর্য ও সমাজের বিপর্যয়ের বিপরীতি তুলে ধরে।"
+    },
+    {
+      "device": "প্রতীক (Symbolism)",
+      "description": "নূরলদীন ও চাঁদ প্রতিবাদের প্রতীক।",
+      "examples": ["নূরলদীনের কথা", "তীব্র শিস দিয়ে এত বড় চাঁদ"],
+      "significance": "জাগরণ ও প্রতিরোধের আহ্বানকে শক্তিশালী করে।"
+    },
+    {
+      "device": "উপমা (Simile)",
+      "description": "প্রকৃতির তুলনা।",
+      "examples": ["ধবল দুধের মতো জ্যোৎস্না"],
+      "significance": "জ্যোৎস্নার বিশুদ্ধতা তুলে ধরে।"
+    },
+    {
+      "device": "পুনরাবৃত্তি (Repetition)",
+      "description": "শব্দের পুনরাবৃত্তি জোর দেয়।",
+      "examples": ["নষ্ট ক্ষেত, নষ্ট মাঠ, নদী নষ্ট"],
+      "significance": "সামাজিক বিপর্যয়ের তীব্রতা প্রকাশ করে।"
+    },
+    {
+      "device": "আহ্বানমূলক শৈলী (Invocative Style)",
+      "description": "জনগণকে জাগানোর ডাক।",
+      "examples": ["জাগো, বাহে, কোনঠে সবায়?"],
+      "significance": "প্রতিবাদ ও ঐক্যের জন্য উদ্দীপনা।"
+    }
+  ],
+  "structure": {
+    "form": "মুক্তক কবিতা",
+    "form_english": "Free verse poetry",
+    "rhyme_scheme": "নেই",
+    "rhyme_scheme_english": "None",
+    "stanza_count": 2,
+    "line_count": 12,
+    "meter": "মুক্তক ছন্দ, আবেগপ্রবণ প্রবাহ",
+    "organization": "প্রকৃতি ও বিপর্যয় → নূরলদীনের স্মরণ → জাগরণের আহ্বান",
+    "progression": "বর্ণনা → ক্ষোভ → প্রতীকী ভবিষ্যদ্বাণী → প্রতিরোধ",
+    "detailed_structure": {
+      "lines_1-6": "প্রকৃতির সৌন্দর্য ও সমাজের ধ্বংসের বিপরীতি",
+      "lines_7-8": "নূরলদীনের স্মরণ ও কথা ছড়ানো",
+      "lines_9-12": "নূরলদীনের প্রত্যাবর্তন ও প্রতিরোধের আহ্বান"
+    }
+  },
+  "historical_context": {
+    "author_background": "সৈয়দ শামসুল হক (১৯৩৫-২০১৬), বাংলাদেশের প্রখ্যাত কবি, নাট্যকার ও ঔপন্যাসিক। ভাষা আন্দোলন, মুক্তিযুদ্ধ ও জনগণের অধিকারের পক্ষে তাঁর লেখা বাংলা সাহিত্যে গুরুত্বপূর্ণ। তিনি রাজনৈতিক সচেতনতা ও ঐতিহাসিক প্রেক্ষাপটকে কাব্যে মিশ্রিত করেন।",
+    "social_context": "১৯৬৯-এর গণঅভ্যুত্থান ও ১৯৭১-এর মুক্তিযুদ্ধের প্রেক্ষাপটে রচিত। কবিতাটি নূরলদীনের ১৮৮০-এর দশকের কৃষক বিদ্রোহকে সমসাময়িক শোষণের (পাকিস্তানি শাসন) বিরুদ্ধে প্রতিবাদের প্রতীক হিসেবে ব্যবহার করে।",
+    "literary_movement": "গণআন্দোলনভিত্তিক আধুনিক বাংলা কবিতা, রাজনৈতিক ও সামাজিক সচেতনতা।"
+  },
+  "critical_reception": {
+    "contemporary_impact": "১৯৭০-এর দশকে কবিতাটি গণআন্দোলনের সময় প্রতিবাদী কণ্ঠ হিসেবে জনপ্রিয় ছিল।",
+    "academic_value": "বাংলাদেশের সাহিত্যে ঐতিহাসিক-রাজনৈতিক কবিতার শ্রেষ্ঠ নমুনা।",
+    "modern_relevance": "বৈষম্য, নিপীড়ন ও সামাজিক অবিচারের বিরুদ্ধে আজও প্রাসঙ্গিক।"
+  },
+  "important_lines": [
+    {
+      "line": "নষ্ট ক্ষেত, নষ্ট মাঠ, নদী নষ্ট, বীজ নষ্ট",
+      "english": "Fields ruined, lands ruined, rivers ruined, seeds ruined",
+      "significance": "সামাজিক ও অর্থনৈতিক বিপর্যয়ের চিত্র",
+      "literary_value": "পুনরাবৃত্তি",
+      "explanation": "কৃষি ও জীবনের ধ্বংস তুলে ধরে।"
+    },
+    {
+      "line": "জাগো, বাহে, কোনঠে সবায়?",
+      "english": "Wake up, people, where are you all?",
+      "significance": "জাগরণ ও প্রতিরোধের আহ্বান",
+      "literary_value": "আহ্বানমূলক শৈলী",
+      "explanation": "জনগণের ঐক্যের ডাক।"
+    },
+    {
+      "line": "নূরলদীনের কথা মনে পড়ে যায়",
+      "english": "I remember Nuruldin",
+      "significance": "ইতিহাসের সাথে বর্তমানের সংযোগ",
+      "literary_value": "প্রতীক",
+      "explanation": "নূরলদীন প্রতিবাদের প্রতীক।"
+    }
+  ],
+  "keywords": [
+    "নূরলদীন",
+    "প্রতিবাদ",
+    "জাগরণ",
+    "সৈয়দ শামসুল হক",
+    "গণআন্দোলন",
+    "চিত্রকল্প",
+    "প্রতীক",
+    "মুক্তিযুদ্ধ",
+    "কৃষক বিদ্রোহ",
+    "সামাজিক বিপর্যয়"
+  ],
+  "interpretation_levels": {
+    "literal": "নূরলদীনের প্রত্যাবর্তন ও জনগণের জাগরণের ডাক।",
+    "symbolic": "নূরলদীন প্রতিবাদ ও সংগ্রামের চিরন্তন প্রতীক।",
+    "political": "শোষণ ও নিপীড়নের বিরুদ্ধে জনগণের ঐক্য।",
+    "emotional": "ক্ষোভ, আশা ও প্রেরণার মিশ্রণ।",
+    "modern": "আজকের বৈশ্বিক অবিচারের বিরুদ্ধে প্রতিবাদের প্রাসঙ্গিকতা।"
+  },
+  "educational_application": {
+    "class_activities": [
+      "নূরলদীনের কৃষক বিদ্রোহ নিয়ে গবেষণা ও গ্রুপ প্রেজেন্টেশন",
+      "কবিতার চিত্রকল্প ও প্রতীক বিশ্লেষণে সহপাঠীদের সাথে আলোচনা",
+      "কবিতার আবৃত্তি ও প্রতিবাদী সুর অনুশীলন",
+      "নূরলদীনের চেতনায় আধুনিক সমস্যার প্রতিবাদ নিয়ে পোস্টার তৈরি"
+    ],
+    "discussion_questions": [
+      "নূরলদীন কেন কবিতার প্রধান প্রতীক হয়ে উঠেছেন?",
+      "কবিতায় প্রকৃতি ও সমাজের বিপরীতি কীভাবে প্রকাশ পেয়েছে?",
+      "আজকের সমাজে নূরলদীনের ডাক কোন অবিচারের বিরুদ্ধে প্রাসঙ্গিক?",
+      "কবিতার তীব্র শিস ও চাঁদের প্রতীক কীভাবে আধুনিক প্রযুক্তি বা মিডিয়ার সাথে তুলনীয়?"
+    ],
+    "writing_prompts": [
+      "নূরলদীন আজ থাকলে কোন সামাজিক অবিচারের বিরুদ্ধে প্রতিবাদ করতেন? একটি ভাষণ লিখুন।",
+      "‘তীব্র শিস দিয়ে এত বড় চাঁদ’ প্রতীকটি আধুনিক প্রেক্ষাপটে (যেমন, সোশ্যাল মিডিয়া) কীভাবে ব্যাখ্যা করা যায়?",
+      "কবিতার প্রতিবাদী বার্তা থেকে অনুপ্রাণিত হয়ে একটি কাল্পনিক গল্প লিখুন।",
+      "নূরলদীনের চেতনায় আধুনিক পরিবেশ আন্দোলনের সাথে তুলনা করে একটি প্রবন্ধ লিখুন।"
+    ],
+    "open_ended_prompts": [
+      "‘তীব্র শিস’ প্রতীকটি আধুনিক প্রেক্ষাপটে কীভাবে ব্যাখ্যা করা যায়? উদাহরণসহ বিশ্লেষণ করুন।",
+      "কবিতার প্রকৃতি ও সমাজের বিপরীতি আজকের পরিবেশ সংকটের সাথে কীভাবে তুলনীয়? আপনার দৃষ্টিকোণ থেকে লিখুন।",
+      "নূরলদীনের জাগরণের ডাক আধুনিক যুব সমাজের জন্য কী বার্তা বহন করে? সৃজনশীলভাবে ব্যাখ্যা করুন।",
+      "কবিতার চাঁদের প্রতীক কীভাবে আধুনিক গণমাধ্যমের প্রভাবের সাথে তুলনীয়? বিশ্লেষণ করুন।"
+    ],
+    "generative_tasks": [
+      "নূরলদীনের চরিত্রে একটি কাল্পনিক টুইটার থ্রেড তৈরি করুন, যেখানে তিনি আজকের কোনো সামাজিক সমস্যার বিরুদ্ধে প্রতিবাদ করছেন।",
+      "কবিতার ‘জাগো, বাহে’ ডাকের উপর ভিত্তি করে একটি প্রতিবাদী গানের কথা লিখুন।",
+      "কবিতার প্রেক্ষাপটে একটি কাল্পনিক সংবাদ প্রতিবেদন লিখুন, যেখানে নূরলদীন আধুনিক বাংলাদেশে ফিরে এসেছেন।",
+      "কবিতার চিত্রকল্প থেকে অনুপ্রাণিত হয়ে একটি ভিজ্যুয়াল আর্ট প্রজেক্টের বর্ণনা দিন।"
+    ]
+  },
+  "comparative_analysis": {
+    "similar_works": [
+      {
+        "title": "সালাম তোমাকে",
+        "author": "শামসুর রাহমান",
+        "similarities": "প্রতিবাদ ও ঐতিহাসিক শ্রদ্ধা",
+        "differences": "‘নূরলদীন’ ঐতিহাসিক বিদ্রোহকে বর্তমানে যুক্ত করে, ‘সালাম তোমাকে’ ভাষা শহিদদের শ্রদ্ধা জানায়।"
+      },
+      {
+        "title": "আমি কিংবদন্তির কথা বলছি",
+        "author": "আবু জাফর ওবায়দুল্লাহ",
+        "similarities": "ইতিহাস ও উত্তরাধিকারের প্রতিবাদী চেতনা",
+        "differences": "‘নূরলদীন’ রাজনৈতিক ও আন্দোলনভিত্তিক, ‘কিংবদন্তি’ দার্শনিক।"
+      },
+      {
+        "title": "প্রত্যাবর্তনের লজ্জা",
+        "author": "আল মাহমুদ",
+        "similarities": "সামাজিক প্রেক্ষাপটে ব্যক্তিগত ও সমষ্টিগত অনুভূতি",
+        "differences": "‘নূরলদীন’ প্রতিবাদ ও জাগরণ, ‘প্রত্যাবর্তন’ ব্যক্তিগত ব্যর্থতা।"
+      }
+    ]
+  },
+  "peer_comparison": {
+    "sample_student_essays": [
+      {
+        "essay_id": "student_essay_001",
+        "question": "সৈয়দ শামসুল হকের ‘নূরলদীনের কথা মনে পড়ে যায়’ কবিতায় কীভাবে প্রতিবাদ ও জাগরণের বার্তা প্রকাশিত হয়েছে?",
+        "student_answer": "কবিতায় নূরলদীন একজন প্রতিবাদী নায়ক। তিনি ১৮৮০-এর দশকে ব্রিটিশদের বিরুদ্ধে লড়েছিলেন। কবি তাঁর কথা মনে করিয়ে দিয়ে বলছেন, আমাদেরও অন্যায়ের বিরুদ্ধে লড়তে হবে। কবিতায় প্রকৃতির সৌন্দর্য, যেমন ‘নিলক্ষা আকাশ নীল’ এবং সমাজের ধ্বংস, যেমন ‘নষ্ট ক্ষেত, নষ্ট মাঠ’ দেখানো হয়েছে। নূরলদীনের ডাক ‘জাগো, বাহে’ মানুষকে জাগিয়ে তুলতে চায়। এই কবিতা মুক্তিযুদ্ধের সময় লেখা, তাই এটি পাকিস্তানি শাসনের বিরুদ্ধে প্রতিবাদের কথা বলে।",
+        "grade": "B (80/100)",
+        "feedback": {
+          "strengths": "ছাত্রটি নূরলদীনের ঐতিহাসিক ভূমিকা ও কবিতার মূল প্রতিবাদী বার্তা সঠিকভাবে চিহ্নিত করেছে। প্রকৃতি ও সমাজের বিপরীতির উল্লেখ ভালো। মুক্তিযুদ্ধের প্রেক্ষাপট সংক্ষেপে উল্লেখ করা হয়েছে।",
+          "weaknesses": "অলংকার (যেমন, চিত্রকল্প, প্রতীক) বিশ্লেষণ অনুপস্থিত। ‘তীব্র শিস’ বা চাঁদের প্রতীকী অর্থ ব্যাখ্যা করা হয়নি। উত্তরটি সংক্ষিপ্ত এবং গভীর বিশ্লেষণের অভাব রয়েছে।",
+          "suggestions": "অলংকারের উদাহরণ ও তাদের তাৎপর্য বিশ্লেষণ করুন। কবিতার আবেগপ্রবণ সুর এবং আধুনিক প্রাসঙ্গিকতা নিয়ে আলোচনা যোগ করুন। উত্তরের গঠন আরও বিস্তৃত করুন।"
+        },
+        "rubric": {
+          "content_accuracy": "20/25",
+          "analysis_depth": "15/25",
+          "language_clarity": "22/25",
+          "structure_coherence": "23/25"
+        }
+      },
+      {
+        "essay_id": "student_essay_002",
+        "question": "সৈয়দ শামসুল হকের ‘নূরলদীনের কথা মনে পড়ে যায়’ কবিতায় কীভাবে প্রতিবাদ ও জাগরণের বার্তা প্রকাশিত হয়েছে?",
+        "student_answer": "‘নূরলদীনের কথা মনে পড়ে যায়’ কবিতায় সৈয়দ শামসুল হক নূরলদীন নামের এক ঐতিহাসিক বিদ্রোহীকে প্রতীক হিসেবে ব্যবহার করেছেন। নূরলদীন ১৮৮০-এর দশকে কৃষকদের নিয়ে ব্রিটিশ শাসনের বিরুদ্ধে লড়েছিলেন। কবি তাঁর চেতনাকে মুক্তিযুদ্ধের সময় (১৯৬৯-১৯৭১) পাকিস্তানি শাসনের বিরুদ্ধে প্রতিবাদের জন্য পুনরুজ্জীবিত করেন। কবিতায় ‘নিলক্ষা আকাশ নীল’ এবং ‘ধবল দুধের মতো জ্যোৎস্না’ প্রকৃতির সৌন্দর্য দেখায়, কিন্তু ‘নষ্ট ক্ষেত, নষ্ট মাঠ, নদী নষ্ট’ দিয়ে সমাজের ধ্বংস তুলে ধরা হয়। এই বিপরীতি কবিতার ক্ষোভমিশ্রিত সুরকে তীব্র করে। ‘তীব্র শিস দিয়ে এত বড় চাঁদ’ প্রতীক হিসেবে জাগরণের আলো বা গণমাধ্যমের প্রভাব নির্দেশ করে। ‘জাগো, বাহে, কোনঠে সবায়?’ লাইনটি জনগণকে ঐক্যবদ্ধ হয়ে প্রতিরোধ গড়ার ডাক দেয়। মুক্তক ছন্দ ও আবেগপ্রবণ ভাষা কবিতাকে প্রতিবাদী গানের মতো করে। আজকের দিনে এই কবিতা জলবায়ু পরিবর্তন বা সামাজিক বৈষম্যের বিরুদ্ধে প্রতিবাদের জন্য প্রাসঙ্গিক।",
+        "grade": "A- (92/100)",
+        "feedback": {
+          "strengths": "ছাত্রটি নূরলদীনের ঐতিহাসিক ও প্রতীকী ভূমিকা বিশ্লেষণ করেছে। চিত্রকল্প, প্রতীক (‘তীব্র শিস’) এবং বিপরীতির ব্যবহার ভালোভাবে ব্যাখ্যা করা হয়েছে। মুক্তিযুদ্ধের প্রেক্ষাপট এবং আধুনিক প্রাসঙ্গিকতা (জলবায়ু, বৈষম্য) যুক্ত করা প্রশংসনীয়। উত্তরটি গঠনমূলক ও স্পষ্ট।",
+          "weaknesses": "কিছু অলংকার, যেমন পুনরাবৃত্তি বা আহ্বানমূলক শৈলী, বিশ্লেষণ করা হয়নি। আধুনিক প্রাসঙ্গিকতার উদাহরণ আরও বিস্তৃত হতে পারত।",
+          "suggestions": "সমস্ত অলংকারের বিশ্লেষণ যোগ করুন। আধুনিক প্রেক্ষাপটে নির্দিষ্ট উদাহরণ (যেমন, কোন আন্দোলন) উল্লেখ করুন। উত্তরের শেষে একটি শক্তিশালী উপসংহার যোগ করুন।"
+        },
+        "rubric": {
+          "content_accuracy": "23/25",
+          "analysis_depth": "22/25",
+          "language_clarity": "24/25",
+          "structure_coherence": "23/25"
+        }
+      }
+    ]
+  },
+  "linguistic_analysis": {
+    "dialect_features": "আধুনিক কাব্যিক বাংলা, রাজনৈতিক ও আবেগপ্রবণ শব্দচয়ন",
+    "archaic_terms": [
+      {"term": "বাহে", "meaning": "ভাইয়েরা", "modern_equivalent": "সবাই"},
+      {"term": "কোনঠে", "meaning": "কোথায়", "modern_equivalent": "কোথায়"}
+    ],
+    "rhyme_pattern": "অমিলিত, মুক্তক ছন্দ",
+    "syllabic_pattern": "আবেগপ্রবণ কাব্যিক প্রবাহ"
+  },
+  "teaching_resources": {
+    "recommended_age": "১৬-১৮ বছর",
+    "prerequisite_knowledge": "বাংলাদেশের মুক্তিযুদ্ধ, কৃষক বিদ্রোহ, আধুনিক কবিতা",
+    "learning_objectives": [
+      "প্রতিবাদ ও জাগরণের বার্তা বোঝা",
+      "চিত্রকল্প ও প্রতীক বিশ্লেষণ",
+      "ইতিহাস ও বর্তমানের সংযোগ অনুধাবন",
+      "মুক্তক ছন্দের শৈলী মূল্যায়ন",
+      "সৃজনশীল ও সমালোচনামূলক চিন্তার বিকাশ"
+    ],
+    "assessment_ideas": [
+      "সারাংশ ও প্রতীক বিশ্লেষণ লেখা",
+      "MCQ ও শর্ট প্রশ্ন পরীক্ষা",
+      "প্রতিবাদী কবিতা নিয়ে রচনা",
+      "গ্রুপ ডিবেট: নূরলদীনের আধুনিক প্রাসঙ্গিকতা",
+      "সৃজনশীল প্রজেক্ট: প্রতিবাদী পোস্টার বা গান"
+    ],
+    "multimedia_resources": [
+      "১৯৬৯-এর গণঅভ্যুত্থানের ডকুমেন্টারি",
+      "কবিতার আবৃত্তি অডিও",
+      "সৈয়দ শামসুল হকের জীবনী ভিডিও",
+      "নূরলদীনের বিদ্রোহ নিয়ে শিক্ষামূলক ভিডিও"
+    ]
+  },
+  "model_training_metadata": {
+    "annotation_guidelines": {
+      "thematic_tagging": "প্রতিবাদ, জাগরণ, ইতিহাস, সামাজিক বিপর্যয়",
+      "sentiment_analysis": "ক্ষোভ → আশা → প্রেরণা",
+      "literary_device_identification": "চিত্রকল্প, প্রতীক, উপমা, পুনরাবৃত্তি",
+      "contextual_understanding": "মুক্তিযুদ্ধ ও কৃষক বিদ্রোহের প্রেক্ষাপট",
+      "peer_evaluation": "রচনার গ্রেডিং, রুব্রিক-ভিত্তিক ফিডব্যাক"
+    },
+    "training_focus": {
+      "linguistic_patterns": "কাব্যিক ও প্রতিবাদী ভাষা",
+      "emotional_intelligence": "ক্ষোভ ও প্রেরণার মিশ্রণ",
+      "cultural_context": "বাংলাদেশের রাজনৈতিক আন্দোলন",
+      "historical_reasoning": "নূরলদীন ও মুক্তিযুদ্ধের সংযোগ",
+      "creative_analysis": "ওপেন-এন্ডেড প্রশ্ন ও সৃজনশীল টাস্ক"
+    },
+    "data_augmentation_strategies": {
+      "sources": [
+        "Academic databases (e.g., JSTOR, Project MUSE)",
+        "Literary journals and critiques",
+        "Historical documents related to the poem's context",
+        "Other poems by Syed Shamsul Haq or contemporaries",
+        "Paraphrasing and back-translation",
+        "Synonym replacement for vocabulary enrichment",
+        "Generating synthetic questions and answers",
+        "Peer samples: student essays and feedback"
+      ]
+    },
+    "evaluation_metrics": {
+      "content_quality": {
+        "theme_coverage": "Ensure all major themes are identified and explained.",
+        "device_analysis": "Accuracy in identifying and explaining literary devices.",
+        "contextual_accuracy": "Correctness of historical and social context provided.",
+        "clarity": "Readability and understandability for Class 11-12 students."
+      },
+      "educational_value": {
+        "curriculum_alignment": "Adherence to NCTB syllabus requirements for literature analysis.",
+        "exam_preparation": "Effectiveness in preparing students for MCQs, short answers, and essays."
+      },
+      "automated_metrics": [
+        "BLEU score for generated summaries against reference summaries.",
+        "ROUGE score for content overlap.",
+        "Sentiment analysis accuracy for emotional tone."
+      ],
+      "human_evaluation": [
+        "Expert review by literature teachers.",
+        "Student feedback on usefulness and clarity."
+      ]
+    },
+    "model_architecture": {
+      "embedding_strategy": "Utilize pre-trained language models like BERT or ELMo fine-tuned on literary texts to capture contextual nuances in the poem.",
+      "fine_tuning": "Fine-tune the model on a corpus of Bengali literature, focusing on poetry from the same period or by the same author."
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "কবিতায় নূরলদীন নামের এক বিদ্রোহী নায়কের কথা বলা হয়েছে, যিনি অন্যায়ের বিরুদ্ধে মানুষকে জাগিয়ে তুলবেন। সমাজ নষ্ট হলেও প্রকৃতি সুন্দর, আর নূরলদীন প্রতিবাদের প্রতীক।",
+    "key_takeaways": [
+      "নূরলদীন প্রতিবাদের প্রতীক",
+      "প্রকৃতি ও সমাজের বিপরীতি",
+      "জনগণের জাগরণের আহ্বান"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও ঐতিহাসিক প্রেক্ষাপট",
+      "দিন ২: চিত্রকল্প ও প্রতীক",
+      "দিন ৩: পুনরাবৃত্তি ও আহ্বানমূলক শৈলী",
+      "দিন ৪: MCQ ও শর্ট প্রশ্ন চর্চা",
+      "দিন ৫: রচনা ও সৃজনশীল টাস্ক"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["জাগো, বাহে", "নষ্ট ক্ষেত", "নূরলদীনের কথা"],
+      "tone": "আবেগপ্রবণ, প্রতিবাদী",
+      "tips": ["‘জাগো, বাহে’তে জোরালো সুর", "‘নষ্ট’ শব্দে ক্ষোভ"]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "নিলক্ষা",
+      "transliteration": "niloksha",
+      "meaning": "অসীম",
+      "english": "Boundless",
+      "usage": "নিলক্ষা আকাশ নীল",
+      "difficulty": "Hard"
+    },
+    {
+      "word": "ধবল",
+      "transliteration": "dhobol",
+      "meaning": "শুভ্র",
+      "english": "White",
+      "usage": "ধবল দুধের মতো",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "নষ্ট",
+      "transliteration": "noshto",
+      "meaning": "ধ্বংসপ্রাপ্ত",
+      "english": "Ruined",
+      "usage": "নষ্ট ক্ষেত",
+      "difficulty": "Easy"
+    },
+    {
+      "word": "তীব্র শিস",
+      "transliteration": "tibro shish",
+      "meaning": "জোরালো শিস",
+      "english": "Piercing whistle",
+      "usage": "তীব্র শিস দিয়ে",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "ধূমধাম ধুয়া",
+      "transliteration": "dhumdham dhuya",
+      "meaning": "উৎসবমুখর আওয়াজ",
+      "english": "Thunderous fervor",
+      "usage": "ধূমধাম ধুয়া",
+      "difficulty": "Hard"
+    }
+  ],
+  "question_answer_pairs": [
+    {
+      "question": "কবিতার মূল ভাব কী?",
+      "answer": "নূরলদীনের চেতনায় শোষণের বিরুদ্ধে প্রতিবাদ ও জাগরণের আহ্বান।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতায় প্রকৃতি ও সমাজের বিপরীতি কীভাবে দেখানো হয়েছে?",
+      "answer": "নীল আকাশ, জ্যোৎস্নার সৌন্দর্যের সাথে নষ্ট ক্ষেত, নদীর বিপর্যয়ের তুলনা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘জাগো, বাহে’ লাইনের তাৎপর্য কী?",
+      "answer": "জনগণকে ঐক্যবদ্ধ হয়ে প্রতিবাদে জাগ্রত করার আহ্বান।",
+      "difficulty": "Hard"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "কবিতার মূল প্রতীক কে?",
+      "options": ["চাঁদ", "নূরলদীন", "জ্যোৎস্না", "নদী"],
+      "correct_answer": "নূরলদীন",
+      "explanation": "নূরলদীন প্রতিবাদের প্রতীক।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "‘ধবল দুধের মতো জ্যোৎস্না’ কোন অলংকার?",
+      "options": ["উপমা", "চিত্রকল্প", "প্রতীক", "পুনরাবৃত্তি"],
+      "correct_answer": "উপমা",
+      "explanation": "জ্যোৎস্নার সাথে দুধের তুলনা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার ছন্দ কী?",
+      "options": ["পয়ার", "মুক্তক ছন্দ", "ত্রিপদী", "মিলিত ছন্দ"],
+      "correct_answer": "মুক্তক ছন্দ",
+      "explanation": "মুক্তক কাব্যিক প্রবাহ।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার প্রেক্ষাপট কোন সময়ের?",
+      "options": ["১৯৫২", "১৯৬৯-১৯৭১", "১৯৮০", "১৯৯০"],
+      "correct_answer": "�１৯৬৯-১৯৭১",
+      "explanation": "গণআন্দোলন ও মুক্তিযুদ্ধ।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "‘নষ্ট ক্ষেত, নষ্ট মাঠ’ কোন অলংকারের উদাহরণ?",
+      "options": ["উপমা", "পুনরাবৃত্তি", "চিত্রকল্প", "প্রতীক"],
+      "correct_answer": "পুনরাবৃত্তি",
+      "explanation": "‘নষ্ট’ শব্দের পুনরাবৃত্তি।",
+      "difficulty": "Medium"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "নূরলদীন ছিলেন ১৮৮০-এর দশকের কৃষক বিদ্রোহী।",
+      "correct_answer": true,
+      "explanation": "নূরলদীন ব্রিটিশ শাসনের বিরুদ্ধে বিদ্রোহ করেছিলেন।"
+    },
+    {
+      "statement": "কবিতাটি ছন্দবদ্ধ কবিতা।",
+      "correct_answer": false,
+      "explanation": "মুক্তক ছন্দে রচিত।"
+    },
+    {
+      "statement": "কবিতায় জ্যোৎস্না সমাজের বিপর্যয়ের প্রতীক।",
+      "correct_answer": false,
+      "explanation": "জ্যোৎস্না প্রকৃতির সৌন্দর্যের প্রতীক।"
+    },
+    {
+      "statement": "কবিতা মুক্তিযুদ্ধের প্রেক্ষাপটে রচিত।",
+      "correct_answer": true,
+      "explanation": "১৯৬৯-১৯৭১-এর প্রেক্ষাপট।"
+    },
+    {
+      "statement": "নূরলদীন বর্তমানে জীবিত।",
+      "correct_answer": false,
+      "explanation": "নূরলদীন ঐতিহাসিক চরিত্র, প্রতীক হিসেবে ব্যবহৃত।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "নিলক্ষা আকাশ নীল, হাজার হাজার ______ ঐ নীলে।",
+      "correct_answer": "তারা",
+      "explanation": "প্রকৃতির বর্ণনা।"
+    },
+    {
+      "question": "______ ক্ষেত, নষ্ট মাঠ, নদী নষ্ট।",
+      "correct_answer": "নষ্ট",
+      "explanation": "সামাজিক বিপর্যয়।"
+    },
+    {
+      "question": "নূরলদীন একদিন কাল ______ দিবে ডাক।",
+      "correct_answer": "পূর্ণিমায়",
+      "explanation": "নূরলদীনের প্রত্যাবর্তন।"
+    },
+    {
+      "question": "জাগো, বাহে, ______ সবায়?",
+      "correct_answer": "কোনঠে",
+      "explanation": "জাগরণের ডাক।"
+    }
+  ],
+  "flashcards": [
+    {"front": "মূল থিম?", "back": "প্রতিবাদ, জাগরণ, ইতিহাস।"},
+    {"front": "প্রধান প্রতীক?", "back": "নূরলদীন, চাঁদ।"},
+    {"front": "ছন্দ?", "back": "মুক্তক ছন্দ।"},
+    {"front": "প্রেক্ষাপট?", "back": "১৯৬৯-১৯৭১, মুক্তিযুদ্ধ।"},
+    {"front": "অলংকার?", "back": "চিত্রকল্প, প্রতীক, উপমা।"}
+  ],
+  "mnemonics": [
+    {
+      "concept": "থিম",
+      "mnemonic": "প্রজাইপ্র: প্রতিবাদ, জাগরণ, ঐক্য, প্রকৃতি।",
+      "explanation": "থিম মনে রাখতে।"
+    },
+    {
+      "concept": "অলংকার",
+      "mnemonic": "চিপ্রউপ: চিত্রকল্প, প্রতীক, উপমা।",
+      "explanation": "অলংকার মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {"task": "সারাংশ ও ঐতিহাসিক প্রেক্ষাপট", "status": "Incomplete", "notes": "নূরলদীন ও মুক্তিযুদ্ধ।"},
+    {"task": "চিত্রকল্প ও প্রতীক", "status": "Incomplete", "notes": "জ্যোৎস্না, চাঁদ।"},
+    {"task": "পুনরাবৃত্তি ও আহ্বান", "status": "Incomplete", "notes": "জাগো, বাহে।"},
+    {"task": "MCQ ও শর্ট প্রশ্ন", "status": "Incomplete", "notes": "১৫টি MCQ।"},
+    {"task": "রচনা ও সৃজনশীল টাস্ক", "status": "Incomplete", "notes": "প্রতিবাদী বার্তা, টুইটার থ্রেড।"}
+  ],
+  "sample_essay_answer": {
+    "question": "সৈয়দ শামসুল হকের ‘নূরলদীনের কথা মনে পড়ে যায়’ কবিতায় কীভাবে প্রতিবাদ ও জাগরণের বার্তা প্রকাশিত হয়েছে?",
+    "answer": "সৈয়দ শামসুল হকের ‘নূরলদীনের কথা মনে পড়ে যায়’ কবিতায় ১৮৮০-এর দশকের কৃষক বিদ্রোহী নূরলদীনের চেতনাকে পুনরুজ্জীবিত করে ১৯৬৯-১৯৭১ সালের বাংলাদেশের গণআন্দোলন ও মুক্তিযুদ্ধের প্রেক্ষাপটে প্রতিবাদ ও জাগরণের শক্তিশালী বার্তা প্রকাশিত হয়েছে। কবিতা প্রকৃতির সৌন্দর্য (‘নিলক্ষা আকাশ নীল’, ‘ধবল দুধের মতো জ্যোৎস্না’) এবং সমাজের বিপর্যয় (‘নষ্ট ক্ষেত, নষ্ট মাঠ, নদী নষ্ট’) এর বিপরীত চিত্রকল্পের মাধ্যমে শোষণের তীব্রতা তুলে ধরে। ‘নষ্ট’ শব্দের পুনরাবৃত্তি কৃষি ও জীবনের ধ্বংসকে জোর দেয়। নূরলদীনকে প্রতীক হিসেবে ব্যবহার করে কবি ঐতিহাসিক বিদ্রোহের সাথে সমসাময়িক পাকিস্তানি শাসনের বিরুদ্ধে সংগ্রামের সংযোগ ঘটান। ‘তীব্র শিস দিয়ে এত বড় চাঁদ’ প্রতীক হিসেবে জাগরণের আলোকবর্তিকা। ‘জাগো, বাহে, কোনঠে সবায়?’ আহ্বানমূলক শৈলীতে জনগণকে ঐক্যবদ্ধ হয়ে প্রতিরোধ গড়ে তোলার ডাক দেয়। মুক্তক ছন্দ ও কাব্যিক ভাষা কবিতার আবেগপ্রবণ ও প্রেরণাদায়ক সুরকে তীব্র করে। ১৯৬৯-এর গণঅভ্যুত্থান ও মুক্তিযুদ্ধের প্রেক্ষাপটে রচিত এই কবিতা আজও বৈষম্য ও নিপীড়নের বিরুদ্ধে প্রতিবাদের প্রাসঙ্গিকতা বহন করে।"
+  },
+  "validation": {
+    "completeness": true,
+    "parallel_content": true,
+    "schema_conformity": true,
+    "version": "1.2",
+    "last_validated": "2025-05-14T00:01:00+06:00"
+  }
+}

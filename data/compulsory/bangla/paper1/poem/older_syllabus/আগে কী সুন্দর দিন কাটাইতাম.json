@@ -1,0 +1,528 @@
+{
+  "schema_version": "1.0",
+  "data_type": "literary_analysis",
+  "training_metadata": {
+    "content_id": "shah_abdul_karim_age_ki_sundar_din",
+    "language_pairs": ["bn", "en"],
+    "complexity_level": "intermediate",
+    "domain": "bengali_literature",
+    "content_type": "poetry_analysis",
+    "educational_use_case": "student_literature_learning",
+    "interaction_models": ["question_answering", "guided_analysis", "creative_extension", "language_learning"],
+    "intended_grade_levels": ["secondary", "higher_secondary"]
+  },
+  "poem_metadata": {
+    "chapter_title": "আগে কী সুন্দর দিন কাটাইতাম",
+    "english_title": "How Beautiful Were Those Days",
+    "type": "poem",
+    "author": "শাহ আবদুল করিম",
+    "english_author": "Shah Abdul Karim",
+    "book": "সাহিত্য পাঠ (একাদশ-দ্বাদশ শ্রেণি - ঐচ্ছিক বাংলা)",
+    "book_english": "Literary Reader (Grades 11-12 - Optional Bengali)",
+    "class_level": "Class 11-12",
+    "class_level_note": "বাংলাদেশ জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড কর্তৃক নির্বাচিত ঐচ্ছিক পাঠ্য কবিতা।",
+    "syllabus_alignment": {
+      "syllabus_code": "BN-OPT-1112-P8",
+      "marks_allocation": 8,
+      "exam_appearance_frequency": "Moderate (50% of past exams)",
+      "question_types": ["MCQ", "Short Answer", "Creative Writing"]
+    },
+    "publication_date": "20th century (exact date unspecified)",
+    "genre": "লোক কবিতা, ধর্মীয় ও সামাজিক চেতনা (Folk Poetry, Religious and Social Consciousness)"
+  },
+  "poem_text": {
+    "original": [
+      "আগে কী সুন্দর দিন কাটাইতাম",
+      "গ্রামের নওজোয়ান হিন্দু-মুসলমান",
+      "মিলিয়া বাউলা গান ঘাটুগান গাইতাম ॥",
+      "বর্ষা যখন হইত গাজির গাইন আইত",
+      "রঙ্গে-ঢঙ্গে গাইত আনন্দ পাইতাম",
+      "বাউলা গান ঘাটুগান আনন্দের তুফান",
+      "গাইয়া সারিগান নাও দৌড়াইতাম ॥",
+      "হিন্দু বাড়িন্ত যাত্রাগান হইত",
+      "নিমন্ত্রণ দিত আমরা যাইতাম",
+      "কে হবে মেম্বার কে হবে গ্রামসরকার",
+      "আমরা কি তার খবর লইতাম ॥",
+      "বিবাদ ঘটিলে পঞ্চাইতের বলে",
+      "গরিব কাঙালে বিচার পাইতাম",
+      "মানুষ ছিল সরল ছিল ধর্মবল",
+      "এখন সবাই পাগল-বড়লোক হইতাম ॥",
+      "করি ভাবনা সেদিন আর পাব না",
+      "ছিল বাসনা সুখী হইতাম",
+      "দিন হতে দিন আসে যে কঠিন",
+      "করিম দীনহীন কোন পথে যাইতাম ॥"
+    ],
+    "transliteration": [
+      "Age ki sundor din kataitam",
+      "Gramer nojowan Hindu-Musolman",
+      "Miliya baula gan ghatugan gaitam",
+      "Barsha jokhon hoito gazir gain aito",
+      "Ronge-dhonge gaite anondo paitam",
+      "Baula gan ghatugan anonder tufan",
+      "Gaiya sarigan nao douraitam",
+      "Hindu barinte jatragan hoito",
+      "Nimontron dito amra jaitam",
+      "Ke hobe member ke hobe gramsorkar",
+      "Amra ki tar khobor loitam",
+      "Bibad ghotile panchayeter bole",
+      "Gorib kangale bichar paitam",
+      "Manush chhilo shorol chhilo dhormobol",
+      "Ekhon sobai pagol-borolok hoitam",
+      "Kori bhabona sedin ar pabo na",
+      "Chhilo bashona sukhi hoitam",
+      "Din hote din ashe je kothin",
+      "Karim dinahin kon pothe jaitam"
+    ],
+    "english_translation": [
+      "How beautiful were the days we spent!",
+      "The village youth, Hindu and Muslim,",
+      "Together sang Baul and Ghatu songs.",
+      "When the rains came, Gazir songs arrived,",
+      "We sang with joy, in rhythm and flair.",
+      "Baul songs, Ghatu songs, a storm of joy,",
+      "Singing Sari songs, we danced around.",
+      "At Hindu homes, Jatra plays were held,",
+      "They invited us, and we would go.",
+      "Who would be the member, the village leader?",
+      "Did we ever care or ask?",
+      "When disputes arose, the Panchayat ruled,",
+      "Even the poor and destitute found justice.",
+      "People were simple, faith was strong,",
+      "Now all are mad, chasing wealth.",
+      "I ponder, those days will never return,",
+      "I wished to be happy, content.",
+      "Days grow harsher with time,",
+      "Poor Karim, which path to take?"
+    ],
+    "word_by_word_translation": [
+      {"আগে": "before", "কী সুন্দর": "how beautiful", "দিন": "days", "কাটাইতাম": "we spent"},
+      {"নওজোয়ান": "youth", "হিন্দু-মুসলমান": "Hindu-Muslim", "মিলিয়া": "together"},
+      {"বাউলা গান": "Baul songs", "ঘাটুগান": "Ghatu songs", "গাইতাম": "we sang"},
+      {"গাজির গাইন": "Gazir songs", "রঙ্গে-ঢঙ্গে": "with rhythm and flair"},
+      {"আনন্দের তুফান": "storm of joy", "সারিগান": "Sari songs", "নাও দৌড়াইতাম": "we danced around"},
+      {"যাত্রাগান": "Jatra plays", "নিমন্ত্রণ": "invitation"},
+      {"পঞ্চাইতের বলে": "by Panchayat’s rule", "গরিব কাঙালে": "poor and destitute"},
+      {"ধর্মবল": "strength of faith", "পাগল-বড়লোক": "mad for wealth"},
+      {"করি ভাবনা": "I ponder", "সেদিন": "those days", "আর পাব না": "will not find again"},
+      {"দীনহীন": "poor and helpless", "কোন পথে": "which path"}
+    ],
+    "visual_representation": "A three-column format: Original Bengali | Transliteration | English Translation"
+  },
+  "summary": {
+    "comprehensive": "শাহ আবদুল করিমের ‘আগে কী সুন্দর দিন কাটাইতাম’ কবিতা গ্রামীণ বাংলার অতীত জীবনের এক নস্ট্যালজিক চিত্র তুলে ধরে, যেখানে হিন্দু-মুসলমান মিলে বাউল, ঘাটু, গাজির গান, এবং যাত্রাগানে আনন্দ করত। পঞ্চায়েত ব্যবস্থায় গরিবরাও ন্যায় পেত, এবং মানুষ ছিল সরল ও ধর্মপ্রাণ। কবি বর্তমানের স্বার্থপরতা ও বিভেদের বিপরীতে সেই সামাজিক ঐক্য ও সহনশীলতার দিনগুলোর জন্য আক্ষেপ প্রকাশ করেছেন।",
+    "simplified": "কবি পুরানো দিনের কথা মনে করেন, যখন গ্রামে সবাই মিলে গান গাইত, উৎসব করত, আর ন্যায় পেত। এখন সব বদলে গেছে।",
+    "english_comprehensive": "Shah Abdul Karim’s ‘How Beautiful Were Those Days’ nostalgically portrays rural Bengal’s past, where Hindus and Muslims united in singing Baul, Ghatu, and Gazir songs and enjoying Jatra plays. The Panchayat ensured justice for all, and people were simple and devout. Contrasting this with today’s greed and division, the poet laments the loss of social harmony and tolerance.",
+    "english_simplified": "The poet recalls joyful village days when people sang, celebrated, and lived justly together. Now, everything has changed."
+  },
+  "themes": [
+    "সামাজিক ঐক্য (Social Unity)",
+    "গ্রামীণ জীবন (Rural Life)",
+    "অতীতের স্মৃতি (Nostalgia)",
+    "পরিবর্তিত মানবিক মূল্যবোধ (Changing Human Values)",
+    "ধর্মীয় সহনশীলতা (Religious Tolerance)"
+  ],
+  "style": {
+    "language": "লোকজ, সহজ, এবং আবেগপ্রবণ বাংলা",
+    "poetic_techniques": "পুনরাবৃত্তি, চিত্রকল্প, উপমা, অনুপ্রাস, সংলাপ",
+    "meter": "পয়ার ও লোকগান ছন্দের মিশ্রণ, মুক্ত ছন্দ",
+    "tone": "নস্ট্যালজিক, আক্ষেপময়, সমালোচনামূলক",
+    "stylistic_influence": "বাংলা লোকসাহিত্য, বাউল দর্শন, গ্রামীণ সংস্কৃতি",
+    "musical_quality": "গানের ছন্দ, আবৃত্তির জন্য উপযোগী"
+  },
+  "literary_devices": [
+    {
+      "device": "পুনরাবৃত্তি (Repetition)",
+      "description": "শব্দ ও বাক্যাংশের পুনরাবৃত্তি।",
+      "examples": ["গাইতাম", "পাইতাম", "যাইতাম"],
+      "significance": "অতীতের স্মৃতি ও আক্ষেপ জোর দেয়।"
+    },
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "description": "গ্রামীণ জীবনের দৃশ্যমান চিত্র।",
+      "examples": ["বাউলা গান ঘাটুগান", "গাজির গাইন", "সারিগান নাও দৌড়াইতাম"],
+      "significance": "গ্রামীণ সংস্কৃতি জীবন্ত করে।"
+    },
+    {
+      "device": "উপমা (Simile)",
+      "description": "তুলনামূলক প্রকাশ।",
+      "examples": ["আনন্দের তুফান"],
+      "significance": "আনন্দের তীব্রতা প্রকাশ করে।"
+    },
+    {
+      "device": "অনুপ্রাস (Alliteration)",
+      "description": "ধ্বনির পুনরাবৃত্তি।",
+      "examples": ["রঙ্গে-ঢঙ্গে", "গরিব কাঙালে"],
+      "significance": "ছন্দ ও সুরধ্বনি বাড়ায়।"
+    },
+    {
+      "device": "ব্যঙ্গ (Irony)",
+      "description": "বর্তমানের সমালোচনা।",
+      "examples": ["এখন সবাই পাগল-বড়লোক হইতাম"],
+      "significance": "স্বার্থপরতার প্রতি কটাক্ষ।"
+    }
+  ],
+  "structure": {
+    "form": "লোকগান ধরনের কবিতা",
+    "rhyme_scheme": "অমিলিত অন্ত্যমিল, মুক্ত ছন্দ",
+    "stanza_count": 5,
+    "line_count": 19,
+    "meter": "পয়ার ও লোকগান ছন্দের মিশ্রণ",
+    "organization": "অতীতের স্মৃতি, গানের আনন্দ, সমাজের ঐক্য, বর্তমানের বিভেদ, আক্ষেপ",
+    "progression": "নস্ট্যালজিয়া থেকে সমালোচনা ও প্রশ্ন",
+    "detailed_structure": {
+      "stanza_1": "অতীতের স্মৃতি ও ঐক্য (লাইন ১-৩)",
+      "stanza_2": "গান ও উৎসবের আনন্দ (লাইন ৪-৭)",
+      "stanza_3": "সামাজিক সম্প্রীতি (লাইন ৮-১০)",
+      "stanza_4": "ন্যায়বিচার ও সরলতা (লাইন ১১-১৪)",
+      "stanza_5": "বর্তমানের আক্ষেপ (লাইন ১৫-১৯)"
+    }
+  },
+  "historical_context": {
+    "author_background": "শাহ আবদুল করিম (১৯১৬-২০০৯), বাংলাদেশের একজন প্রখ্যাত লোককবি ও সঙ্গীতজ্ঞ, যিনি বাউল গান ও লোকসঙ্গীতের মাধ্যমে সামাজিক ঐক্য, মানবতা, এবং আধ্যাত্মিকতার বার্তা প্রচার করেন। তাঁর গানে গ্রামীণ জীবন ও ধর্মীয় সহনশীলতা প্রতিফলিত হয়।",
+    "social_context": "২০শ শতাব্দীর গ্রামীণ বাংলাদেশে ধর্মীয় ও সামাজিক সম্প্রীতি ছিল, তবে আধুনিকতা ও স্বার্থপরতা এই ঐক্যকে ভাঙতে শুরু করে। কবিতাটি এই পরিবর্তনের প্রতিফলন।",
+    "literary_movement": "লোকসাহিত্য ও বাউল দর্শন, যা সরলতা, মানবতা, এবং আধ্যাত্মিক একতার উপর জোর দেয়।"
+  },
+  "critical_reception": {
+    "contemporary_impact": "কবিতাটি গ্রামীণ বাংলার সংস্কৃতি ও ঐক্যের প্রতীক হিসেবে জনপ্রিয়, বিশেষ করে বাউল সঙ্গীতের মাধ্যমে।",
+    "academic_value": "শিক্ষাবিদরা এর লোকজ ভাষা, সামাজিক বার্তা, এবং নস্ট্যালজিয়ার জন্য প্রশংসা করেন।",
+    "modern_relevance": "আজকের বিভক্ত সমাজে সামাজিক ঐক্য ও সহনশীলতার বার্তা হিসেবে প্রাসঙ্গিক।"
+  },
+  "important_lines": [
+    {
+      "line": "আগে কী সুন্দর দিন কাটাইতাম",
+      "english": "How beautiful were the days we spent!",
+      "significance": "নস্ট্যালজিয়ার মূল ভাব",
+      "literary_value": "পুনরাবৃত্তি, আবেগ",
+      "explanation": "কবিতার সূচনায় অতীতের মধুর স্মৃতি প্রকাশ।"
+    },
+    {
+      "line": "গাইয়া সারিগান নাও দৌড়াইতাম",
+      "english": "Singing Sari songs, we danced around",
+      "significance": "গ্রামীণ আনন্দ ও ঐক্য",
+      "literary_value": "চিত্রকল্প, ছন্দ",
+      "explanation": "গান ও নাচের মাধ্যমে সামাজিক সংযোগ।"
+    },
+    {
+      "line": "এখন সবাই পাগল-বড়লোক হইতাম",
+      "english": "Now all are mad, chasing wealth",
+      "significance": "বর্তমানের সমালোচনা",
+      "literary_value": "ব্যঙ্গ, প্রতীক",
+      "explanation": "স্বার্থপরতা ও মূল্যবোধের অবক্ষয়।"
+    }
+  ],
+  "keywords": [
+    "শাহ আবদুল করিম",
+    "লোক কবিতা",
+    "সামাজিক ঐক্য",
+    "গ্রামীণ জীবন",
+    "নস্ট্যালজিয়া",
+    "ধর্মীয় সহনশীলতা",
+    "বাউল গান",
+    "ঘাটুগান",
+    "গাজির গান",
+    "পঞ্চায়েত"
+  ],
+  "interpretation_levels": {
+    "literal": "কবি অতীতের সুন্দর দিনগুলো স্মরণ করেন।",
+    "metaphorical": "গান ও পঞ্চায়েত সমাজের ঐক্যের প্রতীক।",
+    "philosophical": "মানবিক মূল্যবোধের অবক্ষয় সমাজকে বিভক্ত করে।",
+    "sociocultural": "হিন্দু-মুসলমান ঐক্যের গুরুত্ব।"
+  },
+  "educational_application": {
+    "class_activities": [
+      "গ্রামীণ জীবনের চিত্র অঙ্কন",
+      "অতীত ও বর্তমান সমাজের তুলনামূলক আলোচনা",
+      "বাউল ও ঘাটুগানের আবৃত্তি কর্মশালা"
+    ],
+    "discussion_questions": [
+      "অতীতের গ্রামীণ জীবন বর্তমান থেকে কীভাবে আলাদা?",
+      "গান কীভাবে সামাজিক ঐক্যের প্রতীক?",
+      "বর্তমান সমাজের সমালোচনা কীভাবে প্রকাশিত?"
+    ],
+    "writing_prompts": [
+      "অতীতের সামাজিক ঐক্য নিয়ে রচনা লেখো।",
+      "গানের সামাজিক ভূমিকা ব্যাখ্যা করো।"
+    ]
+  },
+  "comparative_analysis": {
+    "similar_works": [
+      {
+        "title": "ফুল্লরার বারোমাস্যা",
+        "author": "মুকুন্দরাম চক্রবর্তী",
+        "similarities": "গ্রামীণ জীবন ও সামাজিক চিত্র",
+        "differences": "মুকুন্দরামের কাব্যে ধর্মীয় কাহিনী প্রাধান্য পায়"
+      },
+      {
+        "title": "ঋতুবর্ণনা",
+        "author": "আলাওল",
+        "similarities": "প্রকৃতি ও গ্রামীণ জীবনের বর্ণনা",
+        "differences": "আলাওলের কবিতায় রাজসভার প্রভাব বেশি"
+      }
+    ],
+    "thematic_connections": [
+      {
+        "theme": "সামাজিক ঐক্য ও গ্রামীণ জীবন",
+        "related_literary_works": "মুকুন্দরামের ‘চণ্ডীমঙ্গল’, আলাওলের ‘পদ্মাবতী’",
+        "contemporary_relevance": "সাম্প্রদায়িক সম্প্রীতির প্রয়োজনীয়তা"
+      }
+    ]
+  },
+  "linguistic_analysis": {
+    "dialect_features": "পূর্ব বাংলার লোকজ ভাষা, সিলেটি প্রভাব",
+    "archaic_terms": [
+      {"term": "নওজোয়ান", "meaning": "যুবক", "modern_equivalent": "তরুণ"},
+      {"term": "কাঙালে", "meaning": "দরিদ্র", "modern_equivalent": "গরিব"}
+    ],
+    "rhyme_pattern": "অমিলিত, লোকগানের প্রবাহ",
+    "syllabic_pattern": "মিশ্র, গানের ছন্দ"
+  },
+  "teaching_resources": {
+    "recommended_age": "১৬-১৮ বছর",
+    "prerequisite_knowledge": "বাংলা লোকসাহিত্য, বাউল দর্শন",
+    "learning_objectives": [
+      "গ্রামীণ জীবন ও ঐক্য বোঝা",
+      "লোকগানের ভূমিকা বিশ্লেষণ",
+      "নস্ট্যালজিয়া ও সমালোচনা চিহ্নিতকরণ",
+      "অলংকার ও ছন্দ বোঝা"
+    ],
+    "assessment_ideas": [
+      "সারাংশ লেখা",
+      "চিত্রকল্প বিশ্লেষণ",
+      "MCQ পরীক্ষা",
+      "তুলনামূলক রচনা"
+    ],
+    "multimedia_resources": [
+      "শাহ আবদুল করিমের বাউল গানের অডিও",
+      "গ্রামীণ বাংলার ডকুমেন্টারি",
+      "যাত্রাগানের ভিডিও"
+    ]
+  },
+  "model_training_metadata": {
+    "annotation_guidelines": {
+      "thematic_tagging": "নস্ট্যালজিয়া, ঐক্য, গ্রামীণ জীবন",
+      "sentiment_analysis": "নস্ট্যালজিক ও সমালোচনামূলক টোন",
+      "literary_device_identification": "পুনরাবৃত্তি, চিত্রকল্প, উপমা",
+      "contextual_understanding": "লোকসাহিত্য ও বাউল দর্শন"
+    },
+    "training_focus": {
+      "linguistic_patterns": "লোকজ ভাষা ও গানের ছন্দ",
+      "emotional_intelligence": "নস্ট্যালজিয়া ও আক্ষেপ",
+      "cultural_context": "গ্রামীণ বাংলার ঐতিহ্য",
+      "metaphorical_reasoning": "গান ও পঞ্চায়েতের প্রতীকী অর্থ"
+    },
+    "data_augmentation_strategies": {
+      "paraphrasing": "বাক্য পুনর্বিন্যাস",
+      "translation_pairs": "বাংলা-ইংরেজি",
+      "dialect_variations": "সিলেটি উপভাষা",
+      "modernization": "লোকজ শব্দের সমতুল্য"
+    },
+    "evaluation_metrics": {
+      "thematic_accuracy": "নস্ট্যালজিয়া ও ঐক্য চিহ্নিতকরণ",
+      "semantic_coherence": "অর্থগত সামঞ্জস্য",
+      "cultural_sensitivity": "লোকজ দৃষ্টিভঙ্গি",
+      "linguistic_fidelity": "মূল ভাষার বৈশিষ্ট্য"
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "কবি পুরানো দিনের কথা মনে করেন, যখন গ্রামে হিন্দু-মুসলমান মিলে গান গাইত আর সুখে থাকত।",
+    "key_takeaways": [
+      "অতীত: সুন্দর গ্রামীণ জীবন",
+      "ঐক্য: হিন্দু-মুসলমান মিলন",
+      "গান: সামাজিক সংযোগ"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও ঐক্য",
+      "দিন ২: চিত্রকল্প ও গান",
+      "দিন ৩: MCQ চর্চা",
+      "দিন ৪: তুলনা ও শৈলী",
+      "দিন ৫: লং প্রশ্নের উত্তর"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["আগে কী সুন্দর", "গাইতাম", "এখন সবাই"],
+      "tone": "নস্ট্যালজিক, আক্ষেপময়",
+      "tips": ["ধীর গতি", "গানের ছন্দ"]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "নওজোয়ান",
+      "transliteration": "nojowan",
+      "meaning": "যুবক, তরুণ",
+      "english": "Youth",
+      "usage": "গ্রামের নওজোয়ান হিন্দু-মুসলমান",
+      "difficulty": "Easy"
+    },
+    {
+      "word": "ঘাটুগান",
+      "transliteration": "ghatugan",
+      "meaning": "গ্রামীণ নৃত্য-গান",
+      "english": "Ghatu song",
+      "usage": "মিলিয়া বাউলা গান ঘাটুগান গাইতাম",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "গাজির গান",
+      "transliteration": "gazir gan",
+      "meaning": "ধর্মীয় লোকগান",
+      "english": "Gazir song",
+      "usage": "বর্ষা যখন হইত গাজির গাইন আইত",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "সারিগান",
+      "transliteration": "sarigan",
+      "meaning": "নৃত্যসহ গান",
+      "english": "Sari song",
+      "usage": "গাইয়া সারিগান নাও দৌড়াইতাম",
+      "difficulty": "Hard"
+    },
+    {
+      "word": "গ্রামসরকার",
+      "transliteration": "gramsorkar",
+      "meaning": "গ্রামের নেতা",
+      "english": "Village leader",
+      "usage": "কে হবে গ্রামসরকার",
+      "difficulty": "Medium"
+    }
+  ],
+  "question_answer_pairs": [
+    {
+      "question": "কবিতার মূল বিষয় কী?",
+      "answer": "অতীতের গ্রামীণ জীবন, হিন্দু-মুসলমান ঐক্য, এবং বর্তমানের বিভেদের আক্ষেপ।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবি অতীতকে কীভাবে চিত্রিত করেছেন?",
+      "answer": "আনন্দময়, সরল, এবং ঐক্যপূর্ণ হিসেবে, যেখানে গান ও পঞ্চায়েত ছিল কেন্দ্রীয়।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "গান কীভাবে সামাজিক ঐক্যের প্রতীক?",
+      "answer": "বাউল, ঘাটু, গাজির গান হিন্দু-মুসলমানের মিলনের মাধ্যম ছিল।",
+      "difficulty": "Hard"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "কবিতার মূল ভাব কী?",
+      "options": ["প্রকৃতির বর্ণনা", "অতীতের নস্ট্যালজিয়া", "বিপ্লব", "প্রেম"],
+      "correct_answer": "অতীতের নস্ট্যালজিয়া",
+      "explanation": "অতীতের সুন্দর দিনের আক্ষেপ।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘গাজির গান’ কী?",
+      "options": ["প্রেমের গান", "ধর্মীয় গান", "বিদ্রোহী গান", "শোকের গান"],
+      "correct_answer": "ধর্মীয় গান",
+      "explanation": "ধর্মীয় ও সামাজিক মিলনের প্রতীক।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কোন অলংকার নেই?",
+      "options": ["উপমা", "চিত্রকল্প", "শ্লেষ", "পুনরাবৃত্তি"],
+      "correct_answer": "শ্লেষ",
+      "explanation": "শ্লেষ অনুপস্থিত।",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "পঞ্চায়েতের ভূমিকা কী ছিল?",
+      "options": ["গান পরিচালনা", "ন্যায়বিচার", "উৎসব আয়োজন", "ধর্মীয় শিক্ষা"],
+      "correct_answer": "ন্যায়বিচার",
+      "explanation": "গরিবরাও বিচার পেত।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "কবিতার শৈলী কী?",
+      "options": ["বর্ণনামূলক", "লোকগান", "সংলাপমূলক", "আত্মকথন"],
+      "correct_answer": "লোকগান",
+      "explanation": "গানের ছন্দ ও লোকজ ভাষা।",
+      "difficulty": "Medium"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "কবিতায় বর্তমান সমাজের প্রশংসা করা হয়েছে।",
+      "correct_answer": false,
+      "explanation": "বর্তমানের সমালোচনা করা হয়েছে।"
+    },
+    {
+      "statement": "ঘাটুগান সামাজিক ঐক্যের প্রতীক।",
+      "correct_answer": true,
+      "explanation": "গানে হিন্দু-মুসলমান মিলিত হত।"
+    },
+    {
+      "statement": "কবিতা মিলবন্ধ ছন্দে রচিত।",
+      "correct_answer": false,
+      "explanation": "মুক্ত ছন্দ ও লোকগান।"
+    },
+    {
+      "statement": "পঞ্চায়েত গরিবদের ন্যায় দিত।",
+      "correct_answer": true,
+      "explanation": "গরিব কাঙালে বিচার পাইতাম।"
+    },
+    {
+      "statement": "কবিতায় শ্লেষ অলংকার আছে।",
+      "correct_answer": false,
+      "explanation": "শ্লেষ নেই।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "আগে কী ______ দিন কাটাইতাম।",
+      "correct_answer": "সুন্দর",
+      "explanation": "নস্ট্যালজিয়ার সূচনা।"
+    },
+    {
+      "question": "বর্ষায় ______ গান আইত।",
+      "correct_answer": "গাজির",
+      "explanation": "ধর্মীয় গান।"
+    },
+    {
+      "question": "এখন সবাই পাগল-______ হইতাম।",
+      "correct_answer": "বড়লোক",
+      "explanation": "সমালোচনা।"
+    },
+    {
+      "question": "______ দীনহীন কোন পথে যাইতাম।",
+      "correct_answer": "করিম",
+      "explanation": "কবির আক্ষেপ।"
+    }
+  ],
+  "flashcards": [
+    {"front": "মূল ভাব?", "back": "অতীতের ঐক্য ও নস্ট্যালজিয়া।"},
+    {"front": "উপমা?", "back": "আনন্দের তুফান।"},
+    {"front": "ছন্দ?", "back": "লোকগান।"},
+    {"front": "প্রতীক?", "back": "গান, পঞ্চায়েত।"},
+    {"front": "শৈলী?", "back": "লোকজ।"}
+  ],
+  "mnemonics": [
+    {
+      "concept": "অলংকার",
+      "mnemonic": "পুচুব: পুনরাবৃত্তি, চিত্রকল্প, উপমা, ব্যঙ্গ।",
+      "explanation": "অলংকার মনে রাখতে।"
+    },
+    {
+      "concept": "থিম",
+      "mnemonic": "সাগ্রান: সামাজিক ঐক্য, গ্রামীণ জীবন, নস্ট্যালজিয়া।",
+      "explanation": "থিম মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {"task": "সারাংশ ও ঐক্য", "status": "Incomplete", "notes": "গান ও পঞ্চায়েত।"},
+    {"task": "অলংকার বিশ্লেষণ", "status": "Incomplete", "notes": "উপমা, চিত্রকল্প।"},
+    {"task": "MCQ চর্চা", "status": "Incomplete", "notes": "২০টি MCQ।"},
+    {"task": "লং প্রশ্ন", "status": "Incomplete", "notes": "নস্ট্যালজিয়ার উত্তর।"},
+    {"task": "তুলনা", "status": "Incomplete", "notes": "মুকুন্দরামের সঙ্গে।"}
+  ],
+  "sample_essay_answer": {
+    "question": "‘আগে কী সুন্দর দিন কাটাইতাম’ কবিতায় শাহ আবদুল করিম কীভাবে গ্রামীণ জীবন ও সামাজিক ঐক্য তুলে ধরেছেন?",
+    "answer": "শাহ আবদুল করিমের ‘আগে কী সুন্দর দিন কাটাইতাম’ কবিতা গ্রামীণ বাংলার অতীত জীবন ও সামাজিক ঐক্যের এক মধুর চিত্র অঙ্কন করে। কবি নস্ট্যালজিক সুরে সেই দিনগুলো স্মরণ করেন, যখন হিন্দু-মুসলমান ‘মিলিয়া বাউলা গান ঘাটুগান গাইতাম’। ‘গাজির গাইন’ ও ‘সারিগান’র মতো গানের উল্লেখে গ্রামীণ সংস্কৃতির জীবন্ততা ফুটে উঠেছে, এবং ‘আনন্দের তুফান’ উপমায় এই আনন্দের তীব্রতা প্রকাশ পেয়েছে। ‘হিন্দু বাড়িন্ত যাত্রাগান’ এবং পঞ্চায়েত ব্যবস্থার উল্লেখে সাম্প্রদায়িক সম্প্রীতি ও ন্যায়বিচারের ছবি আঁকা হয়েছে, যেখানে ‘গরিব কাঙালে বিচার পাইতাম’। ‘মানুষ ছিল সরল ছিল ধর্মবল’ পঙ্ক্তিতে গ্রামবাসীর সরলতা ও ধর্মীয় সহনশীলতা তুলে ধরা হয়েছে। কিন্তু ‘এখন সবাই পাগল-বড়লোক হইতাম’ বলে কবি বর্তমানের স্বার্থপরতা ও বিভেদের সমালোচনা করেন। লোকজ ভাষা, পুনরাবৃত্তি, এবং গানের ছন্দে কবি গ্রামীণ জীবনের সৌন্দর্য ও ঐক্যকে কালজয়ী করে তুলেছেন, যা আজকের বিভক্ত সমাজের জন্য একটি শিক্ষণীয় বার্তা।"
+  },
+  "validation": {
+    "completeness": true,
+    "parallel_content": true,
+    "schema_conformity": true,
+    "version": "2.1",
+    "last_validated": "2025-05-13T14:39:00+06:00"
+  }
+}

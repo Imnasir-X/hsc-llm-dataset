@@ -1,0 +1,1088 @@
+{
+  "chapter_title": "মানব-বন্দনা",
+  "type": "poem",
+  "author": "অক্ষয়কুমার বড়াল",
+  "author_transliteration": "Akshaykumar Baral",
+  "book": "সাহিত্য পাঠ (একাদশ-দ্বাদশ শ্রেণি - ঐচ্ছিক বাংলা)",
+  "book_transliteration": "Sahitya Path (Class 11-12 - Optional Bengali)",
+  "class_level": "Class 11-12",
+  "class_level_note": "এই কবিতাটি বাংলাদেশের জাতীয় শিক্ষাক্রম অনুযায়ী একাদশ-দ্বাদশ শ্রেণির ঐচ্ছিক বাংলা পাঠ্যবইয়ের অন্তর্ভুক্ত।",
+  "poem_text": {
+    "original": [
+      "সেই আদি-যুগে যবে অসহায় নর",
+      "নেত্র মেলি ভবে,",
+      "চাহিয়া আকাশ পানে – কারে ডেকেছিল,",
+      "দেবে না মানবে?",
+      "কী ছিল তার কাছে? শুধু ভয় আর শঙ্কা,",
+      "অন্ধকারে ঘেরা জীবন।",
+      "তবু সে উঠে দাঁড়ালো, হাতে নিল পাষাণ,",
+      "নিজেই হলো নিজের মুক্তিদান।",
+      "শৈশবে সে শিশু ছিল, খেলেছিল মাটিতে,",
+      "কৈশোরে জাগলো জ্ঞান।",
+      "যৌবনে সে জয়ী হলো, প্রকৃতির বুকে,",
+      "প্রৌঢ়ত্বে দেবতা সমান।",
+      "নমি, হে বিবর্ত-বুদ্ধি! বিদ্যুৎ-মোহন,",
+      "বজ্রমুষ্টিধর!",
+      "কে তাহারে উদ্ধারিল? দেব না মানব —",
+      "প্রস্তরে লগুড়ে?",
+      "নমি তোমা নরদেব! কী গর্বে গৌরবে",
+      "দাঁড়িয়েছ তুমি!",
+      "সভ্যতার শিখরে তুমি, নিজ হাতে গড়া,",
+      "মানুষের জয়গান তুমি।"
+    ],
+    "transliteration": [
+      "Sei adi-juge jobe asohay nor",
+      "Netra meli bhobe,",
+      "Chahiya akash pane – kare dekhechilo,",
+      "Debe na manobe?",
+      "Ki chilo tar kache? Shudhu bhoy ar shanka,",
+      "Andhokare ghera jibon.",
+      "Tobu se uthe daralo, hate nilo pashan,",
+      "Nijei holo nijer muktidan.",
+      "Shoishobe se shishu chilo, khelechilo matite,",
+      "Koishore jaglo jnan.",
+      "Joubone se joyi holo, prokritir buke,",
+      "Proudhotwe debota soman.",
+      "Nomi, he biborto-buddhi! Bidyut-mohon,",
+      "Bojromushtidhor!",
+      "Ke tahare uddharilo? Deb na manob —",
+      "Prostore logure?",
+      "Nomi toma norodeb! Ki gorbe gourabe",
+      "Dariyechho tumi!",
+      "Sobbhotar shikhore tumi, nij hate gora,",
+      "Manusher joyogan tumi."
+    ],
+    "translation_english": [
+      "In that primal age when helpless man",
+      "Opened his eyes to the world,",
+      "Gazing at the sky – whom did he call,",
+      "God or fellow man?",
+      "What did he have? Only fear and doubt,",
+      "A life shrouded in darkness.",
+      "Yet he stood up, took stone in hand,",
+      "And became his own savior.",
+      "In childhood, he was a child, playing in the soil,",
+      "In youth, knowledge awakened.",
+      "In maturity, he conquered nature’s heart,",
+      "In old age, he became god-like.",
+      "Hail, O evolving intellect! Enchanting as lightning,",
+      "Wielder of thunderous might!",
+      "Who saved him? God or man —",
+      "With a stone club?",
+      "Hail, O divine human! With what pride and glory",
+      "You stand tall!",
+      "At the pinnacle of civilization, built by your own hands,",
+      "You are the victory song of humanity."
+    ],
+    "word_by_word_translation": [
+      {"সেই": "that", "আদি-যুগে": "primal age", "যবে": "when", "অসহায়": "helpless", "নর": "man"},
+      {"নেত্র": "eyes", "মেলি": "opening", "ভবে": "in the world"},
+      {"চাহিয়া": "gazing", "আকাশ": "sky", "পানে": "towards", "কারে": "whom", "ডেকেছিল": "called"},
+      {"দেবে": "god", "না": "or", "মানবে": "man"},
+      {"কী": "what", "ছিল": "was", "তার": "his", "কাছে": "near", "শুধু": "only", "ভয়": "fear", "আর": "and", "শঙ্কা": "doubt"},
+      {"অন্ধকারে": "in darkness", "ঘেরা": "shrouded", "জীবন": "life"},
+      {"তবু": "yet", "সে": "he", "উঠে": "stood up", "দাঁড়ালো": "stood", "হাতে": "in hand", "নিল": "took", "পাষাণ": "stone"},
+      {"নিজেই": "himself", "হলো": "became", "নিজের": "own", "মুক্তিদান": "savior"}
+    ]
+  },
+  "historical_context": {
+    "period": "ঊনবিংশ শতাব্দীর শেষাংশ ও বিংশ শতাব্দীর প্রথমাংশ",
+    "period_english": "Late 19th to early 20th century",
+    "year_composed": "1910 (approximate, based on প্রদীপ publication)",
+    "author_life": "অক্ষয়কুমার বড়াল (১৮৬০–১৯১৯) ছিলেন বাংলা সাহিত্যের একজন বিশিষ্ট কবি, প্রাবন্ধিক ও শিক্ষাবিদ। তিনি বাংলার নবজাগরণের সময়ে মানবতাবাদ ও বিজ্ঞানমনস্কতার প্রচার করেন। তার রচনায় ঐতিহাসিক ও দার্শনিক চিন্তার মিশ্রণ লক্ষণীয়।",
+    "author_life_english": "Akshaykumar Baral (1860–1919) was a prominent Bengali poet, essayist, and educator. During the Bengal Renaissance, he promoted humanism and scientific thought. His works blend historical and philosophical perspectives.",
+    "literary_movement": "বাংলার নবজাগরণ, মানবতাবাদ, ও বিজ্ঞানমনস্ক সাহিত্য",
+    "literary_movement_english": "Bengal Renaissance, humanism, and scientific literature",
+    "political_context": "ব্রিটিশ ঔপনিবেশিক শাসনকালে জাতীয়তাবাদ ও সাংস্কৃতিক জাগরণের উত্থান।",
+    "political_context_english": "Rise of nationalism and cultural awakening during British colonial rule.",
+    "cultural_significance": "কবিতাটি মানবতাবাদ ও বিজ্ঞানের প্রতি শ্রদ্ধা প্রকাশ করে, যা ঔপনিবেশিক শাসনের সময়ে বাঙালির আত্মবিশ্বাস ও গৌরব বাড়ায়।",
+    "cultural_significance_english": "The poem celebrates humanism and science, boosting Bengali confidence and pride during colonial times.",
+    "impact": "মানব সভ্যতার প্রশংসা ও বিজ্ঞানমনস্কতার প্রচারে বাংলা সাহিত্যে গুরুত্বপূর্ণ অবদান।",
+    "impact_english": "Significant contribution to Bengali literature by praising human civilization and promoting scientific thought."
+  },
+  "summary": {
+    "comprehensive": "‘মানব-বন্দনা’ কবিতায় অক্ষয়কুমার বড়াল মানব সভ্যতার বিবর্তন ও কীর্তির প্রশংসা করেছেন। কবিতাটি মানুষের জীবনের বিভিন্ন পর্যায়—শৈশব, কৈশোর, যৌবন ও প্রৌঢ়ত্ব—বর্ণনা করে, যেখানে মানুষ তার বুদ্ধি, পরিশ্রম ও বিজ্ঞানের মাধ্যমে প্রকৃতিকে জয় করেছে। কবি মানুষকে ‘নরদেব’ হিসেবে উপস্থাপন করে তার আত্মশক্তি ও সভ্যতার শিখরে আরোহণের গৌরব প্রকাশ করেছেন।",
+    "comprehensive_english": "In ‘Manab-Bandana,’ Akshaykumar Baral praises the evolution and achievements of human civilization. The poem describes the stages of human life—childhood, adolescence, youth, and maturity—where humanity, through intellect, labor, and science, has conquered nature. The poet presents humans as ‘divine beings,’ celebrating their self-reliance and ascent to the pinnacle of civilization.",
+    "simplified": "মানুষ কীভাবে ধীরে ধীরে শিখে, পরিশ্রম করে, এবং বিজ্ঞানের মাধ্যমে সভ্যতা গড়েছে, সেই গৌরবের কথা বলে এই কবিতা।",
+    "simplified_english": "The poem celebrates how humans learned, worked hard, and used science to build civilization.",
+    "academic_analysis": "কবিতাটি মানবতাবাদী ও বিজ্ঞানমনস্ক দৃষ্টিভঙ্গির প্রতিফলন। এটি ঔপনিবেশিক প্রেক্ষাপটে বাঙালির আত্মশক্তি ও সাংস্কৃতিক গর্বের প্রকাশ ঘটায়, যা বাংলার নবজাগরণের মানসিকতার সঙ্গে সামঞ্জস্যপূর্ণ।"
+  },
+  "theme": [
+    {
+      "name": "মানব সভ্যতার বিকাশ ও গৌরব",
+      "english": "Evolution and glory of human civilization",
+      "explanation": "মানুষের বিবর্তন ও সভ্যতার শিখরে আরোহণের প্রশংসা।"
+    },
+    {
+      "name": "মানুষের অবদান ও মহিমা",
+      "english": "Human contributions and greatness",
+      "explanation": "মানুষের বুদ্ধি ও পরিশ্রমের মাধ্যমে অর্জিত কীর্তি।"
+    },
+    {
+      "name": "প্রকৃতি জয় ও বিজ্ঞান চর্চা",
+      "english": "Conquest of nature and scientific pursuit",
+      "explanation": "বিজ্ঞানের মাধ্যমে প্রকৃতির উপর মানুষের নিয়ন্ত্রণ।"
+    },
+    {
+      "name": "মানবতাবাদ ও নৈতিকতা",
+      "english": "Humanism and morality",
+      "explanation": "মানুষের আত্মশক্তি ও নৈতিক উৎকর্ষের উদযাপন।"
+    },
+    {
+      "name": "আত্মশক্তির বন্দনা",
+      "english": "Celebration of self-reliance",
+      "explanation": "মানুষের নিজের মুক্তি ও উন্নতির জন্য নিজস্ব শক্তির প্রশংসা।"
+    }
+  ],
+  "style": {
+    "language": "শক্তিশালী, অলঙ্কারপূর্ণ ও দার্শনিক বাংলা",
+    "language_english": "Powerful, ornate, and philosophical Bengali",
+    "poetic_techniques": "আখ্যানমূলক, ঐতিহাসিক বিবরণ, রূপক, উপমা, প্রশ্নবাণ",
+    "poetic_techniques_english": "Narrative, historical description, metaphor, simile, rhetorical question",
+    "meter": "অক্ষরবৃত্ত ছন্দ (পয়ার), পর্ব ৮/৬ ও ৬ মাত্রার",
+    "meter_english": "Aksharbritta chhanda (Payar), 8/6 and 6 syllable segments",
+    "meter_pattern": "যুগল চরণে ৮+৬ ও ৬ মাত্রা",
+    "meter_pattern_english": "Paired lines with 8+6 and 6 syllables",
+    "tone": "প্রশংসামূলক, গর্বিত, মানবমূর্তি বন্দনাপূর্ণ",
+    "tone_english": "Celebratory, proud, reverent of human greatness",
+    "stylistic_influence": "বাংলার নবজাগরণ, ইংরেজি রোমান্টিক কবিতা, বিবর্তনবাদী দর্শন",
+    "stylistic_influence_english": "Bengal Renaissance, English Romantic poetry, evolutionary philosophy",
+    "distinctive_features": {
+      "narrative_flow": "মানব বিবর্তনের ঐতিহাসিক ও দার্শনিক আখ্যান",
+      "narrative_flow_english": "Historical and philosophical narrative of human evolution",
+      "symbolic_imagery": "মানুষকে নরদেব ও বিজ্ঞানকে বিদ্যুৎ-মোহন হিসেবে উপস্থাপন",
+      "symbolic_imagery_english": "Portrayal of humans as divine and science as enchanting lightning"
+    }
+  },
+  "literary_devices": [
+    {
+      "device": "রূপক (Metaphor)",
+      "example": "‘নমি তোমা নরদেব!’",
+      "effect": "মানুষকে দেবতুল্য মর্যাদায় উন্নীত করে।",
+      "effect_english": "Elevates humans to a divine status."
+    },
+    {
+      "device": "প্রশ্নবাণ (Rhetorical Question)",
+      "example": "‘কে তাহারে উদ্ধারিল? দেব না মানব — প্রস্তরে লগুড়ে?’",
+      "effect": "মানুষের আত্মশক্তির উপর জোর দেয়।",
+      "effect_english": "Emphasizes human self-reliance."
+    },
+    {
+      "device": "ব্যঞ্জনা (Suggestion)",
+      "example": "‘বিদ্যুৎ-মোহন, বজ্রমুষ্টিধর’",
+      "effect": "বিজ্ঞান ও শক্তির প্রতীকী প্রকাশ।",
+      "effect_english": "Symbolic expression of science and power."
+    },
+    {
+      "device": "উপমা (Simile)",
+      "example": "‘প্রৌঢ়ত্বে দেবতা সমান’",
+      "effect": "মানুষের পরিণত অবস্থাকে দেবতার সঙ্গে তুলনা।",
+      "effect_english": "Compares human maturity to god-like stature."
+    },
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "example": "‘চাহিয়া আকাশ পানে’",
+      "effect": "আদিম মানুষের বিস্ময় ও আকাঙ্ক্ষার দৃশ্যকল্প।",
+      "effect_english": "Vivid imagery of primal man’s wonder and aspiration."
+    }
+  ],
+  "structure": {
+    "form": "আখ্যানমূলক আধুনিক কবিতা",
+    "form_english": "Narrative modern poem",
+    "rhyme_scheme": "অক্ষরবৃত্ত (পয়ার), সাধারণত যুগ্ম শব্দে মিল",
+    "rhyme_scheme_english": "Aksharbritta (Payar), typically with paired rhyme",
+    "stanza_count": 10,
+    "line_count": 20,
+    "meter": "৮/৬ ও ৬ মাত্রার যুগল চরণ",
+    "meter_english": "8/6 and 6 syllable paired lines",
+    "organization": "মানব বিবর্তনের পর্যায়: শৈশব → কৈশোর → যৌবন → প্রৌঢ়ত্ব → নরদেব অবস্থান",
+    "organization_english": "Stages of human evolution: childhood → adolescence → youth → maturity → divine status",
+    "structural_progression": {
+      "initial": "আদিম অসহায় অবস্থা",
+      "initial_english": "Primal helpless state",
+      "middle": "জ্ঞান ও শক্তির বিকাশ",
+      "middle_english": "Development of knowledge and power",
+      "final": "সভ্যতার শিখরে নরদেব হিসেবে প্রতিষ্ঠা",
+      "final_english": "Establishment as divine human at civilization’s peak"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "নরদেব",
+      "transliteration": "norodeb",
+      "meaning": "দেবতুল্য মানুষ",
+      "meaning_english": "Divine human",
+      "etymology": "সংস্কৃত ‘নর’ (man) + ‘দেব’ (god)",
+      "usage_example": "মানুষ নরদেব হয়ে উঠেছে।",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "বিবর্ত-বুদ্ধি",
+      "transliteration": "biborto-buddhi",
+      "meaning": "বিবর্তনশীল বুদ্ধি",
+      "meaning_english": "Evolving intellect",
+      "usage_context": "মানুষের জ্ঞানের বিকাশ",
+      "difficulty": "Hard"
+    },
+    {
+      "word": "বজ্রমুষ্টিধর",
+      "transliteration": "bojromushtidhor",
+      "meaning": "বজ্রের মতো শক্তিশালী",
+      "meaning_english": "Thunder-fisted",
+      "etymology": "সংস্কৃত ‘বজ্র’ (thunder) + ‘মুষ্টি’ (fist)",
+      "usage_example": "মানুষ বজ্রমুষ্টিধর হয়ে উঠেছে।",
+      "difficulty": "Hard"
+    },
+    {
+      "word": "প্রস্তরে লগুড়ে",
+      "transliteration": "prostore logure",
+      "meaning": "পাথরের লাঠি দিয়ে",
+      "meaning_english": "With a stone club",
+      "usage_context": "আদিম মানুষের হাতিয়ার",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "মুক্তিদান",
+      "transliteration": "muktidan",
+      "meaning": "মুক্তি প্রদানকারী",
+      "meaning_english": "Savior",
+      "etymology": "সংস্কৃত ‘মুক্তি’ (liberation) + ‘দান’ (giver)",
+      "usage_example": "মানুষ নিজেই তার মুক্তিদান।",
+      "difficulty": "Medium"
+    }
+  ],
+  "keywords": [
+    "মানবতা",
+    "সভ্যতা",
+    "অক্ষয়কুমার বড়াল",
+    "পয়ার ছন্দ",
+    "বিজ্ঞান",
+    "ঐতিহাসিক কবিতা",
+    "নরদেব",
+    "বিবর্তন",
+    "আত্মশক্তি",
+    "মানব-বন্দনা",
+    "প্রদীপ কাব্য",
+    "নবজাগরণ"
+  ],
+  "important_lines": [
+    {
+      "line": "নমি, হে বিবর্ত-বুদ্ধি! বিদ্যুৎ-মোহন, বজ্রমুষ্টিধর!",
+      "transliteration": "Nomi, he biborto-buddhi! Bidyut-mohon, bojromushtidhor!",
+      "significance": "মানুষের বিজ্ঞানমনস্কতা ও শক্তির প্রশংসা।",
+      "significance_english": "Celebrates human scientific intellect and power."
+    },
+    {
+      "line": "কে তাহারে উদ্ধারিল? দেব না মানব — প্রস্তরে লগুড়ে?",
+      "transliteration": "Ke tahare uddharilo? Deb na manob — prostore logure?",
+      "significance": "মানুষের আত্মশক্তি ও স্বাধীনতার উপর জোর।",
+      "significance_english": "Emphasizes human self-reliance and autonomy."
+    },
+    {
+      "line": "নমি তোমা নরদেব! কী গর্বে গৌরবে দাঁড়িয়েছ তুমি!",
+      "transliteration": "Nomi toma norodeb! Ki gorbe gourabe dariyechho tumi!",
+      "significance": "মানুষের সভ্যতার শিখরে গৌরবময় অবস্থান।",
+      "significance_english": "Celebrates humanity’s glorious position at civilization’s peak."
+    },
+    {
+      "line": "চাহিয়া আকাশ পানে – কারে ডেকেছিল, দেবে না মানবে?",
+      "transliteration": "Chahiya akash pane – kare dekhechilo, debe na manobe?",
+      "significance": "আদিম মানুষের বিস্ময় ও আত্মশক্তির প্রশ্ন।",
+      "significance_english": "Questions primal man’s reliance on gods or self."
+    }
+  ],
+  "comparative_context": {
+    "similar_works": [
+      {
+        "title": "বিদ্রোহী",
+        "author": "কাজী নজরুল ইসলাম",
+        "comparison": "মানুষের শক্তি ও স্বাধীনতার প্রশংসায় সাদৃশ্য।"
+      },
+      {
+        "title": "মানুষ",
+        "author": "রবীন্দ্রনাথ ঠাকুর",
+        "comparison": "মানবতাবাদ ও মানুষের মহিমার উদযাপন।"
+      },
+      {
+        "title": "Ode to Man",
+        "author": "Sophocles (Antigone)",
+        "comparison": "মানুষের কীর্তি ও শক্তির প্রশংসায় পাশ্চাত্য সাহিত্যের সঙ্গে মিল।"
+      }
+    ],
+    "historical_progression": "কবিতাটি বাংলার নবজাগরণের মানবতাবাদী চিন্তাধারার অংশ, যা রবীন্দ্রনাথ ও নজরুলের কবিতায় আরও বিকশিত হয়।",
+    "historical_progression_english": "The poem is part of the humanistic thought of the Bengal Renaissance, further developed in the works of Rabindranath and Nazrul.",
+    "literary_tradition": {
+      "precursors": "বাংলার নবজাগরণের কবিতা, ইংরেজি রোমান্টিক কবিতা",
+      "precursors_english": "Bengal Renaissance poetry, English Romantic poetry",
+      "contemporary": "মানবতাবাদী ও বিজ্ঞানমনস্ক সাহিত্য",
+      "contemporary_english": "Humanistic and scientific literature",
+      "successors": "রবীন্দ্রনাথ ও নজরুলের মানবতাবাদী কবিতা",
+      "successors_english": "Humanistic poetry by Rabindranath and Nazrul"
+    }
+  },
+  "modern_relevance": {
+    "educational_context": "বিজ্ঞান, মানবতাবাদ ও আত্মশক্তির প্রশংসা আধুনিক শিক্ষার্থীদের জন্য প্রেরণাদায়ক।",
+    "educational_context_english": "The celebration of science, humanism, and self-reliance inspires modern students.",
+    "socio_political_context": {
+      "scientific_progress": "বিজ্ঞান ও প্রযুক্তির অগ্রগতিতে কবিতার বক্তব্য প্রাসঙ্গিক।",
+      "scientific_progress_english": "The poem’s message is relevant to scientific and technological progress.",
+      "human_empowerment": "মানুষের আত্মশক্তি ও স্বাধীনতার গুরুত্ব।",
+      "human_empowerment_english": "Importance of human self-reliance and autonomy."
+    },
+    "contemporary_significance": {
+      "global_context": "মানব সভ্যতার অগ্রগতি ও চ্যালেঞ্জের প্রেক্ষিতে কবিতাটি প্রাসঙ্গিক।",
+      "global_context_english": "The poem remains relevant in the context of human progress and challenges."
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "মানুষ কীভাবে আদিম অবস্থা থেকে নিজের জ্ঞান ও পরিশ্রম দিয়ে সভ্যতা গড়েছে এবং দেবতার মতো হয়ে উঠেছে, সেই গৌরবের কথা বলে এই কবিতা।",
+    "simplified_summary_english": "The poem describes how humans, from a primitive state, built civilization through knowledge and effort, becoming god-like.",
+    "key_takeaways": [
+      "মানুষ নিজেই নিজের মুক্তিদাতা।",
+      "বিজ্ঞান ও বুদ্ধি মানুষের শক্তি।",
+      "সভ্যতার শিখরে মানুষের গৌরব।"
+    ],
+    "key_takeaways_english": [
+      "Humans are their own saviors.",
+      "Science and intellect are human strengths.",
+      "Humanity’s glory at the peak of civilization."
+    ],
+    "study_plan": [
+      "দিন ১: কবিতার সারাংশ ও প্রেক্ষাপট পড়ুন।",
+      "দিন ২: গুরুত্বপূর্ণ লাইন, শব্দার্থ ও অলংকার মুখস্থ করুন।",
+      "দিন ৩: MCQ ও শর্ট প্রশ্নের উত্তর চর্চা করুন।",
+      "দিন ৪: ঐতিহাসিক ও তুলনামূলক বিশ্লেষণ পড়ুন।",
+      "দিন ৫: লং প্রশ্নের উত্তর লিখে পরীক্ষার প্রস্তুতি নিন।"
+    ],
+    "study_plan_english": [
+      "Day 1: Read the summary and context of the poem.",
+      "Day 2: Memorize key lines, vocabulary, and literary devices.",
+      "Day 3: Practice MCQs and short questions.",
+      "Day 4: Study historical and comparative analysis.",
+      "Day 5: Write answers to long questions for exam preparation."
+    ],
+    "recitation_guide": {
+      "emphasis_points": [
+        "‘নমি, হে বিবর্ত-বুদ্ধি!’ ও ‘নমি তোমা নরদেব!’-তে গৌরব ও শ্রদ্ধা ফুটিয়ে তুলুন।",
+        "‘কে তাহারে উদ্ধারিল?’-এ প্রশ্নবাণে নাটকীয়তা যোগ করুন।",
+        "‘বিদ্যুৎ-মোহন’ ও ‘বজ্রমুষ্টিধর’-এ শক্তি ও বিস্ময় প্রকাশ করুন।"
+      ],
+      "tone": "প্রশংসামূলক, গর্বিত, উদ্দীপনাময়",
+      "pace": "মাঝারি, প্রতিটি লাইনের গুরুত্ব বজায় রেখে",
+      "tips": [
+        "কবিতাটি জোরে পড়ে মানুষের গৌরব ফুটিয়ে তুলুন।",
+        "প্রশ্নবাণে সামান্য বিরতি দিয়ে আবেগ বাড়ান।",
+        "‘নরদেব’ শব্দে গর্ব ও শ্রদ্ধার সুর ফুটান।"
+      ]
+    }
+  },
+  "short_notes": {
+    "high_yield_topics": [
+      {
+        "topic": "মানবতাবাদ",
+        "rationale": "কবিতার মূল ভাব ও পরীক্ষায় গুরুত্বপূর্ণ।"
+      },
+      {
+        "topic": "পয়ার ছন্দ",
+        "rationale": "কবিতার গঠন বোঝার জন্য।"
+      },
+      {
+        "topic": "নরদেব ধারণা",
+        "rationale": "মানুষের মহিমার প্রতীক।"
+      },
+      {
+        "topic": "বিজ্ঞান ও বিবর্তন",
+        "rationale": "কবিতার বিজ্ঞানমনস্কতা।"
+      }
+    ],
+    "themes": "মানবতা, সভ্যতা, বিজ্ঞান, আত্মশক্তি, নৈতিকতা।",
+    "literary_devices": "রূপক (‘নরদেব’), প্রশ্নবাণ, উপমা, চিত্রকল্প।",
+    "structure": "১০ স্তবক, ২০ লাইন, পয়ার ছন্দ।",
+    "historical_context": "বাংলার নবজাগরণ, বিজ্ঞানমনস্কতা।",
+    "key_lines": "‘নমি তোমা নরদেব! কী গর্বে গৌরবে দাঁড়িয়েছ তুমি!’"
+  },
+  "question_answer_pairs": [
+    {
+      "question": "‘মানব-বন্দনা’ কবিতার প্রধান বক্তব্য কী?",
+      "paraphrased_questions": [
+        "কবিতার মূল বিষয়বস্তু কী?",
+        "কবিতার কেন্দ্রীয় ভাব কী?"
+      ],
+      "answer": "মানুষ নিজ বুদ্ধি, শক্তি ও পরিশ্রমের মাধ্যমে সভ্যতা গড়ে তুলেছে এবং নিজের কীর্তির মাধ্যমে দেবতাকেও ছাড়িয়ে গেছে।",
+      "priority": "high",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতার ছন্দ কী ধরনের?",
+      "paraphrased_questions": [
+        "কোন ছন্দে কবিতা লেখা?",
+        "কবিতার ছন্দের ধরন কী?"
+      ],
+      "answer": "অক্ষরবৃত্ত ছন্দ (পয়ার)।",
+      "priority": "high",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতার কয়টি স্তবক আছে?",
+      "paraphrased_questions": [
+        "কবিতায় কতগুলো স্তবক?",
+        "কতটি স্তবক কবিতায়?"
+      ],
+      "answer": "১০টি স্তবক।",
+      "difficulty": "Easy",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতা কোন কাব্যগ্রন্থ থেকে নেওয়া হয়েছে?",
+      "paraphrased_questions": [
+        "কবিতাটি কোন গ্রন্থ থেকে নেওয়া?",
+        "কোন কাব্যে এই কবিতা আছে?"
+      ],
+      "answer": "প্রদীপ কাব্যগ্রন্থ থেকে।",
+      "difficulty": "Easy",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতায় মানুষের কোন গুণ প্রশংসিত হয়েছে?",
+      "paraphrased_questions": [
+        "কবিতায় মানুষের কী গুণের প্রশংসা করা হয়েছে?",
+        "মানুষের কোন বৈশিষ্ট্য কবিতায় তুলে ধরা হয়েছে?"
+      ],
+      "answer": "বুদ্ধি, পরিশ্রম, বিজ্ঞানমনস্কতা ও আত্মশক্তি।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "‘মানব-বন্দনা’ কবিতার লেখক কে?",
+      "paraphrased_questions": [
+        "কবিতার রচয়িতা কে?",
+        "কে এই কবিতা লিখেছেন?"
+      ],
+      "options": [
+        "রবীন্দ্রনাথ ঠাকুর",
+        "অক্ষয়কুমার বড়াল",
+        "মাইকেল মধুসূদন দত্ত",
+        "কাজী নজরুল ইসলাম"
+      ],
+      "correct_answer": "অক্ষয়কুমার বড়াল",
+      "explanation": "অক্ষয়কুমার বড়াল প্রদীপ কাব্যগ্রন্থের রচয়িতা।",
+      "priority": "high",
+      "difficulty": "Easy",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতাটি কোন ছন্দে রচিত?",
+      "paraphrased_questions": [
+        "কোন ছন্দে কবিতা লেখা?",
+        "কবিতার ছন্দের ধরন কী?"
+      ],
+      "options": [
+        "মাত্রাবৃত্ত",
+        "অক্ষরবৃত্ত",
+        "অমিত্রাক্ষর",
+        "স্বরবৃত্ত"
+      ],
+      "correct_answer": "অক্ষরবৃত্ত",
+      "explanation": "কবিতাটি পয়ার ছন্দে (অক্ষরবৃত্ত) রচিত।",
+      "priority": "high",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতার মূল ভাব কী?",
+      "paraphrased_questions": [
+        "কবিতার প্রধান বিষয়বস্তু কী?",
+        "কবিতার কেন্দ্রীয় চিন্তা কী?"
+      ],
+      "options": [
+        "প্রকৃতির সৌন্দর্য",
+        "মানব সভ্যতার গৌরব",
+        "প্রেম ও বিচ্ছেদ",
+        "ধর্মীয় ভক্তি"
+      ],
+      "correct_answer": "মানব সভ্যতার গৌরব",
+      "explanation": "কবিতাটি মানুষের বিবর্তন ও সভ্যতার প্রশংসা করে।",
+      "priority": "high",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতায় কয়টি স্তবক আছে?",
+      "paraphrased_questions": [
+        "কবিতায় কতগুলো স্তবক?",
+        "কতটি স্তবক কবিতায়?"
+      ],
+      "options": [
+        "৮",
+        "১০",
+        "১২",
+        "১৪"
+      ],
+      "correct_answer": "১০",
+      "explanation": "কবিতায় মোট ১০টি স্তবক রয়েছে।",
+      "difficulty": "Easy",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "‘নমি তোমা নরদেব!’ লাইনে কোন অলংকার?",
+      "paraphrased_questions": [
+        "এই লাইনে কোন কাব্যালংকার?",
+        "কোন সাহিত্যিক কৌশল এখানে?"
+      ],
+      "options": [
+        "উপমা",
+        "রূপক",
+        "প্রশ্নবাণ",
+        "চিত্রকল্প"
+      ],
+      "correct_answer": "রূপক",
+      "explanation": "মানুষকে দেবতুল্য হিসেবে রূপক ব্যবহার।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতাটি কোন কাব্যগ্রন্থ থেকে নেওয়া?",
+      "paraphrased_questions": [
+        "কবিতাটি কোন গ্রন্থ থেকে নেওয়া?",
+        "কোন কাব্যে এই কবিতা আছে?"
+      ],
+      "options": [
+        "মেঘনাদবধ কাব্য",
+        "প্রদীপ",
+        "গীতাঞ্জলি",
+        "বিদ্রোহী"
+      ],
+      "correct_answer": "প্রদীপ",
+      "explanation": "কবিতাটি অক্ষয়কুমার বড়ালের প্রদীপ কাব্যগ্রন্থ থেকে নেওয়া।",
+      "difficulty": "Easy",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতার টোন কী ধরনের?",
+      "paraphrased_questions": [
+        "কবিতার সুর কেমন?",
+        "কবিতার ভাব কী রকম?"
+      ],
+      "options": [
+        "বিষাদময়",
+        "প্রশংসামূলক",
+        "হাস্যকর",
+        "শান্ত"
+      ],
+      "correct_answer": "প্রশংসামূলক",
+      "explanation": "কবিতাটি মানুষের গৌরব ও কীর্তির প্রশংসা করে।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতায় মানুষের কোন পর্যায় বর্ণিত হয়েছে?",
+      "paraphrased_questions": [
+        "কবিতায় মানুষের কোন ধাপগুলো বর্ণিত?",
+        "মানুষের কোন পর্যায় কবিতায় আছে?"
+      ],
+      "options": [
+        "শৈশব ও কৈশোর",
+        "শৈশব, কৈশোর, যৌবন, প্রৌঢ়ত্ব",
+        "যৌবন ও প্রৌঢ়ত্ব",
+        "শৈশব ও প্রৌঢ়ত্ব"
+      ],
+      "correct_answer": "শৈশব, কৈশোর, যৌবন, প্রৌঢ়ত্ব",
+      "explanation": "কবিতাটি মানুষের বিবর্তনের সব পর্যায় বর্ণনা করে।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতাটি কোন সাহিত্যিক আন্দোলনের অংশ?",
+      "paraphrased_questions": [
+        "কবিতাটি কোন সাহিত্যধারার?",
+        "কোন আন্দোলনের সঙ্গে কবিতা জড়িত?"
+      ],
+      "options": [
+        "মধ্যযুগীয় সাহিত্য",
+        "বাংলার নবজাগরণ",
+        "আধুনিকতাবাদ",
+        "রোমান্টিকতা"
+      ],
+      "correct_answer": "বাংলার নবজাগরণ",
+      "explanation": "কবিতাটি বাংলার নবজাগরণের মানবতাবাদী ধারার অংশ।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "‘কে তাহারে উদ্ধারিল?’ লাইনে কোন অলংকার?",
+      "paraphrased_questions": [
+        "এই লাইনে কোন কাব্যালংকার?",
+        "কোন সাহিত্যিক কৌশল এখানে?"
+      ],
+      "options": [
+        "উপমা",
+        "রূপক",
+        "প্রশ্নবাণ",
+        "চিত্রকল্প"
+      ],
+      "correct_answer": "প্রশ্নবাণ",
+      "explanation": "এটি মানুষের আত্মশক্তির উপর জোর দেওয়ার জন্য প্রশ্নবাণ।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতাটি কবে রচিত হয়েছিল?",
+      "paraphrased_questions": [
+        "কবিতার রচনাকাল কখন?",
+        "কবে কবিতাটি লেখা হয়?"
+      ],
+      "options": [
+        "১৮৮০",
+        "১৯১০",
+        "১৯৩০",
+        "১৯৫০"
+      ],
+      "correct_answer": "১৯১০",
+      "explanation": "কবিতাটি প্রদীপ কাব্যগ্রন্থে প্রকাশিত, আনুমানিক ১৯১০ সালে।",
+      "difficulty": "Easy",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতায় ‘নরদেব’ শব্দটি কী বোঝায়?",
+      "paraphrased_questions": [
+        "‘নরদেব’ শব্দটি কী প্রকাশ করে?",
+        "কবিতায় ‘নরদেব’র অর্থ কী?"
+      ],
+      "options": [
+        "দেবতা",
+        "দেবতুল্য মানুষ",
+        "যোদ্ধা",
+        "রাজা"
+      ],
+      "correct_answer": "দেবতুল্য মানুষ",
+      "explanation": "‘নরদেব’ মানে মানুষ যে দেবতার মতো মহিমান্বিত।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতাটি কোন ঐতিহাসিক প্রেক্ষাপটে লেখা?",
+      "paraphrased_questions": [
+        "কোন ঐতিহাসিক পটভূমিতে কবিতা রচিত?",
+        "কবিতার ঐতিহাসিক প্রেক্ষাপট কী?"
+      ],
+      "options": [
+        "মুঘল শাসন",
+        "ব্রিটিশ ঔপনিবেশিক শাসন",
+        "স্বাধীন ভারত",
+        "পাকিস্তান আমল"
+      ],
+      "correct_answer": "ব্রিটিশ ঔপনিবেশিক শাসন",
+      "explanation": "কবিতাটি বাংলার নবজাগরণের সময়ে ব্রিটিশ শাসনকালে লেখা।",
+      "difficulty": "Easy",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতায় কয়টি লাইন আছে?",
+      "paraphrased_questions": [
+        "কবিতায় কতগুলো লাইন?",
+        "কতটি লাইন কবিতায়?"
+      ],
+      "options": [
+        "১৫",
+        "২০",
+        "২৫",
+        "৩০"
+      ],
+      "correct_answer": "২০",
+      "explanation": "কবিতায় মোট ২০টি লাইন রয়েছে।",
+      "difficulty": "Easy",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "‘বিদ্যুৎ-মোহন’ শব্দটি কী বোঝায়?",
+      "paraphrased_questions": [
+        "কবিতায় ‘বিদ্যুৎ-মোহন’র অর্থ কী?",
+        "‘বিদ্যুৎ-মোহন’ শব্দটি কী প্রকাশ করে?"
+      ],
+      "options": [
+        "বিদ্যুতের আলো",
+        "বিজ্ঞানের মোহনীয় শক্তি",
+        "প্রকৃতির সৌন্দর্য",
+        "দেবতার ক্ষমতা"
+      ],
+      "correct_answer": "বিজ্ঞানের মোহনীয় শক্তি",
+      "explanation": "‘বিদ্যুৎ-মোহন’ বিজ্ঞানের আকর্ষণীয় শক্তির প্রতীক।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতার সাথে কোন কবিতার সাদৃশ্য আছে?",
+      "paraphrased_questions": [
+        "কোন কবিতার সঙ্গে এটির মিল আছে?",
+        "কবিতার তুলনীয় কবিতা কোনটি?"
+      ],
+      "options": [
+        "বিদ্রোহী",
+        "বিভীষণের প্রতি মেঘনাদ",
+        "স্বদেশ",
+        "ফুল্লরার বারোমাস্যা"
+      ],
+      "correct_answer": "বিদ্রোহী",
+      "explanation": "মানুষের শক্তি ও গৌরব প্রশংসায় নজরুলের ‘বিদ্রোহী’-র সঙ্গে সাদৃশ্য।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতায় ‘প্রস্তরে লগুড়ে’ কী বোঝায়?",
+      "paraphrased_questions": [
+        "‘প্রস্তরে লগুড়ে’ শব্দটি কী প্রকাশ করে?",
+        "কবিতায় ‘প্রস্তরে লগুড়ে’র অর্থ কী?"
+      ],
+      "options": [
+        "পাথরের মূর্তি",
+        "পাথরের লাঠি",
+        "পাথরের প্রাচীর",
+        "পাথরের অস্ত্র"
+      ],
+      "correct_answer": "পাথরের লাঠি",
+      "explanation": "‘প্রস্তরে লগুড়ে’ মানে আদিম মানুষের পাথরের হাতিয়ার।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতাটির স্টাইলিস্টিক প্রভাব কী?",
+      "paraphrased_questions": [
+        "কবিতার শৈলীগত প্রভাব কী?",
+        "কোন সাহিত্যিক রীতি কবিতায় প্রভাব ফেলেছে?"
+      ],
+      "options": [
+        "গ্রিক ট্র্যাজেডি",
+        "ইংরেজি রোমান্টিক কবিতা",
+        "মধ্যযুগীয় কাব্য",
+        "বৈষ্ণব পদাবলি"
+      ],
+      "correct_answer": "ইংরেজি রোমান্টিক কবিতা",
+      "explanation": "কবিতাটি নবজাগরণ ও রোমান্টিক কবিতার প্রভাবে রচিত।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতায় ‘মুক্তিদান’ শব্দটি কী বোঝায়?",
+      "paraphrased_questions": [
+        "‘মুক্তিদান’ শব্দটি কী প্রকাশ করে?",
+        "কবিতায় ‘মুক্তিদান’র অর্থ কী?"
+      ],
+      "options": [
+        "মুক্তি প্রদানকারী",
+        "মুক্তির পথ",
+        "মুক্তির আলো",
+        "মুক্তির শক্তি"
+      ],
+      "correct_answer": "মুক্তি প্রদানকারী",
+      "explanation": "‘মুক্তিদান’ মানে মানুষ নিজেই নিজের মুক্তি প্রদানকারী।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতাটি কোন সময়ের সাংস্কৃতিক পুনর্জাগরণের অংশ?",
+      "paraphrased_questions": [
+        "কোন সাংস্কৃতিক আন্দোলনের সঙ্গে কবিতা জড়িত?",
+        "কবিতার সাংস্কৃতিক প্রেক্ষাপট কী?"
+      ],
+      "options": [
+        "মধ্যযুগ",
+        "বাংলার নবজাগরণ",
+        "আধুনিক যুগ",
+        "পোস্ট-মডার্ন"
+      ],
+      "correct_answer": "বাংলার নবজাগরণ",
+      "explanation": "কবিতাটি বাংলার নবজাগরণের মানবতাবাদী ধারার অংশ।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতায় মানুষের প্রধান অর্জন কী?",
+      "paraphrased_questions": [
+        "মানুষের মূল কীর্তি কবিতায় কী?",
+        "কবিতায় মানুষের প্রধান অর্জন কী?"
+      ],
+      "options": [
+        "প্রকৃতির সৌন্দর্য",
+        "সভ্যতার শিখর",
+        "ধর্মীয় ভক্তি",
+        "যুদ্ধে জয়"
+      ],
+      "correct_answer": "সভ্যতার শিখর",
+      "explanation": "কবিতাটি মানুষের সভ্যতা গড়ার কীর্তির প্রশংসা করে।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতার মিটার কী ধরনের?",
+      "paraphrased_questions": [
+        "কবিতার মিটার কেমন?",
+        "কোন মিটারে কবিতা রচিত?"
+      ],
+      "options": [
+        "৮/৬ ও ৬ মাত্রা",
+        "১৪ মাত্রা",
+        "১০ মাত্রা",
+        "১২ মাত্রা"
+      ],
+      "correct_answer": "৮/৬ ও ৬ মাত্রা",
+      "explanation": "কবিতাটি ৮/৬ ও ৬ মাত্রার পয়ার ছন্দে রচিত।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতায় ‘বজ্রমুষ্টিধর’ শব্দটি কী বোঝায়?",
+      "paraphrased_questions": [
+        "‘বজ্রমুষ্টিধর’ শব্দটি কী প্রকাশ করে?",
+        "কবিতায় ‘বজ্রমুষ্টিধর’র অর্থ কী?"
+      ],
+      "options": [
+        "বজ্রের অস্ত্র",
+        "শক্তিশালী মানুষ",
+        "দেবতার শক্তি",
+        "প্রকৃতির শক্তি"
+      ],
+      "correct_answer": "শক্তিশালী মানুষ",
+      "explanation": "‘বজ্রমুষ্টিধর’ মানুষের অপরিমেয় শক্তির প্রতীক।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতাটির আধুনিক প্রাসঙ্গিকতা কী?",
+      "paraphrased_questions": [
+        "কবিতার বর্তমান গুরুত্ব কী?",
+        "আধুনিক সময়ে কবিতার তাৎপর্য কী?"
+      ],
+      "options": [
+        "প্রকৃতি সংরক্ষণ",
+        "বিজ্ঞান ও মানবতাবাদ",
+        "প্রযুক্তি উন্নয়ন",
+        "শিক্ষা সংস্কার"
+      ],
+      "correct_answer": "বিজ্ঞান ও মানবতাবাদ",
+      "explanation": "কবিতাটি বিজ্ঞান ও মানবতাবাদের প্রশংসায় প্রাসঙ্গিক।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    },
+    {
+      "question": "কবিতায় ‘শৈশবে সে শিশু ছিল’ লাইনে কী বোঝানো হয়েছে?",
+      "paraphrased_questions": [
+        "এই লাইনে কী প্রকাশ করা হয়েছে?",
+        "‘শৈশবে সে শিশু ছিল’ লাইনের অর্থ কী?"
+      ],
+      "options": [
+        "মানুষের আদিম অবস্থা",
+        "মানুষের শৈশবকাল",
+        "মানুষের খেলাধুলা",
+        "মানুষের শিক্ষার শুরু"
+      ],
+      "correct_answer": "মানুষের আদিম অবস্থা",
+      "explanation": "লাইনটি মানব সভ্যতার আদিম শৈশব পর্যায় বোঝায়।",
+      "difficulty": "Medium",
+      "feedback_loop": {
+        "error_correction": "",
+        "user_feedback": ""
+      }
+    }
+  ],
+  "additional_question_types": {
+    "true_false": [
+      {
+        "question": "‘মানব-বন্দনা’ কবিতায় মানুষকে দেবতুল্য বলা হয়েছে।",
+        "answer": true,
+        "explanation": "কবিতায় মানুষকে ‘নরদেব’ হিসেবে বর্ণনা করা হয়েছে।"
+      },
+      {
+        "question": "এই কবিতা রোমান্সধর্মী প্রেমের কবিতা।",
+        "answer": false,
+        "explanation": "কবিতাটি মানব সভ্যতা ও আত্মশক্তির প্রশংসা করে।"
+      },
+      {
+        "question": "কবিতাটি বাংলার নবজাগরণের অংশ।",
+        "answer": true,
+        "explanation": "কবিতাটি নবজাগরণের মানবতাবাদী চিন্তার অংশ।"
+      }
+    ],
+    "fill_in_the_blanks": [
+      {
+        "question": "মানব-বন্দনা কবিতার লেখক ________।",
+        "answer": "অক্ষয়কুমার বড়াল",
+        "explanation": "অক্ষয়কুমার বড়াল কবিতাটির রচয়িতা।"
+      },
+      {
+        "question": "কবিতাটির ছন্দ ________।",
+        "answer": "অক্ষরবৃত্ত (পয়ার)",
+        "explanation": "কবিতাটি পয়ার ছন্দে রচিত।"
+      }
+    ]
+  },
+  "study_aids": {
+    "flashcards": [
+      {
+        "term": "নরদেব",
+        "definition": "দেবতুল্য মানুষ; মানুষের মহিমার প্রতীক।"
+      },
+      {
+        "term": "বিবর্ত-বুদ্ধি",
+        "definition": "বিবর্তনশীল বুদ্ধি; মানুষের জ্ঞানের বিকাশ।"
+      },
+      {
+        "term": "পয়ার ছন্দ",
+        "definition": "৮/৬ ও ৬ মাত্রার অক্ষরবৃত্ত ছন্দ।"
+      }
+    ],
+    "mnemonic_devices": {
+      "themes": "মানব-বিজ্ঞান-আত্ম",
+      "description": "মানবতা, বিজ্ঞান ও আত্মশক্তির মূল ভাব মনে রাখার জন্য।"
+    },
+    "revision_checklist": [
+      "কবিতার সারাংশ ও প্রদীপ কাব্যের প্রেক্ষাপট বুঝুন।",
+      "গুরুত্বপূর্ণ লাইন ও অলংকার মুখস্থ করুন।",
+      "শব্দভাণ্ডার ও তাদের অর্থ শিখুন।",
+      "MCQ ও শর্ট প্রশ্নের উত্তর প্রস্তুত করুন।",
+      "লং প্রশ্নের উত্তর লিখে চর্চা করুন।"
+    ],
+    "mind_map": {
+      "central_node": "মানব-বন্দনা",
+      "branches": [
+        {
+          "name": "মূল ভাব",
+          "sub_branches": ["মানবতা", "বিজ্ঞান", "আত্মশক্তি"]
+        },
+        {
+          "name": "অলংকার",
+          "sub_branches": ["রূপক", "প্রশ্নবাণ", "উপমা"]
+        },
+        {
+          "name": "গঠন",
+          "sub_branches": ["পয়ার ছন্দ", "১০ স্তবক"]
+        },
+        {
+          "name": "প্রেক্ষাপট",
+          "sub_branches": ["নবজাগরণ", "বিবর্তনবাদ"]
+        }
+      ],
+      "usage": "মাইন্ড ম্যাপ ব্যবহার করে কবিতার ভাব, গঠন ও প্রেক্ষাপট বুঝুন।"
+    }
+  },
+  "sample_essay_answers": [
+    {
+      "question": "‘মানব-বন্দনা’ কবিতায় মানব সভ্যতার গৌরব কীভাবে ফুটে উঠেছে?",
+      "answer": {
+        "introduction": "অক্ষয়কুমার বড়ালের ‘মানব-বন্দনা’ কবিতায় মানব সভ্যতার বিবর্তন ও গৌরব প্রশংসিত হয়েছে। মানুষের আত্মশক্তি ও বিজ্ঞানের মাধ্যমে সভ্যতার শিখরে আরোহণ কবিতার মূল ভাব।",
+        "body": [
+          "বিবর্তনের পর্যায়: শৈশব থেকে প্রৌঢ়ত্ব পর্যন্ত মানুষের জ্ঞান ও শক্তির বিকাশ বর্ণিত।",
+          "অলংকার: ‘নরদেব’ ও ‘বিদ্যুৎ-মোহন’-এর মতো রূপক মানুষের মহিমা তুলে ধরে।",
+          "বিজ্ঞান: ‘বজ্রমুষ্টিধর’ প্রতীকে বিজ্ঞানের শক্তি প্রকাশ পায়।"
+        ],
+        "conclusion": "কবিতাটি মানুষের গৌরব ও সভ্যতার জয়গান, যা বাংলার নবজাগরণের মানসিকতাকে প্রতিফলিত করে।"
+      }
+    }
+  ],
+  "media_assets": {
+    "visual_aids": [
+      {
+        "type": "image",
+        "description": "মানব সভ্যতার বিবর্তনের চিত্র।",
+        "url": "placeholder_url"
+      }
+    ],
+    "audio_aids": [
+      {
+        "type": "recitation",
+        "description": "কবিতার উদ্দীপনাময় পাঠ।",
+        "url": "placeholder_url"
+      }
+    ]
+  }
+}

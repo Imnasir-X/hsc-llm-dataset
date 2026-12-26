@@ -1,0 +1,388 @@
+{
+  "schema_version": "1.2",
+  "data_type": "literary_analysis",
+  "poem_metadata": {
+    "chapter_title": "সাম্যের গান",
+    "english_title": "Song of Equality",
+    "type": "poem",
+    "author": "কাজী নজরুল ইসলাম",
+    "author_transliteration": "Kazi Nazrul Islam",
+    "book": "নির্বাচিত কবিতা (জাতীয় শিক্ষাক্রম, একাদশ-দ্বাদশ শ্রেণি - ঐচ্ছিক বাংলা)",
+    "book_transliteration": "Selected Poems (National Curriculum, Class 11-12 - Optional Bengali)",
+    "class_level": "Class 11-12",
+    "class_level_note": "বাংলাদেশের জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) অনুযায়ী একাদশ-দ্বাদশ শ্রেণির ঐচ্ছিক বাংলা পাঠ্যসূচিতে অন্তর্ভুক্ত।",
+    "syllabus_alignment": {
+      "syllabus_code": "BN-OPT-1112-P21",
+      "marks_allocation": 5,
+      "exam_appearance_frequency": "High (50% of past exams)",
+      "question_types": ["MCQ", "Short Answer", "Essay", "Analytical Writing"]
+    },
+    "publication_date": "1924",
+    "publication_note": "প্রকাশিত হয় ‘সাম্যবাদী’ কাব্যগ্রন্থে, নজরুলের বিদ্রোহী ও মানবতাবাদী কবিতার উল্লেখযোগ্য সংকলন।"
+  },
+  "poem_text": {
+    "original": [
+      "গাহি সাম্যের গান-",
+      "যেখানে আসিয়া এক হয়ে গেছে সব বাধা-ব্যবধান",
+      "যেখানে মিশছে হিন্দু-বৌদ্ধ-মুস্‌লিম-ক্রীশ্চান।",
+      "গাহি সাম্যের গান!",
+      "কে তুমি?- পার্সী? জৈন? ইহুদী? সাঁওতাল, ভীল, গারো?",
+      "কন্‌ফুসিয়াস্‌? চার্বাখ চেলা? ব’লে যাও, বলো আরো!",
+      "বন্ধু, যা-খুশি হও,",
+      "পেটে পিঠে কাঁধে মগজে যা-খুশি পুঁথি ও কেতাব বও,",
+      "কোরান-পুরাণ-বেদ-বেদান্ত-বাইবেল-ত্রিপিটক-",
+      "জেন্দাবেস্তা-গ্রন্থসাহেব প’ড়ে যাও, যত সখ-",
+      "কিন্তু, কেন এ পন্ডশ্রম, মগজে হানিছ শূল?",
+      "দোকানে কেন এ দর কষাকষি? -পথে ফুটে তাজা ফুল!",
+      "তোমাতে রয়েছে সকল কেতাব সকল কালের জ্ঞান,",
+      "সকল শাস্ত্র খুঁজে পাবে সখা, খুলে দেখ নিজ প্রাণ!",
+      "তোমাতে রয়েছে সকল ধর্ম, সকল যুগাবতার,",
+      "তোমার হৃদয় বিশ্ব-দেউল সকল দেবতার।",
+      "কেন খুঁজে ফের’ দেবতা ঠাকুর মৃত পুঁথি-কঙ্কালে?",
+      "হাসিছেন তিনি অমৃত-হিয়ার নিভৃত অন্তরালে!",
+      "বন্ধু, বলিনি ঝুট,",
+      "এইখানে এসে লুটাইয়া পড়ে সকল রাজমুকুট।",
+      "এই হৃদয়ই সে নীলাচল, কাশী, মথুরা, বৃন্দাবন,",
+      "বুদ্ধ-গয়া এ, জেরুজালেম্‌ এ, মদিনা, কাবা-ভবন,",
+      "মস্‌জিদ এই, মন্দির এই, গির্জা এই হৃদয়,",
+      "এইখানে ব’সে ঈসা মুসা পেল সত্যের পরিচয়।",
+      "এই রণ-ভূমে বাঁশীর কিশোর গাহিলেন মহা-গীতা,",
+      "এই মাঠে হ’ল মেষের রাখাল নবীরা খোদার মিতা।",
+      "এই হৃদয়ের ধ্যান-গুহা-মাঝে বসিয়া শাক্যমুনি",
+      "ত্যজিল রাজ্য মানবের মহা-বেদনার ডাক শুনি’।",
+      "এই কন্দরে আরব-দুলাল শুনিতেন আহবান,",
+      "এইখানে বসি’ গাহিলেন তিনি কোরানের সাম-গান!",
+      "মিথ্যা শুনিনি ভাই,",
+      "এই হৃদয়ের চেয়ে বড় কোনো মন্দির-কাবা নাই।"
+    ],
+    "transliteration": [
+      "Gahi samyer gan-",
+      "Jekhane asiya ek hoye geche sob badha-byabodhan",
+      "Jekhane mishche hindu-bouddho-muslim-khrishchan.",
+      "Gahi samyer gan!",
+      "Ke tumi?- parsi? jain? ihudi? saotal, bhil, garo?",
+      "Konfusiyas? charbakh chela? bole jao, bolo aro!",
+      "Bondhu, ja-khushi hao,",
+      "Pete pithe kandhe mogje ja-khushi puthi o ketab bao,",
+      "Koran-puran-bed-bedanto-baibel-tripitok-",
+      "Zendabesta-gronthosaheb pore jao, joto shokh-",
+      "Kintu, keno e pondoshrom, mogje hanichho shul?",
+      "Dokane keno e dor kosakoshi? -pothe phute taja phul!",
+      "Tomate royeche sokol ketab sokol kaler gyan,",
+      "Sokol shastro khunje pabe sokha, khule dekho nij pran!",
+      "Tomate royeche sokol dhormo, sokol jugabatar,",
+      "Tomar hridoy bishwo-deul sokol debotar.",
+      "Keno khunje phero debota thakur mrito puthi-konkale?",
+      "Hashichhen tini omrito-hiyar nibhrito ontorale!",
+      "Bondhu, bolini jhut,",
+      "Eikhane ese lutaiya pore sokol rajmukut.",
+      "Ei hridoy-i se nilachol, kashi, mothura, brindabon,",
+      "Buddha-goya e, jerusalem e, modina, kaba-bhobon,",
+      "Mosjid ei, mondir ei, girja ei hridoy,",
+      "Eikhane bose isa musa pel sotyeri porichoy.",
+      "Ei ron-bhume bashir kishor gahilen moha-gita,",
+      "Ei mathe hol mesher rakhal nobira khodar mita.",
+      "Ei hridoyer dhyan-guha-majhe bosiya shakyamuni",
+      "Tyojil rajyo manober moha-bedonar dak shuni’.",
+      "Ei kondore arob-dulal shuniten aahobaan,",
+      "Eikhane bosi’ gahilen tini koraner sam-gan!",
+      "Mithya shunini bhai,",
+      "Ei hridoyer cheye boro kono mondir-kaba nai."
+    ],
+    "translation_english": [
+      "I sing the song of equality-",
+      "Where all barriers and divides have merged into one,",
+      "Where Hindu, Buddhist, Muslim, Christian blend together.",
+      "I sing the song of equality!",
+      "Who are you?- Parsi? Jain? Jew? Santhal, Bhil, Garo?",
+      "Confucian? Charvaka’s disciple? Speak, tell me more!",
+      "Friend, be whatever you wish,",
+      "Carry scriptures on your back, shoulder, or mind as you please,",
+      "Quran, Puran, Vedas, Bible, Tripitaka-",
+      "Zend-Avesta, Granth Sahib, read them to your heart’s content-",
+      "But why this futile toil, piercing your mind with pain?",
+      "Why haggle in shops? -Fresh flowers bloom on the path!",
+      "Within you lies all scriptures, all timeless wisdom,",
+      "All truths you’ll find, friend, by opening your soul!",
+      "Within you are all religions, all divine incarnations,",
+      "Your heart is the universal temple of all gods.",
+      "Why seek deities in dead, skeletal texts?",
+      "He smiles in the silent depths of your immortal heart!",
+      "Friend, I speak no lies,",
+      "Here, all royal crowns fall prostrate.",
+      "This heart is Nilachal, Kashi, Mathura, Vrindavan,",
+      "Bodh Gaya, Jerusalem, Medina, the Kaaba’s abode,",
+      "This heart is mosque, temple, church,",
+      "Here, Jesus and Moses found the truth’s embrace.",
+      "In this battlefield, the flute-playing youth sang the great Gita,",
+      "In this field, the shepherd prophets became God’s friends.",
+      "In this heart’s meditative cave, Shakyamuni sat,",
+      "Renouncing his kingdom, hearing humanity’s cry of pain.",
+      "In this cave, the Arab’s beloved heard the divine call,",
+      "Here, he sang the Quran’s song of equality!",
+      "I’ve heard no falsehood, brother,",
+      "No temple or Kaaba is greater than this heart."
+    ],
+    "word_by_word_translation": [
+      {"গাহি": "I sing", "সাম্যের": "of equality", "গান": "song"},
+      {"মিশছে": "blend", "হিন্দু": "Hindu", "মুসলিম": "Muslim"},
+      {"পুঁথি": "scriptures", "কেতাব": "books", "বও": "carry"},
+      {"হৃদয়": "heart", "বিশ্ব-দেউল": "universal temple"}
+    ],
+    "visual_representation": "Three-column format: Original Bengali | Transliteration | English Translation"
+  },
+  "historical_context": {
+    "period": "ব্রিটিশ ঔপনিবেশিক যুগ, ১৯২০ এর দশক",
+    "period_english": "British colonial era, 1920s",
+    "year_composed": "১৯২৪",
+    "author_life": "কাজী নজরুল ইসলাম (১৮৯৯–১৯৭৬), বাংলাদেশের জাতীয় কবি, বিদ্রোহী ও মানবতাবাদী কবিতার জন্য বিখ্যাত।",
+    "author_life_english": "Kazi Nazrul Islam (1899–1976), Bangladesh’s national poet, renowned for rebellious and humanistic poetry.",
+    "literary_movement": "সাম্যবাদ ও মানবতাবাদ, ধর্মীয় সহনশীলতা",
+    "literary_movement_english": "Socialism and humanism, religious tolerance",
+    "political_context": "ব্রিটিশ শাসনের বিরুদ্ধে স্বাধীনতা আন্দোলন, সাম্প্রদায়িক বিভাজনের সময়",
+    "political_context_english": "Indian independence movement, era of communal divisions",
+    "cultural_significance": "ধর্মীয় ও জাতিগত বিভেদের বিরুদ্ধে একতার আহ্বান।",
+    "cultural_significance_english": "Call for unity against religious and ethnic divides.",
+    "influence": "ভারতীয় দর্শন, সুফি ও বৈষ্ণব চিন্তা, বিশ্ব মানবতাবাদ"
+  },
+  "summary": {
+    "comprehensive": "‘সাম্যের গান’ কবিতায় কাজী নজরুল ইসলাম ধর্ম, জাতি, বর্ণ ও সম্প্রদায়ের বিভাজনের বিরুদ্ধে সাম্য ও মানবতার বার্তা প্রচার করেছেন। তিনি মানুষের হৃদয়কে সকল ধর্মের কেন্দ্র ও বিশ্বের মন্দির হিসেবে চিত্রিত করেন। পুঁথি বা মন্দিরের বাইরে হৃদয়েই সত্য ও ঈশ্বরের অবস্থান। কবি বিভিন্ন ধর্মীয় স্থান ও নবীদের উল্লেখ করে দেখান যে, সকল ধর্মের সত্য হৃদয়ে মিলিত।",
+    "comprehensive_english": "In ‘Song of Equality,’ Kazi Nazrul Islam advocates equality and humanism, opposing divisions of religion, caste, and community. He portrays the human heart as the center of all religions and the universal temple. True divinity lies within the heart, not in scriptures or temples. Referencing various religious sites and prophets, he shows that all faiths converge in the heart.",
+    "simplified": "নজরুল বলেন, সব মানুষ সমান। হৃদয়ই সত্যিকারের মন্দির, যেখানে সব ধর্ম মিলে।",
+    "simplified_english": "Nazrul says all humans are equal. The heart is the true temple where all religions unite."
+  },
+  "theme": [
+    {"name": "সাম্য ও মানবতা", "english": "Equality and humanism", "explanation": "সকল মানুষের সমান মর্যাদা।"},
+    {"name": "ধর্মীয় সহনশীলতা", "english": "Religious tolerance", "explanation": "ধর্মীয় ঐক্যের আহ্বান।"},
+    {"name": "হৃদয়ের মাহাত্ম্য", "english": "Sanctity of the heart", "explanation": "হৃদয়ই ধর্মের কেন্দ্র।"},
+    {"name": "সাম্প্রদায়িকতার বিরোধিতা", "english": "Opposition to communalism", "explanation": "বিভেদের বিরুদ্ধে প্রতিবাদ।"}
+  ],
+  "style": {
+    "language": "আবেগময়, যুক্তিশীল, উদ্দীপক",
+    "language_english": "Emotive, rational, inspiring",
+    "poetic_techniques": ["রূপক (Metaphor)", "প্রশ্নোত্তর (Question-Answer)", "পুনরুক্তি (Repetition)", "চিত্রকল্প (Imagery)"],
+    "meter": "অনিয়মিত মাত্রাবিন্যাস",
+    "meter_english": "Irregular syllable structure",
+    "tone": "উজ্জ্বল, মানবতাবাদী, আহ্বানমূলক",
+    "tone_english": "Vibrant, humanistic, invocative",
+    "stylistic_influence": "সাম্যবাদী ও মানবতাবাদী সাহিত্য, ভারতীয় দর্শন",
+    "distinctive_features": {
+      "dialogic": "প্রশ্নোত্তরের মাধ্যমে আলাপ",
+      "symbolic": "হৃদয় ও ধর্মীয় স্থানের প্রতীক"
+    }
+  },
+  "literary_devices": [
+    {
+      "device": "রূপক (Metaphor)",
+      "example": "এই হৃদয়ই নীলাচল, কাশী",
+      "effect": "হৃদয়কে ধর্মীয় কেন্দ্র হিসেবে তুলে ধরা।"
+    },
+    {
+      "device": "পুনরুক্তি (Repetition)",
+      "example": "গাহি সাম্যের গান",
+      "effect": "সাম্যের বার্তার জোর।"
+    },
+    {
+      "device": "প্রশ্নোত্তর (Question-Answer)",
+      "example": "কে তুমি?- পার্সী? জৈন?",
+      "effect": "পাঠকের সঙ্গে সংলাপ।"
+    },
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "example": "পথে ফুটে তাজা ফুল",
+      "effect": "সরল সত্যের চিত্র।"
+    }
+  ],
+  "structure": {
+    "form": "মুক্ত কবিতা",
+    "form_english": "Free verse poem",
+    "rhyme_scheme": "অনিয়মিত",
+    "rhyme_scheme_english": "Irregular",
+    "stanza_count": 9,
+    "line_count": 33,
+    "meter": "অনিয়মিত মাত্রাবিন্যাস",
+    "organization": "বিভেদ থেকে একতার আহ্বান, হৃদয়ের মাহাত্ম্য",
+    "structural_progression": {
+      "initial": "সাম্যের ঘোষণা ও ধর্মীয় ঐক্য",
+      "middle": "পুঁথি ও হৃদয়ের তুলনা",
+      "final": "হৃদয়কে বিশ্ব-মন্দির হিসেবে প্রতিষ্ঠা"
+    }
+  },
+  "vocabulary": [
+    {"word": "সাম্য", "transliteration": "samyo", "meaning": "সমতা", "english": "Equality", "usage": "গাহি সাম্যের গান", "difficulty": "Medium"},
+    {"word": "ব্যবধান", "transliteration": "byabodhan", "meaning": "বিভেদ", "english": "Divide", "usage": "বাধা-ব্যবধান", "difficulty": "Medium"},
+    {"word": "পুঁথি", "transliteration": "puthi", "meaning": "ধর্মীয় গ্রন্থ", "english": "Scripture", "usage": "পুঁথি ও কেতাব", "difficulty": "Medium"},
+    {"word": "নীলাচল", "transliteration": "nilachol", "meaning": "জগন্নাথ মন্দির", "english": "Jagannath temple", "usage": "এই হৃদয়ই নীলাচল", "difficulty": "High"},
+    {"word": "পন্ডশ্রম", "transliteration": "pondoshrom", "meaning": "নিষ্ফল পরিশ্রম", "english": "Futile toil", "usage": "কেন এ পন্ডশ্রম", "difficulty": "High"}
+  ],
+  "keywords": [
+    "সাম্য",
+    "মানবতা",
+    "ধর্মীয় ঐক্য",
+    "কাজী নজরুল",
+    "হৃদয়",
+    "মন্দির",
+    "প্রশ্নোত্তর",
+    "মুক্ত কবিতা"
+  ],
+  "important_lines": [
+    {"line": "গাহি সাম্যের গান-", "transliteration": "Gahi samyer gan-", "significance": "সাম্যের মূল বার্তার সূচনা।"},
+    {"line": "এই হৃদয়ের চেয়ে বড় কোনো মন্দির-কাবা নাই।", "transliteration": "Ei hridoyer cheye boro kono mondir-kaba nai.", "significance": "হৃদয়ের মাহাত্ম্য।"},
+    {"line": "তোমাতে রয়েছে সকল ধর্ম, সকল যুগাবতার", "transliteration": "Tomate royeche sokol dhormo, sokol jugabatar", "significance": "মানুষের মধ্যে সকল ধর্মের উপস্থিতি।"}
+  ],
+  "comparative_context": {
+    "similar_works": [
+      {"title": "বিদ্রোহী", "author": "কাজী নজরুল ইসলাম", "comparison": "প্রতিবাদী ও মানবতাবাদী চেতনা।"},
+      {"title": "মানুষ", "author": "রবীন্দ্রনাথ ঠাকুর", "comparison": "মানবতার মহিমা।"},
+      {"title": "Song of Myself", "author": "Walt Whitman", "comparison": "মানুষের সর্বজনীনতা।"}
+    ],
+    "literary_tradition": {
+      "precursors": "বৈষ্ণব পদাবলী, সুফি কবিতা",
+      "contemporary": "২০ শতকের মানবতাবাদী সাহিত্য",
+      "successors": "সুকান্ত ভট্টাচার্যের সাম্যবাদী কবিতা"
+    }
+  },
+  "modern_relevance": {
+    "educational_context": "ধর্মীয় সহনশীলতা ও মানবতার শিক্ষা।",
+    "socio_political_context": {
+      "communal_harmony": "সাম্প্রদায়িক সম্প্রীতির প্রাসঙ্গিকতা।",
+      "humanism": "মানবাধিকারের সমর্থন।",
+      "globalization": "বিশ্বায়নের যুগে সাংস্কৃতিক বৈচিত্র্যের গুরুত্ব।"
+    }
+  },
+  "reception_and_impact": {
+    "initial_reception": "১৯২৪ সালে প্রকাশের পর এটি সাম্প্রদায়িক সম্প্রীতি ও স্বাধীনতা আন্দোলনের প্রতীক হয়ে ওঠে।",
+    "initial_reception_english": "Upon its 1924 publication, it became a symbol of communal harmony and the independence movement.",
+    "literary_influence": "নজরুলের মানবতাবাদী কবিতার ধারাকে শক্তিশালী করে।",
+    "social_impact": "ধর্মীয় সহনশীলতা ও সমতার বার্তা ছড়িয়ে দেয়।"
+  },
+  "beginner_guide": {
+    "simplified_summary": "নজরুল বলেন, সব মানুষ সমান। হৃদয়ই সত্যিকারের মন্দির, যেখানে সব ধর্ম মিলে।",
+    "key_takeaways": [
+      "সাম্য: সবাই সমান",
+      "হৃদয়: ধর্মের কেন্দ্র",
+      "মুক্ত কবিতা: অনিয়মিত ছন্দ"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও প্রেক্ষাপট",
+      "দিন ২: অলংকার ও শব্দার্থ",
+      "দিন ৩: MCQ চর্চা",
+      "দিন ৪: তুলনা ও প্রেক্ষাপট",
+      "দিন ৫: লং প্রশ্নের উত্তর"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["সাম্যের আহ্বান", "হৃদয়ের মাহাত্ম্য", "ঐক্যের বার্তা"],
+      "tone": "উজ্জ্বল, আবেগময়",
+      "tips": ["প্রশ্নোত্তরে জোর দিন", "শেষে ধীরে পড়ুন"]
+    }
+  },
+  "short_notes": {
+    "high_yield_topics": [
+      {"topic": "সাম্যের ভাব", "rationale": "কবিতার মূল বার্তা"},
+      {"topic": "হৃদয়ের প্রতীক", "rationale": "ধর্মীয় ঐক্য"},
+      {"topic": "প্রশ্নোত্তর", "rationale": "কাব্যিক গঠন"}
+    ],
+    "themes": "সাম্য, মানবতা, ধর্মীয় ঐক্য",
+    "literary_devices": "রূপক, পুনরুক্তি, প্রশ্নোত্তর",
+    "structure": "৯ স্তবক, ৩৩ লাইন",
+    "key_lines": "এই হৃদয়ের চেয়ে বড় কোনো মন্দির..."
+  },
+  "question_answer_pairs": [
+    {
+      "question": "‘সাম্যের গান’ কবিতার মূল ভাব কী?",
+      "answer": "সকল ধর্ম ও জাতির মানুষের সমতা এবং হৃদয়ে সত্যের অবস্থান।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবি হৃদয়কে কী হিসেবে চিত্রিত করেছেন?",
+      "answer": "বিশ্ব-মন্দির ও সকল ধর্মের কেন্দ্র হিসেবে।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতায় ধর্মীয় স্থানের উল্লেখ কীভাবে করা হয়েছে?",
+      "answer": "নীলাচল, কাশী, জেরুজালেম ইত্যাদি হৃদয়ের রূপক হিসেবে।",
+      "difficulty": "Medium"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "‘সাম্যের গান’ কবিতার মূল ভাব কী?",
+      "options": ["প্রেম", "সাম্য ও মানবতা", "প্রকৃতি", "যুদ্ধ"],
+      "correct_answer": "সাম্য ও মানবতা",
+      "explanation": "সকল মানুষের সমতা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার গঠন কী?",
+      "options": ["মুক্ত কবিতা", "অক্ষরবৃত্ত", "পয়ার", "মাত্রাবৃত্ত"],
+      "correct_answer": "মুক্ত কবিতা",
+      "explanation": "অনিয়মিত ছন্দ।",
+      "difficulty": "Medium"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "কবিতা ১৯২৪ সালে রচিত।",
+      "correct_answer": true,
+      "explanation": "ব্রিটিশ শাসনকালে।"
+    },
+    {
+      "statement": "কবিতা অক্ষরবৃত্ত ছন্দে লেখা।",
+      "correct_answer": false,
+      "explanation": "মুক্ত কবিতা, অনিয়মিত ছন্দ।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "কবিতা ______ গঠনে রচিত।",
+      "correct_answer": "মুক্ত কবিতা",
+      "explanation": "অনিয়মিত ছন্দ।"
+    },
+    {
+      "question": "হৃদয়কে ______ বলা হয়েছে।",
+      "correct_answer": "বিশ্ব-দেউল",
+      "explanation": "‘বিশ্ব-দেউল সকল দেবতার’।"
+    }
+  ],
+  "flashcards": [
+    {"front": "কবিতার মূল ভাব?", "back": "সাম্য ও মানবতা।"},
+    {"front": "হৃদয়ের প্রতীক?", "back": "বিশ্ব-দেউল, মন্দির।"}
+  ],
+  "mnemonics": [
+    {
+      "concept": "ধর্মীয় স্থান",
+      "mnemonic": "নীকাজে: নীলাচল, কাশী, জেরুজালেম।",
+      "explanation": "হৃদয়ের রূপক মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {"task": "সারাংশ ও প্রেক্ষাপট", "status": "Incomplete", "notes": "সাম্য ও মানবতা বোঝা।"},
+    {"task": "অলংকার ও লাইন", "status": "Incomplete", "notes": "রূপক, প্রশ্নোত্তর মুখস্থ।"}
+  ],
+  "sample_essay_answer": {
+    "question": "‘সাম্যের গান’ কবিতায় কাজী নজরুল ইসলামের মানবতাবাদী চেতনা কীভাবে প্রকাশিত হয়েছে?",
+    "answer": "কাজী নজরুল ইসলামের ‘সাম্যের গান’ কবিতায় মানবতাবাদী চেতনা ধর্মীয় ও জাতিগত বিভেদের বিরুদ্ধে সাম্য ও ঐক্যের আহ্বানের মাধ্যমে প্রকাশিত। ‘গাহি সাম্যের গান’ লাইনে কবি সকল মানুষের সমতার বার্তা দেন। তিনি হিন্দু, মুসলিম, ক্রিশ্চান, সাঁওতাল প্রভৃতি বিভিন্ন ধর্ম ও জাতির মানুষকে এক বলে ঘোষণা করেন। রূপকের মাধ্যমে হৃদয়কে ‘বিশ্ব-দেউল’ ও ‘নীলাচল, কাশী, জেরুজালেম’ হিসেবে চিত্রিত করে তিনি দেখান, সত্যিকারের ধর্ম হৃদয়ে। প্রশ্নোত্তর শৈলী (‘কে তুমি?- পার্সী? জৈন?’) পাঠকের সঙ্গে সংলাপ তৈরি করে। পুঁথিকে ‘মৃত কঙ্কাল’ বলে তিনি জীবন্ত হৃদয়ের মাহাত্ম্য তুলে ধরেন। শাক্যমুনি, ঈসা, মুসার উল্লেখে সকল ধর্মের সত্য হৃদয়ে মিলিত বলে প্রমাণ করেন। মুক্ত কবিতার গঠনে রচিত এই কবিতা সাম্প্রদায়িকতার বিরুদ্ধে নজরুলের মানবতাবাদী দৃষ্টিভঙ্গির প্রতীক।"
+  },
+  "interactive_elements": {
+    "discussion_prompts": [
+      "কীভাবে ‘সাম্যের গান’ আজকের সমাজে ধর্মীয় সম্প্রীতি প্রচার করতে পারে?",
+      "হৃদয়কে বিশ্ব-মন্দির হিসেবে দেখার তাৎপর্য কী?"
+    ],
+    "creative_exercises": [
+      "নজরুলের সাম্যের ভাবনা থেকে অনুপ্রাণিত হয়ে একটি ছোট কবিতা লিখুন।",
+      "‘পথে ফুটে তাজা ফুল’ চিত্রকল্পের একটি চিত্র আঁকুন।"
+    ]
+  },
+  "multimedia_resources": {
+    "audio": "কবিতার পঠনের অডিও রেকর্ডিং (সুপারিশকৃত: NCTB ওয়েবসাইট বা YouTube)।",
+    "video": "নজরুলের জীবন ও কবিতা নিয়ে ভিডিও লেকচার (সুপারিশকৃত: শিক্ষামূলক চ্যানেল)।",
+    "articles": [
+      "নজরুলের মানবতাবাদী দর্শন নিয়ে প্রবন্ধ (সুপারিশকৃত: বাংলা সাহিত্য জার্নাল)।"
+    ]
+  },
+  "accessibility_features": {
+    "formatting": "স্পষ্ট বিভাগ, সামঞ্জস্যপূর্ণ ট্রান্সলিটারেশন।",
+    "cultural_notes": "নীলাচল, কাশী ইত্যাদির সংক্ষিপ্ত ব্যাখ্যা।",
+    "language_support": "বাংলা ও ইংরেজি উভয় ভাষায় বিষয়বস্তু।"
+  }
+}

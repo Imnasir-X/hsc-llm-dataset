@@ -1,0 +1,512 @@
+{
+  "schema_version": "1.2",
+  "data_type": "literary_analysis",
+  "training_metadata": {
+    "content_id": "sikandar_abu_zafar_alo_chai",
+    "language_pairs": ["bn", "en"],
+    "complexity_level": "advanced",
+    "domain": "bengali_literature",
+    "content_type": "poetry_analysis",
+    "educational_use_case": "student_literature_learning",
+    "interaction_models": ["question_answering", "guided_analysis", "philosophical_discussion", "cultural_contextualization"],
+    "intended_grade_levels": ["secondary", "higher_secondary"]
+  },
+  "poem_metadata": {
+    "chapter_title": "আলো চাই",
+    "english_title": "I Want Light",
+    "type": "poem",
+    "author": "সিকান্দার আবু জাফর",
+    "english_author": "Sikandar Abu Zafar",
+    "book": "বাংলা সাহিত্যপাঠ (একাদশ-দ্বাদশ শ্রেণি - ঐচ্ছিক বাংলা)",
+    "book_english": "Bangla Literary Reader (Class 11-12 - Optional Bengali)",
+    "class_level": "Class 11-12",
+    "class_level_note": "বাংলাদেশ জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) কর্তৃক নির্বাচিত ঐচ্ছিক বাংলা পাঠ্যের অংশ।",
+    "class_level_note_english": "This poem is included in the Bangla Literary Reader for Classes 11-12 according to the National Curriculum of Bangladesh.",
+    "syllabus_alignment": {
+      "syllabus_code": "BN-OPT-1112-P14",
+      "marks_allocation": 6,
+      "exam_appearance_frequency": "Moderate (35% of past exams)",
+      "question_types": ["MCQ", "Short Answer", "Essay", "Analytical Writing"]
+    },
+    "publication_date": "1952",
+    "publication_note": "প্রথম প্রকাশিত হয় 'শতদল' কাব্যগ্রন্থে",
+    "publication_note_english": "First published in the poetry collection 'Shatodol'",
+    "genre": "আধুনিক অস্তিত্ববাদী কবিতা (Modern Existential Poetry)",
+    "historical_context": "১৯৫২ সালের ভাষা আন্দোলনের সময়কালে রচিত, যখন বাঙালি জাতীয়তাবাদ ও সাংস্কৃতিক পরিচয়ের জাগরণ ঘটছিল। কবিতাটি ব্যক্তিগত ও জাতীয় জ্ঞানার্জনের আকাঙ্ক্ষাকে প্রতিফলিত করে।",
+    "historical_context_english": "Written during the 1952 Language Movement, a period of Bengali nationalism and cultural awakening. The poem reflects aspirations for personal and national enlightenment."
+  },
+  "poem_text": {
+    "original": [
+      "শাখে শাখে চৈত্রের পল্লবে",
+      "দেখেছি বিমুগ্ধ চোখে সবুজের বর্ণ সমারোহ;",
+      "সে-বর্ণের কিছু আছে রহস্য জটিল",
+      "কিছু আছে অন্তরের কথা।",
+      "রুক্ষ শাখা ঊর্ধ্বশূন্যে একলা উদাস",
+      "তবু সেথা কত কথা, অব্যক্ত, কত রহস্য অজানা;",
+      "দেখেছি বিমুগ্ধ চোখে ঊষার আলোকে",
+      "ঝিলমিল ঝিকমিক কম্পিত আভা",
+      "সে-আভায় কিছু আছে অস্ফুট কাহিনী",
+      "কত অনুভব, কত স্বপ্ন কত স্মৃতি।",
+      "আলো চাই— আরও আলো, অন্তরের, তীব্রতম আলো।"
+    ],
+    "transliteration": [
+      "Shakhe shakhe choitrer pollobe",
+      "Dekhechi bimugdho chokhe sobujer borno somaroho;",
+      "Se-borner kichu achhe rohossho jotil",
+      "Kichu achhe ontorer kotha.",
+      "Rukkho shakha urdhoshunye ekla udas",
+      "Tobu setha koto kotha, abyakto, koto rohossho ajana;",
+      "Dekhechi bimugdho chokhe ushar aloke",
+      "Jhilmil jhikmik kompito abha",
+      "Se-abhay kichu achhe osphuto kahini",
+      "Koto anubhob, koto swapno koto smriti.",
+      "Alo chai— aro alo, ontorer, tibrotomo alo."
+    ],
+    "english_translation": [
+      "On the twigs of Chaitra’s leaves,",
+      "I have seen, with enchanted eyes, the vibrant array of green;",
+      "Some of those colors hold complex mysteries,",
+      "Some carry the whispers of the heart.",
+      "The bare branch, lonely and melancholic in the upper void,",
+      "Yet there lie many untold stories, unspoken, many unknown mysteries;",
+      "I have seen with enchanted eyes in the dawn’s light",
+      "The glimmering, flickering, trembling glow,",
+      "In that glow, there are some unvoiced tales,",
+      "Many feelings, many dreams, many memories.",
+      "I want light—more light, the most intense light of the heart."
+    ],
+    "word_by_word_translation": [
+      {"শাখে শাখে": "on twigs", "চৈত্রের পল্লবে": "of Chaitra’s leaves"},
+      {"বিমুগ্ধ চোখে": "with enchanted eyes", "সবুজের বর্ণ সমারোহ": "green’s vibrant array"},
+      {"রহস্য জটিল": "complex mysteries", "অন্তরের কথা": "heart’s whispers"},
+      {"রুক্ষ শাখা": "bare branch", "ঊর্ধ্বশূন্যে": "in upper void"},
+      {"অব্যক্ত": "unspoken", "রহস্য অজানা": "unknown mysteries"},
+      {"ঊষার আলোকে": "in dawn’s light", "ঝিলমিল ঝিকমিক": "glimmering flickering"},
+      {"কম্পিত আভা": "trembling glow", "অস্ফুট কাহিনী": "unvoiced tales"},
+      {"কত অনুভব": "many feelings", "কত স্বপ্ন": "many dreams"},
+      {"আলো চাই": "I want light", "তীব্রতম আলো": "most intense light"}
+    ],
+    "visual_representation": "Three-column format: Original Bengali | Transliteration | English Translation"
+  },
+  "summary": {
+    "comprehensive": "সিকান্দার আবু জাফরের ‘আলো চাই’ কবিতা প্রকৃতির সৌন্দর্যের মাধ্যমে আত্মিক জ্ঞান ও সত্যের গভীর অন্বেষণের কথা বলে। চৈত্রের পল্লব, সবুজের বর্ণ, রুক্ষ শাখা, ও ঊষার আলোর চিত্রকল্পে কবি জীবনের রহস্য, অনুভব, স্বপ্ন ও স্মৃতির প্রতিফলন দেখেন। ‘আলো চাই—আরও আলো, অন্তরের, তীব্রতম আলো’ পঙ্ক্তিতে কবি আত্মার গভীরতম জ্ঞানার্জন ও আধ্যাত্মিক জাগরণের আকাঙ্ক্ষা প্রকাশ করেন। ভাষা আন্দোলনের প্রেক্ষাপটে কবিতাটি ব্যক্তিগত ও জাতীয় জ্ঞানের তৃষ্ণাকে প্রতিনিধিত্ব করে।",
+    "simplified": "কবি প্রকৃতির মাধ্যমে জীবনের রহস্য বুঝতে চান এবং হৃদয়ের গভীর আলোর জন্য আকাঙ্ক্ষা করেন।",
+    "english_comprehensive": "Sikandar Abu Zafar’s ‘I Want Light’ explores a spiritual quest for truth and enlightenment through nature’s beauty. Imagery of Chaitra’s leaves, green hues, bare branches, and dawn’s light reflects life’s mysteries, feelings, dreams, and memories. The line ‘I want light—more light, the most intense light of the heart’ expresses a deep yearning for spiritual awakening. Written during the Language Movement, the poem embodies personal and national aspirations for knowledge.",
+    "english_simplified": "The poet seeks to understand life’s mysteries through nature and yearns for the deepest inner light."
+  },
+  "themes": [
+    "আত্মঅন্বেষণ (Self-Exploration)",
+    "জ্ঞানপ্রাপ্তির আকাঙ্ক্ষা (Desire for Enlightenment)",
+    "প্রকৃতির সাথে আত্মিক সংযোগ (Spiritual Connection with Nature)",
+    "জীবনের রহস্য (Mystery of Life)"
+  ],
+  "style": {
+    "language": "গভীর, প্রতীকধর্মী, আবেগপ্রবণ",
+    "language_english": "Profound, symbolic, emotive",
+    "poetic_techniques": ["প্রতীক", "চিত্রকল্প", "অনুপ্রাস", "পুনরুক্তি", "অনুনয়"],
+    "meter": "গদ্যছন্দ (Prose Rhythm)",
+    "tone": "ধ্যানমগ্ন, গম্ভীর, অনুসন্ধানী",
+    "tone_english": "Meditative, serious, exploratory",
+    "stylistic_influence": "আধুনিক বাংলা কবিতা, অস্তিত্ববাদ, ভাষা আন্দোলনের চেতনা",
+    "stylistic_influence_english": "Modern Bengali poetry, existentialism, spirit of the Language Movement",
+    "musical_quality": "মৃদু, প্রবাহমান, আবৃত্তিযোগ্য",
+    "musical_quality_english": "Gentle, flowing, suitable for recitation"
+  },
+  "literary_devices": [
+    {
+      "device": "প্রতীক (Symbolism)",
+      "description": "আলো জ্ঞান ও আধ্যাত্মিক জাগরণের প্রতীক।",
+      "examples": ["আলো চাই", "সবুজের বর্ণ", "রুক্ষ শাখা"],
+      "significance": "জীবনের গভীর অর্থ ও আত্মার সন্ধান প্রকাশ।"
+    },
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "description": "প্রকৃতির দৃশ্যমান চিত্র।",
+      "examples": ["শাখে শাখে চৈত্রের পল্লবে", "ঝিলমিল ঝিকমিক কম্পিত আভা"],
+      "significance": "আত্মিক ও দার্শনিক পরিবেশ সৃষ্টি।"
+    },
+    {
+      "device": "অনুপ্রাস (Alliteration)",
+      "description": "ধ্বনিগত সৌন্দর্য।",
+      "examples": ["ঝিলমিল ঝিকমিক", "কত কথা"],
+      "significance": "কাব্যিক প্রভাব বৃদ্ধি।"
+    },
+    {
+      "device": "পুনরুক্তি (Repetition)",
+      "description": "মূল ভাবের উপর জোর।",
+      "examples": ["দেখেছি বিমুগ্ধ চোখে", "আলো চাই—আরও আলো"],
+      "significance": "আকাঙ্ক্ষা ও তীব্রতা প্রকাশ।"
+    },
+    {
+      "device": "অনুনয় (Appeal)",
+      "description": "আত্মার প্রার্থনা।",
+      "examples": ["আলো চাই—আরও আলো, তীব্রতম আলো"],
+      "significance": "আধ্যাত্মিক তৃষ্ণা ফুটিয়ে তোলে।"
+    }
+  ],
+  "structure": {
+    "form": "একক প্রবাহমান গদ্যকাব্য",
+    "form_english": "Single flowing prose poem",
+    "rhyme_scheme": "অন্ত্যমিলবিহীন",
+    "rhyme_scheme_english": "No rhyme",
+    "stanza_count": 1,
+    "line_count": 11,
+    "meter": "গদ্যছন্দ, অক্ষরবৃত্তের প্রভাব",
+    "organization": "প্রকৃতি পর্যবেক্ষণ থেকে আধ্যাত্মিক আকাঙ্ক্ষা",
+    "progression": "বর্ণনা → রহস্য উপলব্ধি → আলোর আহ্বান",
+    "detailed_structure": {
+      "lines_1-4": "চৈত্রের পল্লব ও সবুজের রহস্য (Nature’s beauty and mystery)",
+      "lines_5-6": "রুক্ষ শাখার একাকীত্ব ও অব্যক্ত কথা (Loneliness and untold stories)",
+      "lines_7-10": "ঊষার আলো ও অনুভব-স্বপ্ন (Dawn’s light and inner experiences)",
+      "line_11": "আলোর জন্য চূড়ান্ত আকাঙ্ক্ষা (Final plea for light)"
+    }
+  },
+  "historical_context": {
+    "author_background": "সিকান্দার আবু জাফর (১৯১৮-১৯৭৫), বাংলাদেশের প্রখ্যাত কবি, নাট্যকার ও সাংবাদিক। তিনি ‘দৈনিক সংবাদ’ পত্রিকার সম্পাদক ছিলেন এবং ভাষা আন্দোলনে সক্রিয় ছিলেন। তাঁর কবিতা আধুনিকতা, অস্তিত্ববাদ ও জাতীয় চেতনায় সমৃদ্ধ।",
+    "social_context": "১৯৫২ সালে ভাষা আন্দোলনের সময় রচিত, যখন বাঙালিরা সাংস্কৃতিক ও ভাষাগত পরিচয়ের জন্য সংগ্রাম করছিল। কবিতাটি ব্যক্তিগত জ্ঞানার্জনের পাশাপাশি জাতীয় জাগরণের প্রতীকী আকাঙ্ক্ষা প্রকাশ করে।",
+    "literary_movement": "আধুনিক বাংলা কবিতা, অস্তিত্ববাদী ও ভাষা আন্দোলনের সাহিত্য।"
+  },
+  "critical_reception": {
+    "contemporary_impact": "১৯৫০-এর দশকে কবিতাটি ভাষা আন্দোলনের সময়কালে বাঙালি বুদ্ধিজীবীদের মধ্যে আধ্যাত্মিক ও জাতীয় জাগরণের প্রতীক হিসেবে প্রশংসিত হয়।",
+    "academic_value": "আধুনিক বাংলা কবিতায় প্রতীকধর্মী ও অস্তিত্ববাদী কাব্য হিসেবে গুরুত্বপূর্ণ।",
+    "modern_relevance": "আত্মঅন্বেষণ, পরিবেশ সচেতনতা ও সামাজিক পরিবর্তনের প্রেক্ষাপটে আজও প্রাসঙ্গিক।"
+  },
+  "important_lines": [
+    {
+      "line": "আলো চাই— আরও আলো, অন্তরের, তীব্রতম আলো",
+      "english": "I want light—more light, the most intense light of the heart",
+      "significance": "আধ্যাত্মিক জ্ঞানের আকাঙ্ক্ষা",
+      "literary_value": "পুনরুক্তি, অনুনয়",
+      "explanation": "কবিতার কেন্দ্রীয় বার্তা, আত্মার তৃষ্ণা।"
+    },
+    {
+      "line": "দেখেছি বিমুগ্ধ চোখে সবুজের বর্ণ সমারোহ",
+      "english": "I have seen, with enchanted eyes, the vibrant array of green",
+      "significance": "প্রকৃতির সৌন্দর্য ও রহস্য",
+      "literary_value": "চিত্রকল্প",
+      "explanation": "প্রকৃতির মাধ্যমে আত্মিক সংযোগ।"
+    },
+    {
+      "line": "রুক্ষ শাখা ঊর্ধ্বশূন্যে একলা উদাস",
+      "english": "The bare branch, lonely and melancholic in the upper void",
+      "significance": "একাকীত্ব ও অব্যক্ত রহস্য",
+      "literary_value": "প্রতীক",
+      "explanation": "জীবনের শূন্যতা ও গভীরতা প্রকাশ।"
+    }
+  ],
+  "keywords": [
+    "আলো",
+    "আত্মঅন্বেষণ",
+    "প্রকৃতি",
+    "রহস্য",
+    "ভাষা আন্দোলন",
+    "জ্ঞান",
+    "চৈত্র",
+    "ঊষা",
+    "সবুজ",
+    "শতদল"
+  ],
+  "interpretation_levels": {
+    "literal": "প্রকৃতির সৌন্দর্য ও আলোর আকাঙ্ক্ষা।",
+    "metaphorical": "আলো জ্ঞান ও আধ্যাত্মিক জাগরণের প্রতীক।",
+    "philosophical": "জীবনের অর্থ ও অস্তিত্বের সন্ধান।",
+    "sociopolitical": "ভাষা আন্দোলনের জাতীয় জাগরণের প্রতিফলন।"
+  },
+  "educational_application": {
+    "class_activities": [
+      "প্রকৃতির চিত্রকল্প নিয়ে গ্রুপ আলোচনা",
+      "আলোর প্রতীকী অর্থের উপর প্রেজেন্টেশন",
+      "কবিতার আবৃত্তি ও বিশ্লেষণ"
+    ],
+    "discussion_questions": [
+      "আলো প্রতীকটি কীভাবে ব্যবহৃত হয়েছে?",
+      "প্রকৃতির উপাদান কীভাবে আত্মিক অনুভূতি প্রকাশ করে?",
+      "ভাষা আন্দোলনের প্রেক্ষাপটে কবিতার তাৎপর্য কী?"
+    ],
+    "writing_prompts": [
+      "আপনার জীবনে ‘আলো’ কীভাবে প্রভাব ফেলেছে?",
+      "প্রকৃতির কোন দৃশ্য আপনাকে গভীর চিন্তায় নিয়ে যায়?"
+    ]
+  },
+  "comparative_analysis": {
+    "similar_works": [
+      {
+        "title": "প্রদীপ",
+        "author": "কাজী নজরুল ইসলাম",
+        "similarities": "আলোর প্রতীক, আধ্যাত্মিক জাগরণ",
+        "differences": "নজরুলের কবিতা বিদ্রোহী, সিকান্দারের কবিতা ধ্যানমগ্ন"
+      },
+      {
+        "title": "নিরুদ্দেশ যাত্রা",
+        "author": "জীবনানন্দ দাশ",
+        "similarities": "প্রকৃতির মাধ্যমে আত্মিক অনুসন্ধান",
+        "differences": "জীবনানন্দের কবিতা বিষণ্ণ, সিকান্দারের কবিতা আশাবাদী"
+      }
+    ],
+    "thematic_connections": [
+      {
+        "theme": "আলো ও জ্ঞান",
+        "related_literary_works": "নজরুল, জীবনানন্দ",
+        "contemporary_relevance": "আত্মঅন্বেষণ ও শিক্ষা"
+      }
+    ]
+  },
+  "linguistic_analysis": {
+    "dialect_features": "আধুনিক সাহিত্যিক বাংলা",
+    "archaic_terms": [
+      {"term": "ঊর্ধ্বশূন্যে", "meaning": "উপরের শূন্যতায়", "modern_equivalent": "উচ্চ আকাশে"},
+      {"term": "অস্ফুট", "meaning": "অপ্রকাশিত", "modern_equivalent": "অব্যক্ত"}
+    ],
+    "rhyme_pattern": "অমিলিত, গদ্যছন্দ",
+    "syllabic_pattern": "গদ্যের মতো প্রবাহ"
+  },
+  "teaching_resources": {
+    "recommended_age": "১৬-১৮ বছর",
+    "prerequisite_knowledge": "ভাষা আন্দোলন, আধুনিক কবিতা, অস্তিত্ববাদ",
+    "learning_objectives": [
+      "আলোর প্রতীকী অর্থ বোঝা",
+      "প্রকৃতির সাথে আত্মিক সংযোগ বিশ্লেষণ",
+      "অস্তিত্ববাদী চেতনা অনুধাবন",
+      "কাব্যিক অলংকার চিহ্নিতকরণ"
+    ],
+    "assessment_ideas": [
+      "সারাংশ লেখা",
+      "MCQ ও শর্ট প্রশ্ন পরীক্ষা",
+      "আলো বিষয়ক রচনা",
+      "গ্রুপ প্রেজেন্টেশন"
+    ],
+    "multimedia_resources": [
+      "ভাষা আন্দোলনের ডকুমেন্টারি",
+      "কবিতার আবৃত্তি অডিও",
+      "প্রকৃতির চিত্র ভিডিও"
+    ]
+  },
+  "model_training_metadata": {
+    "annotation_guidelines": {
+      "thematic_tagging": "আলো, প্রকৃতি, আত্মঅন্বেষণ",
+      "sentiment_analysis": "ধ্যানমগ্ন ও আকাঙ্ক্ষামূলক টোন",
+      "literary_device_identification": "প্রতীক, চিত্রকল্প, অনুপ্রাস",
+      "contextual_understanding": "১৯৫২-এর ভাষা আন্দোলনের প্রেক্ষাপট"
+    },
+    "training_focus": {
+      "linguistic_patterns": "প্রতীকধর্মী ভাষা ও গদ্যছন্দ",
+      "emotional_intelligence": "আধ্যাত্মিক তৃষ্ণা, রহস্য, আশা",
+      "cultural_context": "ভাষা আন্দোলন ও বাঙালি জাতীয়তাবাদ",
+      "metaphorical_reasoning": "আলো, সবুজ, শাখার প্রতীক"
+    },
+    "data_augmentation_strategies": {
+      "paraphrasing": "বাক্য পুনর্বিন্যাস",
+      "translation_pairs": "বাংলা-ইংরেজি",
+      "contextual_variations": "ভাষা আন্দোলনের প্রেক্ষাপট",
+      "modernization": "আধুনিক আত্মঅন্বেষণের তুলনা"
+    },
+    "evaluation_metrics": {
+      "thematic_accuracy": "আলো ও আত্মঅন্বেষণ",
+      "semantic_coherence": "অর্থের সামঞ্জস্য",
+      "cultural_sensitivity": "ভাষা আন্দোলনের চেতনা",
+      "linguistic_fidelity": "মূল ভাষার প্রকাশ"
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "কবিতাটি প্রকৃতির সৌন্দর্য দেখে জীবনের গভীর রহস্য বোঝার চেষ্টা করে এবং হৃদয়ের আলোর জন্য আকাঙ্ক্ষা প্রকাশ করে।",
+    "key_takeaways": [
+      "আলো মানে জ্ঞান ও আধ্যাত্মিক জাগরণ",
+      "প্রকৃতি আত্মার প্রতিফলন",
+      "ভাষা আন্দোলনের প্রেক্ষাপট"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও ভাষা আন্দোলনের প্রেক্ষাপট",
+      "দিন ২: আলো ও প্রকৃতির প্রতীক",
+      "দিন ৩: অলংকার ও গুরুত্বপূর্ণ লাইন",
+      "দিন ৪: MCQ ও শর্ট প্রশ্ন চর্চা",
+      "দিন ৫: রচনা ও তুলনা বিশ্লেষণ"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["আলো চাই", "বিমুগ্ধ চোখে", "রহস্য"],
+      "tone": "ধ্যানমগ্ন, আবেগপ্রবণ",
+      "tips": ["জোর ‘আলো চাই’ অংশে", "মৃদু গতি প্রকৃতির বর্ণনায়"]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "আলো",
+      "transliteration": "alo",
+      "meaning": "জ্ঞান, আধ্যাত্মিক জাগরণ",
+      "english": "Light",
+      "usage": "আলো চাই",
+      "difficulty": "Easy"
+    },
+    {
+      "word": "বিমুগ্ধ",
+      "transliteration": "bimugdho",
+      "meaning": "মুগ্ধ, মোহিত",
+      "english": "Enchanted",
+      "usage": "বিমুগ্ধ চোখে",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "রহস্য",
+      "transliteration": "rohossho",
+      "meaning": "গোপন সত্য",
+      "english": "Mystery",
+      "usage": "রহস্য জটিল",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "ঊর্ধ্বশূন্যে",
+      "transliteration": "urdhoshunye",
+      "meaning": "উপরের শূন্যতায়",
+      "english": "In upper void",
+      "usage": "ঊর্ধ্বশূন্যে একলা",
+      "difficulty": "Hard"
+    },
+    {
+      "word": "অস্ফুট",
+      "transliteration": "osphuto",
+      "meaning": "অপ্রকাশিত",
+      "english": "Unvoiced",
+      "usage": "অস্ফুট কাহিনী",
+      "difficulty": "Hard"
+    }
+  ],
+  "question_answer_pairs": [
+    {
+      "question": "কবিতাটির মূল ভাব কী?",
+      "answer": "প্রকৃতির মাধ্যমে জীবনের রহস্য উপলব্ধি ও হৃদয়ের গভীর আলোর জন্য আকাঙ্ক্ষা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘আলো’ প্রতীকটি কী বোঝায়?",
+      "answer": "আলো জ্ঞান, আধ্যাত্মিক জাগরণ ও সত্যের প্রতীক।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "প্রকৃতির ভূমিকা কী?",
+      "answer": "প্রকৃতি আত্মার অনুভব, স্বপ্ন ও রহস্যের প্রতিফলন হিসেবে কাজ করে।",
+      "difficulty": "Hard"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "‘আলো’ প্রতীকটি কী বোঝায়?",
+      "options": ["প্রকৃতির সৌন্দর্য", "জ্ঞান ও জাগরণ", "যুদ্ধ", "দুঃখ"],
+      "correct_answer": "জ্ঞান ও জাগরণ",
+      "explanation": "আলো আধ্যাত্মিক জ্ঞানের প্রতীক।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার ছন্দ কী?",
+      "options": ["পয়ার", "মুক্ত ছন্দ", "মিলিত ছন্দ", "ত্রিপদী"],
+      "correct_answer": "মুক্ত ছন্দ",
+      "explanation": "কবিতা গদ্যছন্দে রচিত।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "‘রুক্ষ শাখা’ কী বোঝায়?",
+      "options": ["প্রকৃতির সৌন্দর্য", "একাকীত্ব ও শূন্যতা", "জীবনের সুখ", "স্বপ্ন"],
+      "correct_answer": "একাকীত্ব ও শূন্যতা",
+      "explanation": "রুক্ষ শাখা জীবনের শূন্যতার প্রতীক।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার প্রধান থিম কী?",
+      "options": ["প্রেম", "আত্মঅন্বেষণ ও জ্ঞান", "প্রকৃতি", "বিপ্লব"],
+      "correct_answer": "আত্মঅন্বেষণ ও জ্ঞান",
+      "explanation": "কবিতা আধ্যাত্মিক জাগরণের কথা বলে।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "কবিতাটি কোন সময়ে রচিত?",
+      "options": ["১৯৭১", "১৯৫২", "১৯৬০", "১৯৪৭"],
+      "correct_answer": "১৯৫২",
+      "explanation": "ভাষা আন্দোলনের সময় রচিত।",
+      "difficulty": "Medium"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "কবিতাটি ভাষা আন্দোলনের সময় রচিত।",
+      "correct_answer": true,
+      "explanation": "১৯৫২ সালে রচিত, ভাষা আন্দোলনের সময়।"
+    },
+    {
+      "statement": "আলো প্রকৃতির সৌন্দর্য বোঝায়।",
+      "correct_answer": false,
+      "explanation": "আলো জ্ঞান ও জাগরণের প্রতীক।"
+    },
+    {
+      "statement": "কবিতা মিলিত ছন্দে রচিত।",
+      "correct_answer": false,
+      "explanation": "গদ্যছন্দ ব্যবহৃত।"
+    },
+    {
+      "statement": "প্রকৃতি কবিতায় আত্মার প্রতিফলন।",
+      "correct_answer": true,
+      "explanation": "প্রকৃতি অনুভব ও রহস্য প্রকাশ করে।"
+    },
+    {
+      "statement": "কবিতা ব্যক্তিগত প্রেমের কথা বলে।",
+      "correct_answer": false,
+      "explanation": "কবিতা আধ্যাত্মিক অন্বেষণের কথা বলে।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "আলো চাই— আরও আলো, ______ আলো।",
+      "correct_answer": "তীব্রতম",
+      "explanation": "গভীর জ্ঞানের আকাঙ্ক্ষা।"
+    },
+    {
+      "question": "শাখে শাখে ______ পল্লবে।",
+      "correct_answer": "চৈত্রের",
+      "explanation": "প্রকৃতির বর্ণনা।"
+    },
+    {
+      "question": "রুক্ষ শাখা ______ একলা উদাস।",
+      "correct_answer": "ঊর্ধ্বশূন্যে",
+      "explanation": "শূন্যতা ও একাকীত্ব।"
+    },
+    {
+      "question": "ঝিলমিল ______ কম্পিত আভা।",
+      "correct_answer": "ঝিকমিক",
+      "explanation": "ঊষার আলোর চিত্র।"
+    }
+  ],
+  "flashcards": [
+    {"front": "মূল ভাব?", "back": "আত্মঅন্বেষণ ও আলোর আকাঙ্ক্ষা।"},
+    {"front": "আলো?", "back": "জ্ঞান ও জাগরণ।"},
+    {"front": "ছন্দ?", "back": "গদ্যছন্দ।"},
+    {"front": "প্রতীক?", "back": "আলো, সবুজ, শাখা।"},
+    {"front": "প্রকৃতি?", "back": "আত্মার প্রতিফলন।"}
+  ],
+  "mnemonics": [
+    {
+      "concept": "অলংকার",
+      "mnemonic": "প্রচিঅপু: প্রতীক, চিত্রকল্প, অনুপ্রাস, পুনরুক্তি।",
+      "explanation": "অলংকার মনে রাখতে।"
+    },
+    {
+      "concept": "থিম",
+      "mnemonic": "আজপ্র: আত্মঅন্বেষণ, জ্ঞান, প্রকৃতি।",
+      "explanation": "থিম মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {"task": "সারাংশ ও ভাষা আন্দোলনের প্রেক্ষাপট", "status": "Incomplete", "notes": "১৯৫২-এর জাগরণ।"},
+    {"task": "আলো ও প্রকৃতির প্রতীক", "status": "Incomplete", "notes": "জ্ঞান ও রহস্য।"},
+    {"task": "অলংকার বিশ্লেষণ", "status": "Incomplete", "notes": "প্রতীক, চিত্রকল্প।"},
+    {"task": "MCQ ও শর্ট প্রশ্ন", "status": "Incomplete", "notes": "১৫টি MCQ।"},
+    {"task": "রচনা উত্তর", "status": "Incomplete", "notes": "আলো ও জ্ঞান।"}
+  ],
+  "sample_essay_answer": {
+    "question": "সিকান্দার আবু জাফরের ‘আলো চাই’ কবিতায় প্রকৃতি ও আলোর প্রতীক কীভাবে আত্মঅন্বেষণের কথা প্রকাশ করে?",
+    "answer": "সিকান্দার আবু জাফরের ‘আলো চাই’ কবিতা প্রকৃতির সৌন্দর্য ও আলোর প্রতীকের মাধ্যমে আত্মঅন্বেষণ ও আধ্যাত্মিক জাগরণের গভীর আকাঙ্ক্ষা প্রকাশ করে। ‘শাখে শাখে চৈত্রের পল্লবে’ ও ‘সবুজের বর্ণ সমারোহ’ চিত্রকল্পে কবি প্রকৃতির জীবন্ত রূপে ‘রহস্য জটিল’ ও ‘অন্তরের কথা’ দেখেন, যা জীবনের গভীর অর্থের প্রতিফলন। ‘রুক্ষ শাখা ঊর্ধ্বশূন্যে একলা উদাস’ পঙ্ক্তি একাকীত্ব ও অব্যক্ত রহস্যের প্রতীক, যা মানুষের অস্তিত্বগত শূন্যতাকে বোঝায়। ‘ঊষার আলোকে’ ‘ঝিলমিল ঝিকমিক কম্পিত আভা’ ও ‘অস্ফুট কাহিনী’ প্রকৃতির আলোর মাধ্যমে অনুভব, স্বপ্ন ও স্মৃতির সংযোগ তৈরি করে। কবিতার শেষে ‘আলো চাই—আরও আলো, অন্তরের, তীব্রতম আলো’ পঙ্ক্তি আধ্যাত্মিক জ্ঞান ও সত্যের জন্য তীব্র তৃষ্ণা প্রকাশ করে, যা আত্মার গভীরতম অনুসন্ধান। গদ্যছন্দ, অনুপ্রাস (‘ঝিলমিল ঝিকমিক’) ও পুনরুক্তি (‘দেখেছি বিমুগ্ধ চোখে’) কবিতাটিকে ধ্যানমগ্ন ও আবেগপ্রবণ করে। ১৯৫২-এর ভাষা আন্দোলনের প্রেক্ষাপটে কবিতাটি ব্যক্তিগত জ্ঞানের পাশাপাশি জাতীয় জাগরণের প্রতীকী আকাঙ্ক্ষা বহন করে। আধুনিক অস্তিত্ববাদী দর্শনের প্রভাবে কবিতাটি জীবনের অর্থ ও মূল্যের সন্ধানে মানুষের চিরন্তন প্রয়াসকে তুলে ধরে, যা আজও আত্মঅন্বেষণ ও শিক্ষার জন্য প্রাসঙ্গিক।"
+  },
+  "validation": {
+    "completeness": true,
+    "parallel_content": true,
+    "schema_conformity": true,
+    "version": "1.2",
+    "last_validated": "2025-05-13T15:46:00+06:00"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "syllabus": "HSC Bangla 1st Paper poetry, NCTB list used for 2026-27",
+  "book": "সাহিত্য পাঠ",
+  "paper": "বাংলা প্রথম পত্র",
+  "poems": [
+    {
+      "serial": 1,
+      "title": "ঋতুবর্ণনা",
+      "author": "আলাওল",
+      "source_book": "পদ্মাবতী",
+      "meter": "পয়ার",
+      "mcq": 16
+    },
+    {
+      "serial": 2,
+      "title": "বিভীষণের প্রতি মেঘনাদ",
+      "author": "মাইকেল মধুসূদন দত্ত",
+      "source_book": "মেঘনাদবধ কাব্য",
+      "meter": "অমিত্রাক্ষর",
+      "mcq": 16
+    },
+    {
+      "serial": 3,
+      "title": "সোনার তরী",
+      "author": "রবীন্দ্রনাথ ঠাকুর",
+      "source_book": "সোনার তরী",
+      "meter": "মাত্রাবৃত্ত",
+      "mcq": 16
+    },
+    {
+      "serial": 4,
+      "title": "বিদ্রোহী",
+      "author": "কাজী নজরুল ইসলাম",
+      "source_book": "অগ্নিবীণা",
+      "meter": "স্বরবৃত্ত",
+      "mcq": 16
+    },
+    {
+      "serial": 5,
+      "title": "সুচেতনা",
+      "author": "জীবনানন্দ দাশ",
+      "source_book": "বনলতা সেন",
+      "meter": "মাত্রাবৃত্ত",
+      "mcq": 16
+    },
+    {
+      "serial": 6,
+      "title": "প্রতিদান",
+      "author": "জসীমউদ্দীন",
+      "source_book": "বালুচর",
+      "meter": "মাত্রাবৃত্ত",
+      "mcq": 16
+    },
+    {
+      "serial": 7,
+      "title": "তাহারেই পড়ে মনে",
+      "author": "সুফিয়া কামাল",
+      "source_book": "সাঁঝের মায়া",
+      "meter": "অক্ষরবৃত্ত",
+      "mcq": 16
+    },
+    {
+      "serial": 8,
+      "title": "পদ্মা",
+      "author": "ফররুখ আহমদ",
+      "source_book": "কাফেলা",
+      "meter": "অক্ষরবৃত্ত",
+      "mcq": 16
+    },
+    {
+      "serial": 9,
+      "title": "আঠারো বছর বয়স",
+      "author": "সুকান্ত ভট্টাচার্য",
+      "source_book": "ছাড়পত্র",
+      "meter": "মাত্রাবৃত্ত",
+      "mcq": 16
+    },
+    {
+      "serial": 10,
+      "title": "ফেব্রুয়ারি ১৯৬৯",
+      "author": "শামসুর রাহমান",
+      "source_book": "নিজ বাসভূমে",
+      "meter": "গদ্যছন্দ",
+      "mcq": 16
+    },
+    {
+      "serial": 11,
+      "title": "আমি কিংবদন্তির কথা বলছি",
+      "author": "আবু জাফর ওবায়দুল্লাহ",
+      "source_book": "আমি কিংবদন্তির কথা বলছি",
+      "meter": "প্রবহমান গদ্যভঙ্গি",
+      "mcq": 16
+    },
+    {
+      "serial": 12,
+      "title": "প্রত্যাবর্তনের লজ্জা",
+      "author": "আল মাহমুদ",
+      "source_book": "সোনালী কাবিন",
+      "meter": "গদ্যছন্দ",
+      "mcq": 16
+    }
+  ],
+  "excluded_archive": "older_syllabus",
+  "training_file": "poem.jsonl",
+  "train_rows": 586,
+  "valid_rows": 72,
+  "total_rows": 658
+}

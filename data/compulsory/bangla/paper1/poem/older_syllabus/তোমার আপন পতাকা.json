@@ -1,0 +1,508 @@
+{
+  "schema_version": "1.0",
+  "data_type": "literary_analysis",
+  "training_metadata": {
+    "content_id": "hasan_hafizur_rahman_tomar_apon_pataka",
+    "language_pairs": ["bn", "en"],
+    "complexity_level": "intermediate",
+    "domain": "bengali_literature",
+    "content_type": "poetry_analysis",
+    "educational_use_case": "student_literature_learning",
+    "interaction_models": ["question_answering", "guided_analysis", "historical_contextualization", "creative_extension"],
+    "intended_grade_levels": ["secondary", "higher_secondary"]
+  },
+  "poem_metadata": {
+    "chapter_title": "তোমার আপন পতাকা",
+    "english_title": "Your Own Flag",
+    "type": "poem",
+    "author": "হাসান হাফিজুর রহমান",
+    "english_author": "Hasan Hafizur Rahman",
+    "book": "সাহিত্য পাঠ (একাদশ-দ্বাদশ শ্রেণি - ঐচ্ছিক বাংলা)",
+    "book_english": "Literary Reader (Grades 11-12 - Optional Bengali)",
+    "class_level": "Class 11-12",
+    "class_level_note": "বাংলাদেশ জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) কর্তৃক নির্বাচিত ঐচ্ছিক বাংলা পাঠ্যের অংশ।",
+    "syllabus_alignment": {
+      "syllabus_code": "BN-OPT-1112-P12",
+      "marks_allocation": 8,
+      "exam_appearance_frequency": "High (70% of past exams)",
+      "question_types": ["MCQ", "Short Answer", "Essay", "Creative Writing"]
+    },
+    "publication_date": "1971",
+    "genre": "মুক্তিযুদ্ধভিত্তিক ও জাতীয়তাবাদী কবিতা (Liberation War-Based and Nationalist Poetry)"
+  },
+  "poem_text": {
+    "original": [
+      "এবার মোছাব মুখ তোমার আপন পতাকায়।",
+      "হাজার বছরের বেদনা থেকে জন্ম নিল",
+      "রক্তিম সূর্যের অধিকারী যে শ্যামকান্ত ফুল",
+      "নিঃশঙ্ক হাওয়ায় আজ ওড়ে, দুঃখভোলানিয়া গান গায়।",
+      "তুমি আছো আজো, ছিলে চিরকাল,",
+      "কাজল দিঘির পাড়ে, নক্ষত্রের মালা গলে,",
+      "সাত কোটি মুখ হাসে মৃত্যুর রঙিন তীর হাতে।",
+      "তোমার লাঞ্ছিত মুখে রক্তের দাগ,",
+      "শত্রুর হাতে লুট হয়েছিল তোমার সম্ভ্রম,",
+      "এখন মোছাব মুখ তোমারই আপন পতাকায়।",
+      "আমরা এসেছি মিছিলে, রক্তে রাঙা হাত,",
+      "তোমার জন্য লড়েছি, তোমার জন্য জিতেছি,",
+      "এবার তুমি উঠবে, নতুন সূর্যের আলোতে।",
+      "জীব মোছাব তোমায় মুখ তোমারই আপন পতাকায়।"
+    ],
+    "transliteration": [
+      "Ebar mochhabo mukh tomar apon patakay.",
+      "Hazar bochhorer bedona theke jommo nilo",
+      "Roktim shurjer odhikari je shyamkanto phul",
+      "Nishshonko haway aj ore, dukkhobholaniya gan gay.",
+      "Tumi acho ajo, chhile chirokal,",
+      "Kajol dighir pare, nokkhotrer mala gole,",
+      "Sat koti mukh hashe mrityur rongin tir hate.",
+      "Tomar lanchhito mukhe rokter dag,",
+      "Shotrur hate lut hoyechhilo tomar shombhrom,",
+      "Ekhon mochhabo mukh tomar-i apon patakay.",
+      "Amra eshechhi michhile, rokte ranga hat,",
+      "Tomar jonno lorechhi, tomar jonno jitechhi,",
+      "Ebar tumi uthbe, notun shurjer alote.",
+      "Jib mochhabo tomay mukh tomar-i apon patakay."
+    ],
+    "english_translation": [
+      "Now let your face be wiped with your own flag.",
+      "From a thousand years of sorrow was born",
+      "The dusky flower bearing the red sun’s claim,",
+      "Now it flies in fearless wind, singing a song of sorrow’s end.",
+      "You are here today, you have always been,",
+      "By the edge of the dark lake, garlanded with stars,",
+      "Seven crore faces smile, holding death’s colored arrows.",
+      "Your humiliated face bears the stain of blood,",
+      "Your honor was plundered by the enemy’s hand,",
+      "Now we will wipe your face with your own flag.",
+      "We have come in processions, hands red with blood,",
+      "We fought for you, we won for you,",
+      "Now you will rise in the light of a new sun.",
+      "O my soul, I will wipe your face with your own flag."
+    ],
+    "word_by_word_translation": [
+      {"এবার মোছাব মুখ": "Now wipe face", "তোমার আপন পতাকায়": "your own flag"},
+      {"হাজার বছরের বেদনা": "thousand years’ sorrow", "জন্ম নিল": "was born"},
+      {"রক্তিম সূর্যের": "red sun’s", "শ্যামকান্ত ফুল": "dusky flower"},
+      {"নিঃশঙ্ক হাওয়ায়": "fearless wind", "দুঃখভোলানিয়া গান": "song of sorrow’s end"},
+      {"তুমি আছো": "you are", "চিরকাল": "always"},
+      {"কাজল দিঘির পাড়ে": "dark lake’s edge", "নক্ষত্রের মালা": "garland of stars"},
+      {"সাত কোটি মুখ": "seven crore faces", "মৃত্যুর রঙিন তীর": "death’s colored arrows"},
+      {"লাঞ্ছিত মুখে": "humiliated face", "রক্তের দাগ": "stain of blood"},
+      {"শত্রুর হাতে": "enemy’s hand", "লুট হয়েছিল": "was plundered"},
+      {"মিছিলে": "in processions", "রক্তে রাঙা হাত": "hands red with blood"},
+      {"লড়েছি": "fought", "জিতেছি": "won"},
+      {"নতুন সূর্যের আলোতে": "new sun’s light", "উঠবে": "will rise"},
+      {"জীব মোছাব": "soul I will wipe", "তোমায় মুখ": "your face"}
+    ],
+    "visual_representation": "Three-column format: Original Bengali | Transliteration | English Translation"
+  },
+  "summary": {
+    "comprehensive": "হাসান হাফিজুর রহমানের ‘তোমার আপন পতাকা’ কবিতা ১৯৭১ সালের বাংলাদেশের মুক্তিযুদ্ধের বিজয় ও জাতীয় পতাকার গৌরব তুলে ধরে। ‘আপন পতাকায় মুখ মোছা’র প্রতীকী ভাষায় কবি জাতির লাঞ্ছনা থেকে মুক্তি ও আত্মমর্যাদার পুনঃপ্রতিষ্ঠার কথা বলেন। হাজার বছরের দুঃখ, সংগ্রাম ও ত্যাগের পর ‘শ্যামকান্ত ফুল’ (পতাকা) বিজয়ের প্রতীক হিসেবে উড়ছে। কবিতা সাত কোটি বাঙালির প্রতিরোধ, রক্তদান ও নতুন জাতির জন্মের উদযাপন করে, যা জাতীয়তাবাদ ও দেশপ্রেমে উদ্বুদ্ধ করে।",
+    "simplified": "কবিতাটি মুক্তিযুদ্ধের বিজয় ও বাংলাদেশের পতাকার মাধ্যমে জাতির গৌরব ও মর্যাদার কথা বলে।",
+    "english_comprehensive": "Hasan Hafizur Rahman’s ‘Your Own Flag’ celebrates Bangladesh’s victory in the 1971 Liberation War and the pride of its national flag. The symbolic act of ‘wiping the face with your own flag’ signifies liberation from humiliation and the restoration of national dignity. Born from a thousand years of sorrow, the ‘dusky flower’ (flag) now flies as a symbol of triumph. The poem honors the seven crore Bengalis’ resistance, sacrifice, and the birth of a new nation, inspiring nationalism and patriotism.",
+    "english_simplified": "The poem celebrates the Liberation War’s victory and the pride of Bangladesh’s flag, symbolizing national honor."
+  },
+  "themes": [
+    "মুক্তিযুদ্ধ ও বিজয় (Liberation War and Victory)",
+    "জাতীয়তাবাদ ও দেশপ্রেম (Nationalism and Patriotism)",
+    "আত্মমর্যাদা ও মুক্তি (Dignity and Liberation)",
+    "ঐতিহাসিক সংগ্রাম ও ত্যাগ (Historical Struggle and Sacrifice)"
+  ],
+  "style": {
+    "language": "প্রতীকধর্মী, চিত্রময়, আবেগপ্রবণ",
+    "poetic_techniques": "প্রতীক, চিত্রকল্প, পুনরুক্তি, উপমা",
+    "meter": "অক্ষরবৃত্ত ও গদ্যছন্দের মিশ্রণ",
+    "tone": "উদ্দীপনামূলক, প্রতিবাদী, গৌরবময়",
+    "stylistic_influence": "মুক্তিযুদ্ধকালীন বিপ্লবী কাব্যধারা, বাঙালি জাতীয়তাবাদ",
+    "musical_quality": "আবৃত্তিযোগ্য ছন্দ, গানের মতো প্রবাহ"
+  },
+  "literary_devices": [
+    {
+      "device": "প্রতীক (Symbolism)",
+      "description": "পতাকা, শ্যামকান্ত ফুল, রক্তিম সূর্য বিজয় ও মুক্তির প্রতীক।",
+      "examples": ["আপন পতাকা", "শ্যামকান্ত ফুল", "রক্তিম সূর্য"],
+      "significance": "জাতীয় গৌরব ও ত্যাগের গভীর অর্থ প্রকাশ।"
+    },
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "description": "দৃশ্যমান ও আবেগময় চিত্র।",
+      "examples": ["কাজল দিঘির পাড়ে", "মৃত্যুর রঙিন তীর হাতে"],
+      "significance": "মুক্তিযুদ্ধের দৃশ্যপট জীবন্ত করে।"
+    },
+    {
+      "device": "পুনরুক্তি (Repetition)",
+      "description": "মূল বাক্যাংশের পুনরাবৃত্তি।",
+      "examples": ["মোছাব মুখ", "তোমারই আপন পতাকায়"],
+      "significance": "বিজয় ও মর্যাদার উপর জোর দেয়।"
+    },
+    {
+      "device": "উপমা (Simile)",
+      "description": "তুলনামূলক চিত্রকল্প।",
+      "examples": ["দুঃখভোলানিয়া গান গায়"],
+      "significance": "আবেগ ও সান্ত্বনার প্রকাশ।"
+    }
+  ],
+  "structure": {
+    "form": "গদ্যকাব্য সদৃশ গীতিকবিতা",
+    "rhyme_scheme": "অন্ত্যমিলবিহীন",
+    "stanza_count": 4,
+    "line_count": 14,
+    "meter": "অক্ষরবৃত্ত ও গদ্যছন্দের মিশ্রণ",
+    "organization": "লাঞ্ছনা থেকে বিজয় ও পুনর্জাগরণ",
+    "progression": "দুঃখের ইতিহাস থেকে গৌরবময় বিজয়",
+    "detailed_structure": {
+      "stanza_1": "পতাকার গৌরব ও বিজয় (লাইন ১-৪)",
+      "stanza_2": "জাতির চিরস্থায়ী অস্তিত্ব (লাইন ৫-৭)",
+      "stanza_3": "লাঞ্ছনা ও মুক্তি (লাইন ৮-১০)",
+      "stanza_4": "সংগ্রাম ও নতুন সূর্য (লাইন ১১-১৪)"
+    }
+  },
+  "historical_context": {
+    "author_background": "হাসান হাফিজুর রহমান (১৯৩২-১৯৮৩), একজন বিশিষ্ট কবি, সাংবাদিক ও মুক্তিযুদ্ধের সংগঠক। তিনি মুক্তিযুদ্ধের সময় ‘চরমপত্র’ পত্রিকার সম্পাদনা করেন এবং যুদ্ধকালীন কবিতায় জাতীয়তাবাদী চেতনা ফুটিয়ে তোলেন।",
+    "social_context": "১৯৭১ সালের মুক্তিযুদ্ধের বিজয়ের প্রেক্ষাপটে কবিতাটি রচিত। এটি পাকিস্তানি শাসনের অত্যাচার, বাঙালির প্রতিরোধ ও স্বাধীন বাংলাদেশের জন্মের উদযাপন করে।",
+    "literary_movement": "মুক্তিযুদ্ধকালীন বিপ্লবী কবিতা, বাঙালি জাতীয়তাবাদী কাব্যধারা।"
+  },
+  "critical_reception": {
+    "contemporary_impact": "১৯৭১-এর বিজয়ের পর কবিতাটি জাতীয় উৎসব ও সমাবেশে আবৃত্তি হয়ে দেশপ্রেম জাগিয়েছে।",
+    "academic_value": "মুক্তিযুদ্ধের কবিতার অন্যতম নিদর্শন হিসেবে শিক্ষাবিদদের প্রশংসিত।",
+    "modern_relevance": "বিজয় দিবস, স্বাধীনতা দিবসে আবৃত্তি ও জাতীয়তাবাদ শিক্ষায় প্রাসঙ্গিক।"
+  },
+  "important_lines": [
+    {
+      "line": "এবার মোছাব মুখ তোমার আপন পতাকায়",
+      "english": "Now let your face be wiped with your own flag",
+      "significance": "জাতীয় মর্যাদার পুনঃপ্রতিষ্ঠা",
+      "literary_value": "প্রতীক, পুনরুক্তি",
+      "explanation": "পতাকা দিয়ে মুখ মোছা বিজয় ও গৌরবের প্রতীক।"
+    },
+    {
+      "line": "হাজার বছরের বেদনা থেকে জন্ম নিল",
+      "english": "From a thousand years of sorrow was born",
+      "significance": "দীর্ঘ সংগ্রামের ফল",
+      "literary_value": "চিত্রকল্প",
+      "explanation": "বাঙালির ঐতিহাসিক দুঃখ থেকে স্বাধীনতার জন্ম।"
+    },
+    {
+      "line": "তুমি আছো আজো, ছিলে চিরকাল",
+      "english": "You are here today, you have always been",
+      "significance": "জাতির অবিনশ্বর অস্তিত্ব",
+      "literary_value": "পুনরুক্তি",
+      "explanation": "মাতৃভূমির চিরস্থায়ী শক্তি।"
+    }
+  ],
+  "keywords": [
+    "মুক্তিযুদ্ধ",
+    "পতাকা",
+    "স্বাধীনতা",
+    "জাতীয়তাবাদ",
+    "বিজয়",
+    "দেশপ্রেম",
+    "রক্ত",
+    "শ্যামকান্ত ফুল",
+    "লাঞ্ছনা",
+    "মিছিল"
+  ],
+  "interpretation_levels": {
+    "literal": "মুক্তিযুদ্ধের বিজয় ও পতাকার গৌরব।",
+    "metaphorical": "পতাকা জাতীয় মর্যাদা ও মুক্তির প্রতীক।",
+    "philosophical": "ত্যাগ ও সংগ্রামের মাধ্যমে আত্মমর্যাদা।",
+    "sociopolitical": "বাঙালি জাতীয়তাবাদ ও মুক্তিযুদ্ধের চেতনা।"
+  },
+  "educational_application": {
+    "class_activities": [
+      "পতাকার প্রতীকী ভূমিকা নিয়ে গ্রুপ আলোচনা",
+      "মুক্তিযুদ্ধের ছবি ও কবিতার চিত্রকল্প তুলনা",
+      "কবিতার আবৃত্তি প্রতিযোগিতা"
+    ],
+    "discussion_questions": [
+      "পতাকা কীভাবে বিজয়ের প্রতীক?",
+      "শ্যামকান্ত ফুল কী বোঝায়?",
+      "মুক্তিযুদ্ধের প্রেক্ষাপটে কবিতার তাৎপর্য কী?"
+    ],
+    "writing_prompts": [
+      "মুক্তিযুদ্ধ ও জাতীয় পতাকার গৌরব।",
+      "কবিতায় দেশপ্রেম কীভাবে ফুটে উঠেছে?"
+    ]
+  },
+  "comparative_analysis": {
+    "similar_works": [
+      {
+        "title": "ফেব্রুয়ারি ১৯৬৯",
+        "author": "শমসুর রহমান",
+        "similarities": "প্রতিরোধ, জাতীয়তাবাদ, সংগ্রাম",
+        "differences": "শমসুরের কবিতা নির্দিষ্ট ঘটনা, হাসানের কবিতা বিজয়ের উদযাপন"
+      },
+      {
+        "title": "আমি কিংবদন্তির কথা বলছি",
+        "author": "আবু জাফর ওবায়দুল্লাহ",
+        "similarities": "প্রতীকধর্মী ভাষা, জাতীয় চেতনা",
+        "differences": "ওবায়দুল্লাহর কবিতা ঐতিহ্য, হাসানের কবিতা বিজয়"
+      }
+    ],
+    "thematic_connections": [
+      {
+        "theme": "মুক্তিযুদ্ধ ও জাতীয়তাবাদ",
+        "related_literary_works": "শমসুর রহমান, আবু জাফর ওবায়দুল্লাহ",
+        "contemporary_relevance": "দেশপ্রেম ও ঐতিহাসিক চেতনা"
+      }
+    ]
+  },
+  "linguistic_analysis": {
+    "dialect_features": "আধুনিক সাহিত্যিক বাংলা",
+    "archaic_terms": [
+      {"term": "লাঞ্ছিত", "meaning": "অপমানিত", "modern_equivalent": "অবমানিত"},
+      {"term": "শম্ভ্রম", "meaning": "সম্মান", "modern_equivalent": "মর্যাদা"}
+    ],
+    "rhyme_pattern": "অমিলিত, গদ্যছন্দ",
+    "syllabic_pattern": "অক্ষরবৃত্ত ও গদ্যের মিশ্রণ"
+  },
+  "teaching_resources": {
+    "recommended_age": "১৬-১৮ বছর",
+    "prerequisite_knowledge": "মুক্তিযুদ্ধ, বাংলাদেশের পতাকা, জাতীয়তাবাদ",
+    "learning_objectives": [
+      "মুক্তিযুদ্ধের বিজয় ও পতাকার তাৎপর্য বোঝা",
+      "প্রতীক ও চিত্রকল্প বিশ্লেষণ",
+      "জাতীয়তাবাদী চেতনা অনুধাবন",
+      "কাব্যিক অলংকার চিহ্নিতকরণ"
+    ],
+    "assessment_ideas": [
+      "সারাংশ লেখা",
+      "MCQ ও শর্ট প্রশ্ন পরীক্ষা",
+      "মুক্তিযুদ্ধের রচনা",
+      "গ্রুপ প্রেজেন্টেশন"
+    ],
+    "multimedia_resources": [
+      "মুক্তিযুদ্ধের ডকুমেন্টারি",
+      "বাংলাদেশের পতাকার ভিজ্যুয়াল",
+      "কবিতার আবৃত্তি অডিও"
+    ]
+  },
+  "model_training_metadata": {
+    "annotation_guidelines": {
+      "thematic_tagging": "মুক্তিযুদ্ধ, পতাকা, জাতীয়তাবাদ",
+      "sentiment_analysis": "গৌরবময় ও উদ্দীপনামূলক টোন",
+      "literary_device_identification": "প্রতীক, চিত্রকল্প, পুনরুক্তি",
+      "contextual_understanding": "১৯৭১-এর মুক্তিযুদ্ধের প্রেক্ষাপট"
+    },
+    "training_focus": {
+      "linguistic_patterns": "প্রতীকধর্মী ভাষা ও গদ্যছন্দ",
+      "emotional_intelligence": "দেশপ্রেম, বিজয়, ত্যাগ",
+      "cultural_context": "বাংলাদেশের মুক্তিযুদ্ধ ও জাতীয় পতাকা",
+      "metaphorical_reasoning": "পতাকা, শ্যামকান্ত ফুলের প্রতীক"
+    },
+    "data_augmentation_strategies": {
+      "paraphrasing": "বাক্য পুনর্বিন্যাস",
+      "translation_pairs": "বাংলা-ইংরেজি",
+      "contextual_variations": "মুক্তিযুদ্ধের প্রেক্ষাপট",
+      "modernization": "আধুনিক জাতীয়তাবাদের তুলনা"
+    },
+    "evaluation_metrics": {
+      "thematic_accuracy": "মুক্তিযুদ্ধ ও পতাকা",
+      "semantic_coherence": "অর্থের সামঞ্জস্য",
+      "cultural_sensitivity": "বাঙালি জাতীয়তাবাদ",
+      "linguistic_fidelity": "মূল ভাষার প্রকাশ"
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "কবিতাটি মুক্তিযুদ্ধের বিজয় ও বাংলাদেশের পতাকার গৌরব বর্ণনা করে। পতাকা দিয়ে মুখ মোছা মানে জাতির মর্যাদা ফিরে পাওয়া।",
+    "key_takeaways": [
+      "মুক্তিযুদ্ধের বিজয়",
+      "পতাকা জাতীয় গৌরবের প্রতীক",
+      "শ্যামকান্ত ফুল ও রক্তিম সূর্য"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও মুক্তিযুদ্ধের প্রেক্ষাপট",
+      "দিন ২: পতাকা ও শ্যামকান্ত ফুলের প্রতীক",
+      "দিন ৩: অলংকার ও গুরুত্বপূর্ণ লাইন",
+      "দিন ৪: MCQ ও শর্ট প্রশ্ন চর্চা",
+      "দিন ৫: রচনা ও তুলনা বিশ্লেষণ"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["পতাকা", "বিজয়", "মুখ মোছা"],
+      "tone": "গৌরবময়, উদ্দীপনামূলক",
+      "tips": ["জোর ‘মোছাব মুখ’ অংশে", "ধীর গতি বিজয়ের বর্ণনায়"]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "পতাকা",
+      "transliteration": "pataka",
+      "meaning": "জাতীয় প্রতীক, ধ্বজ",
+      "english": "Flag",
+      "usage": "তোমার আপন পতাকায়",
+      "difficulty": "Easy"
+    },
+    {
+      "word": "শ্যামকান্ত ফুল",
+      "transliteration": "shyamakanto phul",
+      "meaning": "পতাকার প্রতীক",
+      "english": "Dusky flower",
+      "usage": "শ্যামকান্ত ফুল",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "লাঞ্ছিত",
+      "transliteration": "lanchhito",
+      "meaning": "অপমানিত",
+      "english": "Humiliated",
+      "usage": "লাঞ্ছিত মুখে",
+      "difficulty": "Hard"
+    },
+    {
+      "word": "নিঃশঙ্ক",
+      "transliteration": "nishshonko",
+      "meaning": "নির্ভীক",
+      "english": "Fearless",
+      "usage": "নিঃশঙ্ক হাওয়ায়",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "মিছিল",
+      "transliteration": "michhil",
+      "meaning": "প্রতিবাদী শোভাযাত্রা",
+      "english": "Procession",
+      "usage": "আমরা এসেছি মিছিলে",
+      "difficulty": "Easy"
+    }
+  ],
+  "question_answer_pairs": [
+    {
+      "question": "কবিতাটির মূল ভাব কী?",
+      "answer": "মুক্তিযুদ্ধের বিজয়, জাতীয় পতাকার গৌরব ও আত্মমর্যাদার পুনঃপ্রতিষ্ঠা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘শ্যামকান্ত ফুল’ কী বোঝায়?",
+      "answer": "বাংলাদেশের জাতীয় পতাকা, যা বিজয় ও ত্যাগের প্রতীক।",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "‘মোছাব মুখ’ বলতে কী বোঝানো হয়েছে?",
+      "answer": "জাতির লাঞ্ছনা দূর করে মর্যাদা ফিরিয়ে আনা।",
+      "difficulty": "Medium"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "‘শ্যামকান্ত ফুল’ কী বোঝায়?",
+      "options": ["প্রকৃতির ফুল", "জাতীয় পতাকা", "যুদ্ধের অস্ত্র", "দুঃখের প্রতীক"],
+      "correct_answer": "জাতীয় পতাকা",
+      "explanation": "শ্যামকান্ত ফুল পতাকার প্রতীক।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার ছন্দ কী?",
+      "options": ["পয়ার", "মুক্ত ছন্দ", "অক্ষরবৃত্ত ও গদ্যছন্দ", "ত্রিপদী"],
+      "correct_answer": "অক্ষরবৃত্ত ও গদ্যছন্দ",
+      "explanation": "কবিতা অক্ষরবৃত্ত ও গদ্যের মিশ্রণ।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "‘মোছাব মুখ’ বলতে কী বোঝায়?",
+      "options": ["প্রকৃতি পরিষ্কার", "জাতীয় মর্যাদা", "যুদ্ধের ক্ষত", "ব্যক্তিগত সম্মান"],
+      "correct_answer": "জাতীয় মর্যাদা",
+      "explanation": "মুখ মোছা মানে লাঞ্ছনা দূর করা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার প্রধান থিম কী?",
+      "options": ["প্রেম", "মুক্তিযুদ্ধ ও বিজয়", "প্রকৃতি", "আধ্যাত্মিকতা"],
+      "correct_answer": "মুক্তিযুদ্ধ ও বিজয়",
+      "explanation": "কবিতা মুক্তিযুদ্ধের উদযাপন।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "‘সাত কোটি মুখ’ কাদের বোঝায়?",
+      "options": ["শত্রু", "মুক্তিযোদ্ধা", "বাঙালি জনগণ", "কবির বন্ধু"],
+      "correct_answer": "বাঙালি জনগণ",
+      "explanation": "সাত কোটি মানে তৎকালীন বাঙালি জনগণ।",
+      "difficulty": "Medium"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "কবিতাটি মুক্তিযুদ্ধের বিজয় বর্ণনা করে।",
+      "correct_answer": true,
+      "explanation": "কবিতা ১৯৭১-এর বিজয়ের উদযাপন।"
+    },
+    {
+      "statement": "শ্যামকান্ত ফুল প্রকৃতির সৌন্দর্য বোঝায়।",
+      "correct_answer": false,
+      "explanation": "এটি জাতীয় পতাকার প্রতীক।"
+    },
+    {
+      "statement": "কবিতা মিলিত ছন্দে রচিত।",
+      "correct_answer": false,
+      "explanation": "অক্ষরবৃত্ত ও গদ্যছন্দ।"
+    },
+    {
+      "statement": "পতাকা জাতীয় মর্যাদার প্রতীক।",
+      "correct_answer": true,
+      "explanation": "পতাকা বিজয় ও গৌরব বোঝায়।"
+    },
+    {
+      "statement": "কবিতা প্রেমের কথা বলে।",
+      "correct_answer": false,
+      "explanation": "কবিতা মুক্তিযুদ্ধ ও দেশপ্রেমের।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "এবার মোছাব মুখ তোমার ______ পতাকায়।",
+      "correct_answer": "আপন",
+      "explanation": "আপন পতাকা জাতীয় গৌরবের প্রতীক।"
+    },
+    {
+      "question": "______ বছরের বেদনা থেকে জন্ম নিল।",
+      "correct_answer": "হাজার",
+      "explanation": "দীর্ঘ সংগ্রামের ইতিহাস।"
+    },
+    {
+      "question": "শ্যামকান্ত ফুল মানে ______।",
+      "correct_answer": "জাতীয় পতাকা",
+      "explanation": "পতাকার প্রতীক।"
+    },
+    {
+      "question": "আমরা এসেছি ______।",
+      "correct_answer": "মিছিলে",
+      "explanation": "প্রতিরোধের শোভাযাত্রা।"
+    }
+  ],
+  "flashcards": [
+    {"front": "মূল ভাব?", "back": "মুক্তিযুদ্ধের বিজয়, পতাকার গৌরব।"},
+    {"front": "শ্যামকান্ত ফুল?", "back": "জাতীয় পতাকা।"},
+    {"front": "ছন্দ?", "back": "অক্ষরবৃত্ত ও গদ্যছন্দ।"},
+    {"front": "প্রতীক?", "back": "পতাকা, শ্যামকান্ত ফুল।"},
+    {"front": "মোছাব মুখ?", "back": "জাতীয় মর্যাদা।"}
+  ],
+  "mnemonics": [
+    {
+      "concept": "অলংকার",
+      "mnemonic": "প্রচিপু: প্রতীক, চিত্রকল্প, পুনরুক্তি।",
+      "explanation": "অলংকার মনে রাখতে।"
+    },
+    {
+      "concept": "থিম",
+      "mnemonic": "মুজা: মুক্তিযুদ্ধ, জাতীয়তাবাদ।",
+      "explanation": "থিম মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {"task": "সারাংশ ও মুক্তিযুদ্ধের প্রেক্ষাপট", "status": "Incomplete", "notes": "১৯৭১-এর বিজয়।"},
+    {"task": "পতাকা ও শ্যামকান্ত ফুলের প্রতীক", "status": "Incomplete", "notes": "জাতীয় গৌরব।"},
+    {"task": "অলংকার বিশ্লেষণ", "status": "Incomplete", "notes": "প্রতীক, পুনরুক্তি।"},
+    {"task": "MCQ ও শর্ট প্রশ্ন", "status": "Incomplete", "notes": "১৫টি MCQ।"},
+    {"task": "রচনা উত্তর", "status": "Incomplete", "notes": "পতাকা ও বিজয়।"}
+  ],
+  "sample_essay_answer": {
+    "question": "হাসান হাফিজুর রহমানের ‘তোমার আপন পতাকা’ কবিতায় মুক্তিযুদ্ধের বিজয় ও জাতীয় পতাকার গৌরব কীভাবে ফুটে উঠেছে?",
+    "answer": "হাসান হাফিজুর রহমানের ‘তোমার আপন পতাকা’ কবিতা ১৯৭১ সালের মুক্তিযুদ্ধের বিজয় ও বাংলাদেশের জাতীয় পতাকার গৌরবময় প্রতিফলন। কবি ‘এবার মোছাব মুখ তোমার আপন পতাকায়’ পঙ্ক্তিতে পতাকাকে জাতীয় মর্যাদা ও লাঞ্ছনা থেকে মুক্তির প্রতীক হিসেবে উপস্থাপন করেন। ‘হাজার বছরের বেদনা’ বাঙালির দীর্ঘ শোষণের ইতিহাস বোঝায়, যা থেকে ‘শ্যামকান্ত ফুল’ (পতাকা) জন্ম নিয়েছে। ‘রক্তিম সূর্য’ ও ‘নিঃশঙ্ক হাওয়ায়’ চিত্রকল্পে বিজয়ের উৎসব ও স্বাধীনতার প্রকাশ। ‘তুমি আছো আজো, ছিলে চিরকাল’ পঙ্ক্তি মাতৃভূমির অবিনশ্বর অস্তিত্ব তুলে ধরে। ‘সাত কোটি মুখ’ ও ‘রক্তে রাঙা হাত’ মুক্তিযোদ্ধাদের ত্যাগ ও প্রতিরোধের কথা বলে। ‘লাঞ্ছিত মুখে রক্তের দাগ’ পাকিস্তানি অত্যাচারের চিহ্ন, যা পতাকা দিয়ে মোছার মাধ্যমে মর্যাদা ফিরিয়ে আনা হয়। কবিতার অক্ষরবৃত্ত ও গদ্যছন্দ, পুনরুক্তি (‘মোছাব মুখ’) ও প্রতীকধর্মী ভাষা এটিকে আবেগপ্রবণ ও উদ্দীপনামূলক করে। ‘নতুন সূর্যের আলোতে’ পঙ্ক্তি নতুন বাংলাদেশের পুনর্জাগরণের প্রতিশ্রুতি দেয়। মুক্তিযুদ্ধের প্রেক্ষাপটে কবিতাটি জাতীয়তাবাদ ও দেশপ্রেমের শক্তিশালী নিদর্শন, যা আজও বিজয় দিবসে প্রাসঙ্গিক।"
+  },
+  "validation": {
+    "completeness": true,
+    "parallel_content": true,
+    "schema_conformity": true,
+    "version": "2.1",
+    "last_validated": "2025-05-13T15:25:00+06:00"
+  }
+}

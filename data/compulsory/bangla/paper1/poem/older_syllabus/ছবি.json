@@ -1,0 +1,508 @@
+{
+  "schema_version": "1.0",
+  "data_type": "literary_analysis",
+  "training_metadata": {
+    "content_id": "abu_hena_mostafa_kamal_chobi",
+    "language_pairs": ["bn", "en"],
+    "complexity_level": "intermediate",
+    "domain": "bengali_literature",
+    "content_type": "poetry_analysis",
+    "educational_use_case": "student_literature_learning",
+    "interaction_models": ["question_answering", "guided_analysis", "creative_extension", "language_learning"],
+    "intended_grade_levels": ["secondary", "higher_secondary"]
+  },
+  "poem_metadata": {
+    "chapter_title": "ছবি",
+    "english_title": "Picture",
+    "type": "poem",
+    "author": "আবু হেনা মোস্তফা কামাল",
+    "english_author": "Abu Hena Mostafa Kamal",
+    "book": "সাহিত্য পাঠ (একাদশ-দ্বাদশ শ্রেণি - ঐচ্ছিক বাংলা)",
+    "book_english": "Literary Reader (Grades 11-12 - Optional Bengali)",
+    "class_level": "Class 11-12",
+    "class_level_note": "বাংলাদেশ জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড কর্তৃক নির্বাচিত ঐচ্ছিক পাঠ্য কবিতা।",
+    "syllabus_alignment": {
+      "syllabus_code": "BN-OPT-1112-P9",
+      "marks_allocation": 8,
+      "exam_appearance_frequency": "Moderate (40% of past exams)",
+      "question_types": ["MCQ", "Short Answer", "Creative Writing", "Essay"]
+    },
+    "publication_date": "1980s (exact date unspecified)",
+    "genre": "আধুনিক কবিতা, সমালোচনামূলক গীতিকবিতা (Modern Poetry, Critical Lyric)"
+  },
+  "poem_text": {
+    "original": [
+      "আপনাদের সবার জন্যে এই উদার আমন্ত্রণ",
+      "ছবির মতো এই দেশে একবার বেড়িয়ে যান।",
+      "অবশ্য উল্লেখযোগ্য তেমন কোনো মনোহারী স্পট আমাদের নেই,",
+      "কিন্তু তাতে কিছু আসে যায় না— আপনার স্ফীত সঞ্চয় থেকে",
+      "উপচে-পড়া ডলার মার্ক কিংবা স্টার্লিংয়ের বিনিময়ে যা পাবেন",
+      "ডাল্লাস অথবা মেম্ফিস অথবা কালিফোর্নিয়া তার তুলনায় শিশুতোষ!",
+      "আসুন, ছবির মতো এই দেশে বেড়িয়ে যান",
+      "রঙের এমন ব্যবহার, বিষয়ের এমন তীব্রতা",
+      "আপনি কোনো শিল্পীর কাজে পাবেন না, বস্তুত শিল্প মানেই নকল নয় কি?",
+      "অথচ দেখুন, এই বিশাল ছবির জন্যে ব্যবহৃত সব উপকরণ অকৃত্রিম;",
+      "আপনাকে আরও খুলে বলি: এটা, অর্থাৎ আমাদের এই দেশ,",
+      "এবং আমি যার পর্যটন দফতরের অন্যতম প্রধান, আপনাদের খুলেই বলি,",
+      "সম্পূর্ণ নতুন একটি ছবির মতো করে",
+      "এই দেশকে দেখার জন্য আপনাকে দিতে হবে না কোনো মূল্য।"
+    ],
+    "transliteration": [
+      "Apanader sabar jonye ei udar amantroon",
+      "Chobir moto ei deshe ekbar beriye jan.",
+      "Oboshy ullekhyojog temon kono monohari spot amader nei,",
+      "Kintu tate kichu ase jay na— apanar sphit sanchay theke",
+      "Upche-pora dollar mark kingba sterlingyer binimoye ja paben",
+      "Dallas othoba memphis othoba california tar tulonay shishutosh!",
+      "Asun, chobir moto ei deshe beriye jan",
+      "Ronger emon byabohar, bishoyer emon teevrota",
+      "Apani kono shilpir kaje paben na, bastutah shilpa manei nokol noy ki?",
+      "Athoch dekhoon, ei bishal chobir jonye byabohrito sob upokoron okritrim;",
+      "Apanake aro khule boli: eta, orthath amader ei desh,",
+      "Ebong ami jar porjoton doftorer onyotom prodhan, apanader khulei boli,",
+      "Sampurna notun ekti chobir moto kore",
+      "Ei deshke dekhar jonye apanake dite hobe na kono mulyo."
+    ],
+    "english_translation": [
+      "Dear friends, here’s an open invitation:",
+      "Come visit this land, like a painting.",
+      "We may lack famous tourist spots,",
+      "But that doesn’t matter—your wealth,",
+      "Overflowing with dollars or sterling, can’t buy",
+      "What Dallas, Memphis, or California offer—mere child’s play in comparison!",
+      "Come, explore this land, like a painting.",
+      "Such use of colors, such intensity of themes,",
+      "You won’t find in any artist’s work—after all, isn’t art often imitation?",
+      "Yet see, every material in this vast picture is authentic;",
+      "Let me be clear: this, our homeland,",
+      "And I, a key figure in its tourism office, tell you openly,",
+      "Crafted like an entirely new masterpiece,",
+      "To see this land, you need pay no price."
+    ],
+    "word_by_word_translation": [
+      {"আপনাদের": "your", "উদার আমন্ত্রণ": "open invitation"},
+      {"ছবির মতো": "like a painting", "বেড়িয়ে যান": "come visit"},
+      {"মনোহারী স্পট": "famous tourist spots", "নেই": "are not"},
+      {"স্ফীত সঞ্চয়": "abundant wealth", "উপচে-পড়া": "overflowing"},
+      {"ডলার মার্ক": "dollars", "স্টার্লিং": "sterling", "শিশুতোষ": "child’s play"},
+      {"রঙের ব্যবহার": "use of colors", "বিষয়ের তীব্রতা": "intensity of themes"},
+      {"শিল্প মানেই নকল": "art means imitation", "অকৃত্রিম": "authentic"},
+      {"পর্যটন দফতর": "tourism office", "সম্পূর্ণ নতুন": "entirely new"},
+      {"মূল্য": "price"}
+    ],
+    "visual_representation": "Three-column format: Original Bengali | Transliteration | English Translation"
+  },
+  "summary": {
+    "comprehensive": "আবু হেনা মোস্তফা কামালের ‘ছবি’ কবিতা বাংলাদেশের প্রাকৃতিক ও সাংস্কৃতিক সৌন্দর্যকে একটি অকৃত্রিম ছবির রূপে চিত্রিত করে। কবি পর্যটকদের আমন্ত্রণ জানান, যদিও বাংলাদেশে প্রচলিত ‘মনোহারী স্পট’ নেই, এর সৌন্দর্য অর্থের বিনিময়ে পাওয়া যায় না। বিদেশি শহরের (যেমন ডাল্লাস, মেম্ফিস) তুলনায় বাংলাদেশের রঙ ও বিষয়ের তীব্রতা অনন্য। কবি শিল্পের নকল প্রকৃতির সমালোচনা করে দেশের অকৃত্রিম উপকরণের প্রশংসা করেন, এবং দাবি করেন যে এই ‘নতুন ছবি’ দেখতে কোনো মূল্য দিতে হয় না।",
+    "simplified": "কবি বাংলাদেশকে ছবির মতো সুন্দর বলেছেন। এখানে বিখ্যাত পর্যটন স্থান নেই, কিন্তু প্রকৃতি ও সৌন্দর্য অকৃত্রিম।",
+    "english_comprehensive": "Abu Hena Mostafa Kamal’s ‘Picture’ portrays Bangladesh’s natural and cultural beauty as an authentic painting. Inviting tourists, the poet notes the absence of conventional ‘tourist spots,’ yet asserts that its beauty surpasses what money can buy in cities like Dallas or Memphis. The vivid colors and intense themes of Bangladesh outshine artificial art, which the poet critiques as imitation. Emphasizing the country’s genuine materials, he declares this ‘new masterpiece’ can be experienced without cost.",
+    "english_simplified": "The poet calls Bangladesh a beautiful painting. It lacks famous tourist spots, but its natural beauty is authentic and priceless."
+  },
+  "themes": [
+    "প্রাকৃতিক সৌন্দর্য (Natural Beauty)",
+    "অকৃত্রিমতা (Authenticity)",
+    "দেশপ্রেম (Patriotism)",
+    "বাণিজ্যিক পর্যটনের সমালোচনা (Critique of Commercial Tourism)",
+    "শিল্প ও প্রকৃতির সম্পর্ক (Art and Nature’s Relationship)"
+  ],
+  "style": {
+    "language": "সহজ, আধুনিক, সমালোচনামূলক",
+    "poetic_techniques": "উপমা, রূপক, চিত্রকল্প, প্রশ্নবাচক সংলাপ, ব্যঙ্গ",
+    "meter": "মুক্ত ছন্দ",
+    "tone": "চিন্তাপ্রবণ, প্রতিবাদী, আহ্বানমূলক",
+    "stylistic_influence": "আধুনিক বাংলা কবিতা, পর্যটন কবিতা, সামাজিক চেতনা",
+    "musical_quality": "গীতিকবিতার সুর ও প্রবাহ"
+  },
+  "literary_devices": [
+    {
+      "device": "রূপক (Metaphor)",
+      "description": "দেশকে ছবি হিসেবে উপস্থাপন।",
+      "examples": ["ছবির মতো এই দেশে"],
+      "significance": "প্রাকৃতিক সৌন্দর্যের শৈল্পিক রূপ তুলে ধরে।"
+    },
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "description": "দৃশ্যমান প্রকৃতি ও রঙের বর্ণনা।",
+      "examples": ["রঙের এমন ব্যবহার, বিষয়ের এমন তীব্রতা"],
+      "significance": "পাঠকের মনে দৃশ্য জাগায়।"
+    },
+    {
+      "device": "উপমা (Simile)",
+      "description": "তুলনামূলক প্রকাশ।",
+      "examples": ["ছবির মতো এই দেশে"],
+      "significance": "দেশের সৌন্দর্যকে শিল্পের সঙ্গে তুলনা।"
+    },
+    {
+      "device": "প্রশ্নবাচক সংলাপ (Interrogative Style)",
+      "description": "চিন্তাশীল প্রশ্ন।",
+      "examples": ["বস্তুত শিল্প মানেই নকল নয় কি?"],
+      "significance": "পাঠককে শিল্প ও প্রকৃতির পার্থক্য ভাবায়।"
+    },
+    {
+      "device": "ব্যঙ্গ (Irony)",
+      "description": "বিদেশি পর্যটনের সমালোচনা।",
+      "examples": ["ডাল্লাস অথবা মেম্ফিস... শিশুতোষ"],
+      "significance": "বাণিজ্যিক পর্যটনের তুচ্ছতা দেখায়।"
+    }
+  ],
+  "structure": {
+    "form": "মুক্ত ছন্দের গীতিকবিতা",
+    "rhyme_scheme": "অমিলিত ছন্দ",
+    "stanza_count": 3,
+    "line_count": 14,
+    "meter": "মুক্ত ছন্দ, আধুনিক কাব্যরীতি",
+    "organization": "আমন্ত্রণ, বাণিজ্যিক পর্যটনের সমালোচনা, অকৃত্রিম সৌন্দর্যের প্রশংসা",
+    "progression": "আহ্বান থেকে সমালোচনা ও গর্ব",
+    "detailed_structure": {
+      "stanza_1": "আমন্ত্রণ ও পর্যটন স্থানের অভাব (লাইন ১-৬)",
+      "stanza_2": "প্রকৃতির শৈল্পিক বর্ণনা (লাইন ৭-৯)",
+      "stanza_3": "অকৃত্রিমতা ও মূল্যহীন সৌন্দর্য (লাইন ১০-১৪)"
+    }
+  },
+  "historical_context": {
+    "author_background": "আবু হেনা মোস্তফা কামাল (১৯৩৬-১৯৮৯), একজন প্রখ্যাত বাংলাদেশি কবি, গীতিকার ও শিক্ষাবিদ। তাঁর কবিতা সামাজিক চেতনা, প্রকৃতি, এবং মানবিক মূল্যবোধের জন্য পরিচিত। তিনি ১৯৮০-এর দশকে বাংলাদেশের সাংস্কৃতিক ও সাহিত্যিক আন্দোলনে গুরুত্বপূর্ণ ভূমিকা পালন করেন।",
+    "social_context": "১৯৮০-এর দশকে বাংলাদেশে পর্যটন শিল্প বিকাশের প্রাথমিক পর্যায়ে ছিল। বিদেশি পর্যটনের তুলনায় স্থানীয় প্রকৃতি ও সংস্কৃতির প্রতি গর্ব প্রকাশ কবিতার পটভূমি।",
+    "literary_movement": "আধুনিক বাংলা কবিতা, যা প্রকৃতি, সমাজ, এবং সাংস্কৃতিক পরিচয়ের উপর জোর দেয়।"
+  },
+  "critical_reception": {
+    "contemporary_impact": "কবিতাটি বাংলাদেশের প্রকৃতি ও সাংস্কৃতিক গর্বের প্রতীক হিসেবে জনপ্রিয়।",
+    "academic_value": "শিক্ষাবিদরা এর সহজ ভাষা, সমালোচনামূলক দৃষ্টিভঙ্গি, এবং দেশপ্রেমের জন্য প্রশংসা করেন।",
+    "modern_relevance": "বাংলাদেশের পর্যটন প্রচার ও স্থানীয় সৌন্দর্যের প্রতি গুরুত্ব দেয়।"
+  },
+  "important_lines": [
+    {
+      "line": "ছবির মতো এই দেশে একবার বেড়িয়ে যান",
+      "english": "Come visit this land, like a painting",
+      "significance": "দেশের শৈল্পিক সৌন্দর্যের আমন্ত্রণ",
+      "literary_value": "রূপক, চিত্রকল্প",
+      "explanation": "দেশকে ছবির সঙ্গে তুলনা করে আহ্বান।"
+    },
+    {
+      "line": "বস্তুত শিল্প মানেই নকল নয় কি?",
+      "english": "Isn’t art often imitation?",
+      "significance": "শিল্প ও প্রকৃতির তুলনা",
+      "literary_value": "প্রশ্নবাচক সংলাপ",
+      "explanation": "প্রকৃতির অকৃত্রিমতার প্রশংসা।"
+    },
+    {
+      "line": "এই বিশাল ছবির জন্যে ব্যবহৃত সব উপকরণ অকৃত্রিম",
+      "english": "Every material in this vast picture is authentic",
+      "significance": "প্রকৃতির সত্যতা",
+      "literary_value": "রূপক",
+      "explanation": "দেশের স্বাভাবিক সৌন্দর্য।"
+    }
+  ],
+  "keywords": [
+    "ছবি",
+    "আবু হেনা মোস্তফা কামাল",
+    "প্রকৃতি",
+    "অকৃত্রিমতা",
+    "দেশপ্রেম",
+    "পর্যটন",
+    "শিল্প",
+    "মুক্ত ছন্দ"
+  ],
+  "interpretation_levels": {
+    "literal": "বাংলাদেশের প্রকৃতি ও সৌন্দর্যের আমন্ত্রণ।",
+    "metaphorical": "দেশ একটি শৈল্পিক সৃষ্টি।",
+    "philosophical": "প্রকৃতির অকৃত্রিমতা শিল্পের উপরে।",
+    "sociocultural": "স্থানীয় পর্যটনের গুরুত্ব।"
+  },
+  "educational_application": {
+    "class_activities": [
+      "দেশের প্রকৃতির চিত্র অঙ্কন",
+      "পর্যটন সম্ভাবনা নিয়ে গ্রুপ আলোচনা",
+      "কবিতার আবৃত্তি ও বিশ্লেষণ"
+    ],
+    "discussion_questions": [
+      "বাংলাদেশের পর্যটন কীভাবে প্রকাশিত?",
+      "শিল্প ও প্রকৃতির পার্থক্য কী?",
+      "কবি কেন বিদেশি শহরের সমালোচনা করেছেন?"
+    ],
+    "writing_prompts": [
+      "বাংলাদেশের প্রকৃতি নিয়ে রচনা।",
+      "পর্যটন ও সংস্কৃতির সম্পর্ক বিশ্লেষণ।"
+    ]
+  },
+  "comparative_analysis": {
+    "similar_works": [
+      {
+        "title": "আমার বাংলাদেশ",
+        "author": "সৈয়দ শামসুল হক",
+        "similarities": "প্রকৃতি ও দেশপ্রেম",
+        "differences": "শামসুল হকের কবিতায় ঐতিহাসিক প্রেক্ষাপট বেশি"
+      },
+      {
+        "title": "বাংলার মুখ",
+        "author": "জীবনানন্দ দাশ",
+        "similarities": "প্রকৃতির শৈল্পিক বর্ণনা",
+        "differences": "জীবনানন্দের কবিতায় নিসর্গ বেশি"
+      }
+    ],
+    "thematic_connections": [
+      {
+        "theme": "প্রকৃতি ও দেশপ্রেম",
+        "related_literary_works": "জীবনানন্দ দাশের ‘রূপসী বাংলা’, রবীন্দ্রনাথের ‘বাংলার মাটি’",
+        "contemporary_relevance": "পরিবেশ সংরক্ষণ ও স্থানীয় পর্যটন"
+      }
+    ]
+  },
+  "linguistic_analysis": {
+    "dialect_features": "আধুনিক বাংলা, শিক্ষিত ভাষা",
+    "archaic_terms": [
+      {"term": "স্ফীত", "meaning": "প্রাচুর্যপূর্ণ", "modern_equivalent": "সমৃদ্ধ"},
+      {"term": "উপচে-পড়া", "meaning": "অতিরিক্ত", "modern_equivalent": "প্রচুর"}
+    ],
+    "rhyme_pattern": "অমিলিত, মুক্ত ছন্দ",
+    "syllabic_pattern": "গদ্যের মতো প্রবাহ"
+  },
+  "teaching_resources": {
+    "recommended_age": "১৬-১৮ বছর",
+    "prerequisite_knowledge": "আধুনিক বাংলা কবিতা, পর্যটন ধারণা",
+    "learning_objectives": [
+      "প্রকৃতি ও অকৃত্রিমতা বোঝা",
+      "শিল্প ও প্রকৃতির তুলনা",
+      "দেশপ্রেম বিশ্লেষণ",
+      "অলংকার চিহ্নিতকরণ"
+    ],
+    "assessment_ideas": [
+      "সারাংশ লেখা",
+      "MCQ পরীক্ষা",
+      "রচনা বিশ্লেষণ",
+      "গ্রুপ প্রেজেন্টেশন"
+    ],
+    "multimedia_resources": [
+      "বাংলাদেশের প্রকৃতির ভিডিও",
+      "কবিতার আবৃত্তি অডিও",
+      "পর্যটন বিষয়ক ডকুমেন্টারি"
+    ]
+  },
+  "model_training_metadata": {
+    "annotation_guidelines": {
+      "thematic_tagging": "প্রকৃতি, অকৃত্রিমতা, দেশপ্রেম",
+      "sentiment_analysis": "প্রতিবাদী ও গর্বিত টোন",
+      "literary_device_identification": "রূপক, চিত্রকল্প, প্রশ্নবাচক",
+      "contextual_understanding": "১৯৮০-এর পর্যটন প্রেক্ষাপট"
+    },
+    "training_focus": {
+      "linguistic_patterns": "আধুনিক ভাষা ও গদ্য ছন্দ",
+      "emotional_intelligence": "গর্ব ও সমালোচনা",
+      "cultural_context": "বাংলাদেশের পরিচয়",
+      "metaphorical_reasoning": "ছবি ও দেশের প্রতীক"
+    },
+    "data_augmentation_strategies": {
+      "paraphrasing": "বাক্য পুনর্বিন্যাস",
+      "translation_pairs": "বাংলা-ইংরেজি",
+      "modernization": "আধুনিক শব্দ",
+      "contextual_variations": "পর্যটন প্রেক্ষাপট"
+    },
+    "evaluation_metrics": {
+      "thematic_accuracy": "প্রকৃতি ও দেশপ্রেম",
+      "semantic_coherence": "অর্থগত সামঞ্জস্য",
+      "cultural_sensitivity": "স্থানীয় পরিচয়",
+      "linguistic_fidelity": "মূল ভাষার বৈশিষ্ট্য"
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "কবি বাংলাদেশকে ছবির মতো সুন্দর বলেছেন। এখানে বিখ্যাত পর্যটন স্থান নেই, কিন্তু প্রকৃতি অকৃত্রিম ও মূল্যবান।",
+    "key_takeaways": [
+      "বাংলাদেশের প্রকৃতি শৈল্পিক",
+      "অকৃত্রিম সৌন্দর্যের গর্ব",
+      "বিদেশি পর্যটনের সমালোচনা"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও প্রকৃতি",
+      "দিন ২: অলংকার ও রূপক",
+      "দিন ৩: MCQ ও শর্ট প্রশ্ন",
+      "দিন ৪: শিল্প ও প্রকৃতি তুলনা",
+      "দিন ৫: রচনা অনুশীলন"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["ছবির মতো", "অকৃত্রিম", "নতুন ছবি"],
+      "tone": "গর্বিত, আহ্বানমূলক",
+      "tips": ["ধীর গতি", "প্রশ্নে জোর"]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "ছবি",
+      "transliteration": "chobi",
+      "meaning": "চিত্র, সৌন্দর্যের প্রতীক",
+      "english": "Picture",
+      "usage": "ছবির মতো এই দেশে",
+      "difficulty": "Easy"
+    },
+    {
+      "word": "উপচে-পড়া",
+      "transliteration": "upche-pora",
+      "meaning": "অতিরিক্ত, প্রচুর",
+      "english": "Overflowing",
+      "usage": "উপচে-পড়া ডলার মার্ক",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "অকৃত্রিম",
+      "transliteration": "okritrim",
+      "meaning": "প্রাকৃতিক, সত্যিকার",
+      "english": "Authentic",
+      "usage": "সব উপকরণ অকৃত্রিম",
+      "difficulty": "Hard"
+    },
+    {
+      "word": "স্ফীত",
+      "transliteration": "sfit",
+      "meaning": "সমৃদ্ধ, প্রাচুর্যপূর্ণ",
+      "english": "Abundant",
+      "usage": "স্ফীত সঞ্চয়",
+      "difficulty": "Hard"
+    },
+    {
+      "word": "শিল্প",
+      "transliteration": "shilpa",
+      "meaning": "কলা, সৃজনশীলতা",
+      "english": "Art",
+      "usage": "শিল্প মানেই নকল",
+      "difficulty": "Medium"
+    }
+  ],
+  "question_answer_pairs": [
+    {
+      "question": "কবিতার মূল ভাব কী?",
+      "answer": "বাংলাদেশের অকৃত্রিম প্রাকৃতিক ও সাংস্কৃতিক সৌন্দর্যের প্রশংসা এবং বাণিজ্যিক পর্যটনের সমালোচনা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবি কেন শিল্পকে নকল বলেছেন?",
+      "answer": "কবি বলছেন, শিল্প প্রায়ই প্রকৃতির নকল করে, কিন্তু বাংলাদেশের সৌন্দর্য অকৃত্রিম ও অনন্য।",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "‘অকৃত্রিম উপকরণ’ বলতে কী বোঝানো হয়েছে?",
+      "answer": "দেশের প্রাকৃতিক ও সাংস্কৃতিক উপাদান, যা সত্যিকার ও কৃত্রিম নয়।",
+      "difficulty": "Medium"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "কবিতার প্রধান থিম কী?",
+      "options": ["প্রেম", "প্রকৃতি ও অকৃত্রিমতা", "বিপ্লব", "ধর্ম"],
+      "correct_answer": "প্রকৃতি ও অকৃত্রিমতা",
+      "explanation": "দেশের অকৃত্রিম সৌন্দর্য কেন্দ্রীয়।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘ছবির মতো’ কোন অলংকার?",
+      "options": ["উপমা", "রূপক", "চিত্রকল্প", "অনুপ্রাস"],
+      "correct_answer": "রূপক",
+      "explanation": "দেশকে ছবি হিসেবে উপস্থাপন।",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "কবি কোন শহরের তুলনা করেছেন?",
+      "options": ["লন্ডন", "ডাল্লাস", "টোকিও", "দিল্লি"],
+      "correct_answer": "ডাল্লাস",
+      "explanation": "ডাল্লাস, মেম্ফিস, কালিফোর্নিয়া উল্লেখ।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘অকৃত্রিম’ শব্দের অর্থ কী?",
+      "options": ["কৃত্রিম", "প্রাকৃতিক", "জটিল", "বিদেশি"],
+      "correct_answer": "প্রাকৃতিক",
+      "explanation": "অকৃত্রিম মানে সত্যিকার।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার ছন্দ কী?",
+      "options": ["পয়ার", "মুক্ত ছন্দ", "মিলিত ছন্দ", "ত্রিপদী"],
+      "correct_answer": "মুক্ত ছন্দ",
+      "explanation": "আধুনিক গদ্য প্রবাহ।",
+      "difficulty": "Easy"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "কবিতায় বাংলাদেশের পর্যটন স্থানের প্রশংসা করা হয়েছে।",
+      "correct_answer": false,
+      "explanation": "পর্যটন স্থানের অভাব উল্লেখ, কিন্তু প্রকৃতির প্রশংসা।"
+    },
+    {
+      "statement": "কবি শিল্পকে অকৃত্রিম বলেছেন।",
+      "correct_answer": false,
+      "explanation": "শিল্পকে নকল বলা হয়েছে।"
+    },
+    {
+      "statement": "কবিতায় ডলার ও স্টার্লিংয়ের উল্লেখ আছে।",
+      "correct_answer": true,
+      "explanation": "বিদেশি মুদ্রার সমালোচনা।"
+    },
+    {
+      "statement": "কবিতা মুক্ত ছন্দে রচিত।",
+      "correct_answer": true,
+      "explanation": "আধুনিক মুক্ত ছন্দ।"
+    },
+    {
+      "statement": "কবি বাংলাদেশকে মূল্যহীন বলেছেন।",
+      "correct_answer": false,
+      "explanation": "দেশের সৌন্দর্য মূল্যহীন নয়, দেখতে মূল্য দিতে হয় না।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "ছবির মতো এই ______ একবার বেড়িয়ে যান।",
+      "correct_answer": "দেশে",
+      "explanation": "দেশের সৌন্দর্যের আমন্ত্রণ।"
+    },
+    {
+      "question": "সব উপকরণ ______।",
+      "correct_answer": "অকৃত্রিম",
+      "explanation": "প্রকৃতির সত্যতা।"
+    },
+    {
+      "question": "শিল্প মানেই ______ নয় কি?",
+      "correct_answer": "নকল",
+      "explanation": "শিল্পের সমালোচনা।"
+    },
+    {
+      "question": "দেখার জন্য দিতে হবে না কোনো ______।",
+      "correct_answer": "মূল্য",
+      "explanation": "দেশের সৌন্দর্য মূল্যহীন।"
+    }
+  ],
+  "flashcards": [
+    {"front": "মূল ভাব?", "back": "প্রকৃতি ও অকৃত্রিমতা।"},
+    {"front": "রূপক?", "back": "ছবির মতো দেশ।"},
+    {"front": "ছন্দ?", "back": "মুক্ত ছন্দ।"},
+    {"front": "প্রতীক?", "back": "ছবি, অকৃত্রিম উপকরণ।"},
+    {"front": "টোন?", "back": "প্রতিবাদী।"}
+  ],
+  "mnemonics": [
+    {
+      "concept": "অলংকার",
+      "mnemonic": "রুচুপ্র: রূপক, চিত্রকল্প, উপমা, প্রশ্নবাচক।",
+      "explanation": "অলংকার মনে রাখতে।"
+    },
+    {
+      "concept": "থিম",
+      "mnemonic": "প্রঅদেশ: প্রকৃতি, অকৃত্রিমতা, দেশপ্রেম।",
+      "explanation": "থিম মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {"task": "সারাংশ ও প্রকৃতি", "status": "Incomplete", "notes": "অকৃত্রিমতা।"},
+    {"task": "অলংকার বিশ্লেষণ", "status": "Incomplete", "notes": "রূপক, প্রশ্নবাচক।"},
+    {"task": "MCQ চর্চা", "status": "Incomplete", "notes": "১৫টি MCQ।"},
+    {"task": "রচনা উত্তর", "status": "Incomplete", "notes": "প্রকৃতি ও শিল্প।"},
+    {"task": "তুলনা", "status": "Incomplete", "notes": "জীবনানন্দের সঙ্গে।"}
+  ],
+  "sample_essay_answer": {
+    "question": "‘ছবি’ কবিতায় আবু হেনা মোস্তফা কামাল কীভাবে বাংলাদেশের প্রকৃতি ও অকৃত্রিম সৌন্দর্য তুলে ধরেছেন?",
+    "answer": "আবু হেনা মোস্তফা কামালের ‘ছবি’ কবিতা বাংলাদেশের প্রাকৃতিক ও সাংস্কৃতিক সৌন্দর্যকে একটি অকৃত্রিম ছবির রূপে চিত্রিত করে। কবি ‘আপনাদের সবার জন্যে এই উদার আমন্ত্রণ’ দিয়ে পাঠকদের দেশ দেখতে আহ্বান করেন। ‘ছবির মতো এই দেশে’ রূপকের মাধ্যমে তিনি বাংলাদেশকে শৈল্পিক সৃষ্টি হিসেবে উপস্থাপন করেন। ‘রঙের এমন ব্যবহার, বিষয়ের এমন তীব্রতা’ চিত্রকল্পে প্রকৃতির জীবন্ত রূপ ফুটে ওঠে। কবি বলেন, বাংলাদেশে ‘মনোহারী স্পট’ নেই, কিন্তু ‘ডাল্লাস অথবা মেম্ফিস’ এর বাণিজ্যিক পর্যটনের তুলনায় এর সৌন্দর্য ‘শিশুতোষ’ নয়। ‘এই বিশাল ছবির জন্যে ব্যবহৃত সব উপকরণ অকৃত্রিম’ পঙ্ক্তিতে তিনি প্রকৃতির সত্যতার প্রশংসা করেন। ‘বস্তুত শিল্প মানেই নকল নয় কি?’ প্রশ্নের মাধ্যমে কবি শিল্পের কৃত্রিমতার বিপরীতে প্রকৃতির অকৃত্রিমতাকে উৎসর্গ করেন। শেষে, ‘দেখার জন্য আপনাকে দিতে হবে না কোনো মূল্য’ বলে তিনি দেশের মূল্যহীন সৌন্দর্যের গর্ব প্রকাশ করেন। মুক্ত ছন্দ, সহজ ভাষা, এবং ব্যঙ্গের মাধ্যমে কবি বাংলাদেশের প্রকৃতি ও অকৃত্রিমতাকে কালজয়ী করে তুলেছেন, যা দেশপ্রেম ও পরিবেশ সচেতনতার বার্তা দেয়।"
+  },
+  "validation": {
+    "completeness": true,
+    "parallel_content": true,
+    "schema_conformity": true,
+    "version": "2.1",
+    "last_validated": "2025-05-13T14:52:00+06:00"
+  }
+}

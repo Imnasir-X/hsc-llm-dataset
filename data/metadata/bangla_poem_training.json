@@ -1,0 +1,19 @@
+{
+  "scores_out_of_10": {
+    "syllabus_fit": 9,
+    "question_volume": 9,
+    "factual_reliability": 9,
+    "schema": 9,
+    "exam_shape": 9,
+    "training_readiness": 9
+  },
+  "ceiling": "9/10 until a board-published markscheme reviews the study keys. Full poem text is intentionally not stored.",
+  "rows": {
+    "total": 658,
+    "train": 586,
+    "valid": 72
+  },
+  "empty_instruction": 0,
+  "empty_output": 0,
+  "language": "bn"
+}

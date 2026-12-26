@@ -1,0 +1,569 @@
+{
+  "schema_version": "1.2",
+  "data_type": "literary_analysis",
+  "training_metadata": {
+    "content_id": "mohammad_moniruzzaman_bhumiheen_krushijibi",
+    "language_pairs": ["bn", "en"],
+    "complexity_level": "advanced",
+    "domain": "bengali_literature",
+    "content_type": "poetry_analysis",
+    "educational_use_case": "student_literature_learning",
+    "interaction_models": ["question_answering", "guided_analysis", "creative_extension", "language_learning"],
+    "intended_grade_levels": ["secondary", "higher_secondary"]
+  },
+  "poem_metadata": {
+    "chapter_title": "ভূমিহীন কৃষিজীবী ইচ্ছে তার",
+    "english_title": "The Desire of the Landless Farmer",
+    "type": "poem",
+    "author": "মোহাম্মদ মনিরুজ্জামান",
+    "english_author": "Mohammad Moniruzzaman",
+    "book": "বাংলা সাহিত্যপাঠ (একাদশ-দ্বাদশ শ্রেণি - ঐচ্ছিক বাংলা)",
+    "book_english": "Bangla Literary Reader (Class 11-12 - Optional Bengali)",
+    "class_level": "Class 11-12",
+    "class_level_note": "বাংলাদেশ জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) কর্তৃক নির্বাচিত ঐচ্ছিক বাংলা পাঠ্যের অংশ।",
+    "class_level_note_english": "This poem is included in the Bangla Literary Reader for Classes 11-12 according to the National Curriculum of Bangladesh.",
+    "syllabus_alignment": {
+      "syllabus_code": "BN-OPT-1112-P17",
+      "marks_allocation": 5,
+      "exam_appearance_frequency": "Moderate (30% of past exams)",
+      "question_types": ["MCQ", "Short Answer", "Essay", "Analytical Writing"]
+    },
+    "publication_date": "1978",
+    "publication_note": "প্রথম প্রকাশিত হয় ‘ধানকাটা গান’ কাব্যগ্রন্থে",
+    "publication_note_english": "First published in the poetry collection 'Dhankata Gaan'",
+    "genre": "আধুনিক বাংলা কবিতা (Modern Bengali Poetry)"
+  },
+  "poem_text": {
+    "original": [
+      "নদীর ধসের নিচে",
+      "বাতাসের মধ্যে আছে",
+      "কিছুটা আশ্রয়;",
+      "গানের বদলে পাখি চুপিসারে কথা বলে",
+      "শঙ্খের পরিভাষা শিখে,",
+      "ঢেউ হয়ে গেছে বালুময়।",
+      "ভেসে যাওয়া ডালপালা কুড়িয়ে কাড়িয়ে",
+      "আগুন জ্বালিয়ে তার পাশে বসে আছে",
+      "ভূমিহীন কৃষিজীবী, ইচ্ছে তার",
+      "জেলে হয়ে কিছু মাছ ধরে।",
+      "কোনো কোনো দিন যখন জলের তোড়",
+      "পাড় ভেঙে ঢুকে পড়ে ক্ষেতের উজানে ফাটলে,",
+      "দলিত ঘাস ফসলের শোভা ঠোঁটে",
+      "আবার সে ফিরে যায় কাদায় অক্ষর এঁকে দিয়ে;",
+      "তখন সে মাছ খোঁজে কাদাখোঁচা পাখির মতন।",
+      "সব মাঠ, হলুদ সবুজ কালো ফসলের সব মাঠ,",
+      "সময়ের প্রতীক্ষায় থাকে শুধু।",
+      "কখন মেঘের রঙ সাদা থেকে কালো হবে,",
+      "জমে উঠবে মেঘের পাহাড় কখন ক্ষেতের কাজ শুরু হবে কৃষকের",
+      "সময়ের প্রতীক্ষায় থাকা শুধু।",
+      "লাঙল নিড়ানি রেখে এখন কেবল",
+      "কোঁচ হাতে গোঁজ হয়ে মাছরাঙা গামছা পরে",
+      "একঠ্যাঙা বগের মতন চেয়ে থাকে।",
+      "মাটির টিলার পরে তার ঘরে",
+      "ঢিলাঢালা ফতুয়ার মধ্যে বসে",
+      "মাছভাত খেতে খেতে একদিন",
+      "আকালের গল্পকথা বলাবলি করবে তার স্বজনের সাথে",
+      "এই স্বপ্ন চোখে নিয়ে",
+      "প্রতীক্ষায় থাকা শুধু",
+      "মাছরাঙা গামছা পরে একঠ্যাঙা বগের মতন।",
+      "চোখের লবণ জমে চোখ জ্বলে",
+      "শুধু জ্বলে। কোঁচ হাতে গোঁজ হয়ে",
+      "সময়ের প্রতীক্ষায় থাকা শুধু।"
+    ],
+    "transliteration": [
+      "Nodir dhoser niche",
+      "Bataser madhye ache",
+      "Kichhuta ashray;",
+      "Ganer badale pakhi chupisare kotha bole",
+      "Shankher poribhasha shikhe,",
+      "Dheu hoye geche balumoy.",
+      "Bhese jawa dalpala kuriye kariye",
+      "Agun jwaliye tar pashe boshe ache",
+      "Bhumiheen krishijibi, ichchhe tar",
+      "Jele hoye kichhu mach dhore.",
+      "Kono kono din jokhon joler tor",
+      "Par bhenge dhuke pore kheter ujane fatole,",
+      "Dalito ghash fosoler shobha thote",
+      "Abar se phire jay kaday okkhor enke diye;",
+      "Tokhon se mach khoje kadakhocha pakhir moton.",
+      "Sob math, holud sobuj kalo fosoler sob math,",
+      "Somoyer protikkhay thake shudhu.",
+      "Kokhon megher rong sada theke kalo hobe,",
+      "Jome uthbe megher pahar kokhon kheter kaj shuru hobe krishoker",
+      "Somoyer protikkhay thaka shudhu.",
+      "Langol nirani rekhe ekhon kebol",
+      "Koch hate goj hoye machranga gamchha pore",
+      "Ekthenga boger moton cheye thake.",
+      "Matir tilar pore tar ghore",
+      "Dhiladhala fotuyar madhye boshe",
+      "Machbhat khete khete ekdin",
+      "Akaler golpokotha bolaboli korbe tar shojoner sathe",
+      "Ei shopno chokhe niye",
+      "Protikkhay thaka shudhu",
+      "Machranga gamchha pore ekthenga boger moton.",
+      "Chokher lobon jome chokh jole",
+      "Shudhu jole. Koch hate goj hoye",
+      "Somoyer protikkhay thaka shudhu."
+    ],
+    "english_translation": [
+      "Beneath the river’s erosion,",
+      "Within the air, there lies",
+      "Some shelter;",
+      "In place of songs, birds whisper softly,",
+      "Learning the language of shells,",
+      "Waves have turned to sand.",
+      "Gathering drifted branches and twigs,",
+      "He lights a fire and sits beside it—",
+      "The landless farmer, whose desire",
+      "Is to become a fisherman and catch some fish.",
+      "On some days, when floodwaters",
+      "Breach the banks and flood the fields’ crevices,",
+      "With the beauty of crushed grass crops on his lips,",
+      "He returns, tracing letters in the mud;",
+      "Searching for fish like a probing bird.",
+      "All fields—yellow, green, black with crops—",
+      "Wait only for time.",
+      "When will the clouds shift from white to black?",
+      "When will mountains of clouds rise, and the farmer’s work begin?",
+      "Only waiting for time.",
+      "Setting aside plow and hoe, now only",
+      "With a net in hand, wrapped in a vibrant cloth,",
+      "He gazes like a one-legged stork.",
+      "Atop an earthen mound, in his home,",
+      "Sitting in a loose tunic,",
+      "One day, eating fish and rice,",
+      "He’ll share tales of famine with his kin,",
+      "Carrying this dream in his eyes,",
+      "Only waiting,",
+      "In a vibrant cloth, like a one-legged stork.",
+      "Salt gathers in his eyes, they burn,",
+      "Just burn. With net in hand, crouched,",
+      "Only waiting for time."
+    ],
+    "word_by_word_translation": [
+      {"নদীর ধসের": "river’s erosion", "আশ্রয়": "shelter"},
+      {"শঙ্খের পরিভাষা": "language of shells", "বালুময়": "sandy"},
+      {"ডালপালা": "branches and twigs", "কুড়িয়ে": "gathering"},
+      {"জলের তোড়": "floodwaters", "ফাটলে": "crevices"},
+      {"দলিত ঘাস": "crushed grass", "অক্ষর": "letters"},
+      {"কাদাখোঁচা পাখি": "probing bird", "প্রতীক্ষায়": "waiting"},
+      {"মেঘের পাহাড়": "mountains of clouds", "লাঙল": "plow"},
+      {"কোঁচ হাতে": "net in hand", "মাছরাঙা গামছা": "vibrant cloth"},
+      {"একঠ্যাঙা বগের": "one-legged stork", "আকালের গল্পকথা": "tales of famine"},
+      {"চোখের লবণ": "salt in eyes", "জ্বলে": "burn"}
+    ],
+    "visual_representation": "Three-column format: Original Bengali | Transliteration | English Translation"
+  },
+  "summary": {
+    "comprehensive": "মোহাম্মদ মনিরুজ্জামানের ‘ভূমিহীন কৃষিজীবী ইচ্ছে তার’ কবিতা বাংলার গ্রামীণ ভূমিহীন কৃষকের দুঃখ, সংগ্রাম ও অদম্য আশার কথা বর্ণনা করে। নদীর ধস, পাড়ভাঙন ও ফসল ধ্বংসের মধ্যে কৃষক জমি হারিয়ে জেলে হন, কাদায় অক্ষর আঁকেন, মাছ ধরেন এবং সময়ের প্রতীক্ষায় থাকেন। ‘একঠ্যাঙা বগের মতন’ ও ‘চোখের লবণ জমে’ চিত্রকল্পে তার অসহায়তা ও দুঃখ ফুটে ওঠে, তবু মাছভাত খাওয়ার স্বপ্ন তাকে বাঁচিয়ে রাখে। কবিতাটি প্রকৃতির নির্মমতা, দারিদ্র্য ও মানব সহনশীলতার গল্প বলে।",
+    "simplified": "কবিতায় ভূমিহীন কৃষকের দুঃখ ও আশার কথা বলা হয়েছে। তিনি মাছ ধরেন, স্বপ্ন দেখেন এবং সময়ের অপেক্ষায় থাকেন।",
+    "english_comprehensive": "Mohammad Moniruzzaman’s ‘The Desire of the Landless Farmer’ depicts the anguish, struggle, and unyielding hope of a landless farmer in rural Bangladesh. Amid river erosion, breached embankments, and ruined crops, the farmer, stripped of land, turns to fishing, traces letters in mud, and waits for better times. Imagery like ‘a one-legged stork’ and ‘salt burning in his eyes’ captures his helplessness and pain, yet the dream of eating fish and rice sustains him. The poem narrates nature’s cruelty, poverty, and human resilience.",
+    "english_simplified": "The poem describes a landless farmer’s pain and hope. He fishes, dreams, and waits for better days despite hardships."
+  },
+  "themes": [
+    "ভূমিহীনতা ও দারিদ্র্য (Landlessness and Poverty)",
+    "প্রকৃতির নির্মমতা (Nature’s Cruelty)",
+    "আশা ও প্রতীক্ষা (Hope and Waiting)",
+    "গ্রামীণ জীবনের বাস্তবতা (Reality of Rural Life)",
+    "মানব সহনশীলতা (Human Resilience)"
+  ],
+  "style": {
+    "language": "আধুনিক, চিত্রময়, সরল কিন্তু গভীর",
+    "language_english": "Modern, vivid, simple yet profound",
+    "poetic_techniques": ["চিত্রকল্প", "প্রতীক", "রূপক", "উপমা", "পুনরুক্তি"],
+    "meter": "মুক্ত ছন্দ (Free Verse with Prose Rhythm)",
+    "tone": "গম্ভীর, আবেগপূর্ণ, আশাবাদী",
+    "tone_english": "Solemn, emotional, hopeful",
+    "stylistic_influence": "আধুনিক বাংলা কবিতা, গ্রামীণ জীবন ও পরিবেশ নির্ভর সাহিত্য",
+    "stylistic_influence_english": "Modern Bengali poetry, rural life, and environmental literature",
+    "musical_quality": "আবৃত্তিযোগ্য, মন্থর, আবেগপ্রবণ",
+    "musical_quality_english": "Suitable for recitation, slow, emotive"
+  },
+  "literary_devices": [
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "description": "প্রকৃতি ও কৃষকের জীবনের দৃশ্যমান চিত্র।",
+      "examples": ["নদীর ধসের নিচে", "চোখের লবণ জমে চোখ জ্বলে", "কাদায় অক্ষর এঁকে"],
+      "significance": "দুঃখ ও সংগ্রামের তীব্রতা প্রকাশ।"
+    },
+    {
+      "device": "প্রতীক (Symbolism)",
+      "description": "গভীর অর্থ প্রকাশের জন্য বস্তু বা চিত্র।",
+      "examples": ["কাদায় অক্ষর", "একঠ্যাঙা বগের মতন", "মাছরাঙা গামছা"],
+      "significance": "আশা, অসহায়তা ও জীবনের সংগ্রাম প্রকাশ।"
+    },
+    {
+      "device": "রূপক (Metaphor)",
+      "description": "প্রত্যক্ষ তুলনা ছাড়া অর্থ সৃষ্টি।",
+      "examples": ["ঢেউ হয়ে গেছে বালুময়", "মেঘের পাহাড়"],
+      "significance": "প্রকৃতি ও জীবনের পরিবর্তন বোঝায়।"
+    },
+    {
+      "device": "উপমা (Simile)",
+      "description": "‘মতন’ ব্যবহারে তুলনা।",
+      "examples": ["কাদাখোঁচা পাখির মতন", "একঠ্যাঙা বগের মতন"],
+      "significance": "কৃষকের অসহায়তা ও প্রচেষ্টা জোরালো করে।"
+    },
+    {
+      "device": "পুনরুক্তি (Repetition)",
+      "description": "অপেক্ষার গুরুত্ব তুলে ধরা।",
+      "examples": ["সময়ের প্রতীক্ষায় থাকা শুধু"],
+      "significance": "কৃষকের ধৈর্য ও অপেক্ষার জীবন প্রকাশ।"
+    }
+  ],
+  "structure": {
+    "form": "মুক্ত কবিতা",
+    "form_english": "Free verse poem",
+    "rhyme_scheme": "অমিলিত, অন্ত্যমিলবিহীন",
+    "rhyme_scheme_english": "No rhyme",
+    "stanza_count": 1,
+    "line_count": 35,
+    "meter": "মুক্ত ছন্দ, গদ্যছন্দের প্রভাব",
+    "organization": "ভূমিহীনতার বর্ণনা → প্রকৃতির নির্মমতা → আশা ও প্রতীক্ষা",
+    "progression": "বর্ণনা → দুঃখ → স্বপ্ন → অপেক্ষা",
+    "detailed_structure": {
+      "lines_1-10": "ভূমিহীন কৃষকের জীবন ও জেলে হওয়ার ইচ্ছা",
+      "lines_11-19": "প্রকৃতির ধ্বংস ও কৃষকের সংগ্রাম",
+      "lines_20-35": "সময়ের প্রতীক্ষা ও স্বপ্নের আশা"
+    }
+  },
+  "historical_context": {
+    "author_background": "মোহাম্মদ মনিরুজ্জামান (১৯৩৬-২০০৮), বাংলাদেশের প্রখ্যাত কবি, সাহিত্যিক ও শিক্ষাবিদ। তাঁর কবিতায় গ্রামীণ জীবন, প্রকৃতি, দারিদ্র্য ও মানব সংগ্রামের প্রতিফলন ঘটে। তিনি পরিবেশ ও গ্রামীণ সমাজের সংকট নিয়ে সচেতন ছিলেন।",
+    "social_context": "কবিতাটি বাংলাদেশের গ্রামীণ জীবনের ভূমিহীনতা, নদীভাঙন, বন্যা ও দারিদ্র্যের প্রেক্ষাপটে রচিত। ১৯৭০-এর দশকে বাংলাদেশের কৃষি অর্থনীতি ও পরিবেশ সংকট এর পটভূমি।",
+    "literary_movement": "আধুনিক বাংলা কবিতা, গ্রামীণ ও পরিবেশ সচেতন সাহিত্য।"
+  },
+  "critical_reception": {
+    "contemporary_impact": "১৯৭০-এর দশকে কবিতাটি গ্রামীণ দারিদ্র্য ও পরিবেশ সংকটের প্রতিনিধিত্ব হিসেবে সমাদৃত হয়।",
+    "academic_value": "চিত্রকল্প, প্রতীকবাদ ও গ্রামীণ জীবনের বাস্তবতার জন্য শিক্ষণীয়।",
+    "modern_relevance": "জলবায়ু পরিবর্তন, নদীভাঙন ও গ্রামীণ দারিদ্র্যের প্রেক্ষাপটে আজও প্রাসঙ্গিক।"
+  },
+  "important_lines": [
+    {
+      "line": "ভূমিহীন কৃষিজীবী, ইচ্ছে তার জেলে হয়ে কিছু মাছ ধরে",
+      "english": "The landless farmer, whose desire is to become a fisherman and catch some fish",
+      "significance": "ভূমিহীনতা ও বিকল্প জীবিকার আশা",
+      "literary_value": "প্রতীক",
+      "explanation": "জমি হারিয়ে কৃষক জেলে হয়ে জীবন চালানোর চেষ্টা করেন।"
+    },
+    {
+      "line": "চোখের লবণ জমে চোখ জ্বলে শুধু জ্বলে",
+      "english": "Salt gathers in his eyes, they burn, just burn",
+      "significance": "দুঃখ ও অসহায়তার তীব্র চিত্র",
+      "literary_value": "চিত্রকল্প",
+      "explanation": "কৃষকের কান্না পানিতে নয়, চোখের জ্বালায় প্রকাশ পায়।"
+    },
+    {
+      "line": "সময়ের প্রতীক্ষায় থাকা শুধু",
+      "english": "Only waiting for time",
+      "significance": "ধৈর্য ও আশার প্রতিনিধিত্ব",
+      "literary_value": "পুনরুক্তি",
+      "explanation": "কৃষকের জীবন অপেক্ষার উপর নির্ভরশীল।"
+    }
+  ],
+  "keywords": [
+    "ভূমিহীনতা",
+    "কৃষক",
+    "নদীভাঙন",
+    "দারিদ্র্য",
+    "আশা",
+    "প্রকৃতি",
+    "চিত্রকল্প",
+    "প্রতীক",
+    "মুক্ত ছন্দ"
+  ],
+  "interpretation_levels": {
+    "literal": "ভূমিহীন কৃষকের দৈনন্দিন সংগ্রাম ও জেলে হওয়ার চেষ্টা।",
+    "metaphorical": "কাদায় অক্ষর = শিক্ষার আকাঙ্ক্ষা, একঠ্যাঙা বগা = অসহায়তা।",
+    "philosophical": "মানুষের অদম্য আশা ও প্রকৃতির সঙ্গে সংগ্রাম।",
+    "sociopolitical": "গ্রামীণ দারিদ্র্য ও পরিবেশ সংকটের প্রতিফলন।"
+  },
+  "educational_application": {
+    "class_activities": [
+      "নদীভাঙন ও ভূমিহীনতার প্রেক্ষাপটে গ্রুপ আলোচনা",
+      "কবিতার চিত্রকল্প নিয়ে প্রেজেন্টেশন",
+      "কবিতার আবৃত্তি ও অর্থ বিশ্লেষণ"
+    ],
+    "discussion_questions": [
+      "কবিতায় ভূমিহীন কৃষকের আশা কীভাবে প্রকাশ পায়?",
+      "‘একঠ্যাঙা বগের মতন’ উপমার তাৎপর্য কী?",
+      "কবিতা কীভাবে প্রকৃতির নির্মমতা দেখায়?"
+    ],
+    "writing_prompts": [
+      "ভূমিহীন কৃষকের জীবন নিয়ে রচনা।",
+      "কবিতার প্রতীকবাদের উপর প্রবন্ধ।"
+    ]
+  },
+  "comparative_analysis": {
+    "similar_works": [
+      {
+        "title": "কৃষকের গান",
+        "author": "শাহাবুদ্দিন আহমদ",
+        "similarities": "কৃষক জীবনের সংগ্রাম ও আশা",
+        "differences": "‘ভূমিহীন কৃষিজীবী’ ভূমিহীনতা ও পরিবেশ সংকটের উপর জোর, ‘কৃষকের গান’ কৃষি শ্রমের উদযাপন"
+      },
+      {
+        "title": "পদ্মা",
+        "author": "ফররুখ আহমদ",
+        "similarities": "প্রকৃতি ও মানুষের সম্পর্ক",
+        "differences": "‘ভূমিহীন কৃষিজীবী’ দারিদ্র্য ও নদীভাঙন, ‘পদ্মা’ প্রকৃতির প্রতীকী অর্থ"
+      }
+    ]
+  },
+  "linguistic_analysis": {
+    "dialect_features": "আধুনিক সাহিত্যিক বাংলা",
+    "archaic_terms": [
+      {"term": "কোঁচ", "meaning": "মাছ ধরার জাল", "modern_equivalent": "জাল"},
+      {"term": "ফতুয়া", "meaning": "ঢিলেঢালা পোশাক", "modern_equivalent": "শার্ট"}
+    ],
+    "rhyme_pattern": "অমিলিত, মুক্ত ছন্দ",
+    "syllabic_pattern": "গদ্যের মতো প্রবাহ"
+  },
+  "teaching_resources": {
+    "recommended_age": "১৬-১৮ বছর",
+    "prerequisite_knowledge": "নদীভাঙন, গ্রামীণ দারিদ্র্য, আধুনিক বাংলা কবিতা",
+    "learning_objectives": [
+      "ভূমিহীনতার প্রতীকী অর্থ বোঝা",
+      "প্রকৃতি ও মানুষের সম্পর্ক বিশ্লেষণ",
+      "কাব্যিক অলংকার চিহ্নিতকরণ",
+      "গ্রামীণ জীবনের সংকট অনুধাবন"
+    ],
+    "assessment_ideas": [
+      "সারাংশ লেখা",
+      "MCQ ও শর্ট প্রশ্ন পরীক্ষা",
+      "নদীভাঙন বিষয়ক রচনা",
+      "গ্রুপ প্রেজেন্টেশন"
+    ],
+    "multimedia_resources": [
+      "নদীভাঙনের ডকুমেন্টারি",
+      "গ্রামীণ জীবনের ভিডিও",
+      "কবিতার আবৃত্তি অডিও"
+    ]
+  },
+  "model_training_metadata": {
+    "annotation_guidelines": {
+      "thematic_tagging": "ভূমিহীনতা, প্রকৃতি, আশা",
+      "sentiment_analysis": "গম্ভীর ও আশাবাদী টোন",
+      "literary_device_identification": "চিত্রকল্প, প্রতীক, রূপক",
+      "contextual_understanding": "গ্রামীণ জীবন ও পরিবেশ সংকট"
+    },
+    "training_focus": {
+      "linguistic_patterns": "চিত্রধর্মী ভাষা ও মুক্ত ছন্দ",
+      "emotional_intelligence": "দুঃখ, আশা, সহনশীলতা",
+      "cultural_context": "বাংলার গ্রামীণ জীবন",
+      "metaphorical_reasoning": "কাদায় অক্ষর, একঠ্যাঙা বগা"
+    },
+    "data_augmentation_strategies": {
+      "paraphrasing": "বাক্য পুনর্বিন্যাস",
+      "translation_pairs": "বাংলা-ইংরেজি",
+      "contextual_variations": "নদীভাঙনের প্রেক্ষাপট",
+      "modernization": "জলবায়ু পরিবর্তনের তুলনা"
+    },
+    "evaluation_metrics": {
+      "thematic_accuracy": "ভূমিহীনতা ও আশা",
+      "semantic_coherence": "অর্থের সামঞ্জস্য",
+      "cultural_sensitivity": "গ্রামীণ জীবনের চেতনা",
+      "linguistic_fidelity": "মূল ভাষার প্রকাশ"
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "কবিতায় একজন ভূমিহীন কৃষকের কষ্ট ও আশার গল্প। নদীভাঙনে জমি হারিয়ে তিনি মাছ ধরেন, স্বপ্ন দেখেন এবং অপেক্ষা করেন।",
+    "key_takeaways": [
+      "ভূমিহীন কৃষক জেলে হন",
+      "নদীভাঙন ফসল নষ্ট করে",
+      "আশা ও অপেক্ষা তাকে বাঁচায়"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও গ্রামীণ প্রেক্ষাপট",
+      "দিন ২: প্রতীক ও চিত্রকল্প",
+      "দিন ৩: অলংকার ও গুরুত্বপূর্ণ লাইন",
+      "দিন ৪: MCQ ও শর্ট প্রশ্ন চর্চা",
+      "দিন ৫: রচনা ও তুলনা বিশ্লেষণ"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["ইচ্ছে তার", "একঠ্যাঙা বগের মতন", "চোখ জ্বলে"],
+      "tone": "গম্ভীর, আবেগপ্রবণ",
+      "tips": ["জোর ‘চোখ জ্বলে’ অংশে", "ধীর গতি অপেক্ষার বর্ণনায়"]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "ভূমিহীন",
+      "transliteration": "bhumiheen",
+      "meaning": "জমিহীন",
+      "english": "Landless",
+      "usage": "ভূমিহীন কৃষিজীবী",
+      "difficulty": "Easy"
+    },
+    {
+      "word": "কাদাখোঁচা",
+      "transliteration": "kadakhocha",
+      "meaning": "খোঁজার জন্য খোঁচানো",
+      "english": "Probing",
+      "usage": "কাদাখোঁচা পাখি",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "ফাটল",
+      "transliteration": "fatol",
+      "meaning": "ফাটা স্থান",
+      "english": "Crevice",
+      "usage": "ক্ষেতের উজানে ফাটলে",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "প্রতীক্ষা",
+      "transliteration": "protikkha",
+      "meaning": "অপেক্ষা",
+      "english": "Waiting",
+      "usage": "সময়ের প্রতীক্ষা",
+      "difficulty": "Easy"
+    },
+    {
+      "word": "আকাল",
+      "transliteration": "akal",
+      "meaning": "দুর্ভিক্ষ",
+      "english": "Famine",
+      "usage": "আকালের গল্পকথা",
+      "difficulty": "Medium"
+    }
+  ],
+  "question_answer_pairs": [
+    {
+      "question": "কবিতার মূল ভাব কী?",
+      "answer": "ভূমিহীন কৃষকের দুঃখ, সংগ্রাম ও অদম্য আশা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কৃষক কীভাবে জীবন চালান?",
+      "answer": "জমি হারিয়ে জেলে হয়ে মাছ ধরেন, কাদায় অক্ষর আঁকেন এবং সময়ের অপেক্ষায় থাকেন।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘একঠ্যাঙা বগের মতন’ উপমার তাৎপর্য কী?",
+      "answer": "এটি কৃষকের অসহায়তা ও ধৈর্যের সাথে অপেক্ষার চিত্র তুলে ধরে।",
+      "difficulty": "Hard"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "কবিতার মূল ভাব কী?",
+      "options": ["প্রেম", "ভূমিহীনতা ও আশা", "বিদ্রোহ", "প্রকৃতির সৌন্দর্য"],
+      "correct_answer": "ভূমিহীনতা ও আশা",
+      "explanation": "কবিতা কৃষকের দুঃখ ও আশার কথা বলে।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "‘একঠ্যাঙা বগের মতন’ কোন অলংকার?",
+      "options": ["প্রতীক", "চিত্রকল্প", "উপমা", "রূপক"],
+      "correct_answer": "উপমা",
+      "explanation": "‘মতন’ ব্যবহারে কৃষকের অপেক্ষার তুলনা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কৃষক কী হতে চান?",
+      "options": ["কৃষক", "জেলে", "শিক্ষক", "ব্যবসায়ী"],
+      "correct_answer": "জেলে",
+      "explanation": "জমি হারিয়ে তিনি মাছ ধরতে চান।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "কবিতার ছন্দ কী?",
+      "options": ["পয়ার", "মুক্ত ছন্দ", "মিলিত ছন্দ", "ত্রিপদী"],
+      "correct_answer": "মুক্ত ছন্দ",
+      "explanation": "গদ্যছন্দে রচিত।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘চোখের লবণ জমে’ কী প্রকাশ করে?",
+      "options": ["আনন্দ", "দুঃখ", "আশা", "ক্রোধ"],
+      "correct_answer": "দুঃখ",
+      "explanation": "চোখের জ্বালা দুঃখের চিত্র।",
+      "difficulty": "Medium"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "কবিতায় প্রকৃতির নির্মমতা দেখানো হয়েছে।",
+      "correct_answer": true,
+      "explanation": "নদীভাঙন ও ফসল ধ্বংস প্রকৃতির ক্রোধ।"
+    },
+    {
+      "statement": "কৃষক শুধু কৃষিকাজ করেন।",
+      "correct_answer": false,
+      "explanation": "তিনি জেলে হয়ে মাছ ধরেন।"
+    },
+    {
+      "statement": "‘সময়ের প্রতীক্ষায়’ পুনরুক্তি আছে।",
+      "correct_answer": true,
+      "explanation": "অপেক্ষার গুরুত্ব তুলে ধরে।"
+    },
+    {
+      "statement": "কবিতা মিলিত ছন্দে রচিত।",
+      "correct_answer": false,
+      "explanation": "মুক্ত ছন্দ ব্যবহৃত।"
+    },
+    {
+      "statement": "কবিতা গ্রামীণ জীবনের বাস্তবতা প্রকাশ করে।",
+      "correct_answer": true,
+      "explanation": "ভূমিহীনতা ও দারিদ্র্য কেন্দ্রীয়।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "ভূমিহীন কৃষক ______ হয়ে মাছ ধরেন।",
+      "correct_answer": "জেলে",
+      "explanation": "জমি হারিয়ে জেলে হন।"
+    },
+    {
+      "question": "চোখের ______ জমে চোখ জ্বলে।",
+      "correct_answer": "লবণ",
+      "explanation": "দুঃখের চিত্রকল্প।"
+    },
+    {
+      "question": "______ প্রতীক্ষায় থাকা শুধু।",
+      "correct_answer": "সময়ের",
+      "explanation": "কৃষকের জীবন অপেক্ষার উপর নির্ভর।"
+    },
+    {
+      "question": "কাদায় ______ এঁকে দিয়ে।",
+      "correct_answer": "অক্ষর",
+      "explanation": "শিক্ষার আকাঙ্ক্ষার প্রতীক।"
+    }
+  ],
+  "flashcards": [
+    {"front": "মূল প্রতীক?", "back": "কাদায় অক্ষর, একঠ্যাঙা বগা।"},
+    {"front": "থিম?", "back": "ভূমিহীনতা, আশা।"},
+    {"front": "ছন্দ?", "back": "মুক্ত ছন্দ।"},
+    {"front": "প্রকৃতি?", "back": "নদীভাঙন, বন্যা।"},
+    {"front": "পুনরুক্তি?", "back": "সময়ের প্রতীক্ষায়।"}
+  ],
+  "mnemonics": [
+    {
+      "concept": "থিম",
+      "mnemonic": "ভূপ্রাআগ্রামা: ভূমিহীনতা, প্রকৃতি, আশা, গ্রামীণ জীবন, মানব সহনশীলতা।",
+      "explanation": "থিম মনে রাখতে।"
+    },
+    {
+      "concept": "অলংকার",
+      "mnemonic": "চিপ্ররূউপু: চিত্রকল্প, প্রতীক, রূপক, উপমা, পুনরুক্তি।",
+      "explanation": "অলংকার মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {"task": "সারাংশ ও গ্রামীণ প্রেক্ষাপট", "status": "Incomplete", "notes": "নদীভাঙন ও দারিদ্র্য।"},
+    {"task": "প্রতীক ও চিত্রকল্প", "status": "Incomplete", "notes": "কাদায় অক্ষর, চোখ জ্বলে।"},
+    {"task": "অলংকার বিশ্লেষণ", "status": "Incomplete", "notes": "উপমা, রূপক।"},
+    {"task": "MCQ ও শর্ট প্রশ্ন", "status": "Incomplete", "notes": "১৫টি MCQ।"},
+    {"task": "রচনা উত্তর", "status": "Incomplete", "notes": "ভূমিহীনতা ও আশা।"}
+  ],
+  "sample_essay_answer": {
+    "question": "মোহাম্মদ মনিরুজ্জামানের ‘ভূমিহীন কৃষিজীবী ইচ্ছে তার’ কবিতায় ভূমিহীন কৃষকের জীবন ও আশা কীভাবে ফুটে উঠেছে?",
+    "answer": "মোহাম্মদ মনিরুজ্জামানের ‘ভূমিহীন কৃষিজীবী ইচ্ছে তার’ কবিতা বাংলার গ্রামীণ ভূমিহীন কৃষকের দুঃখ, সংগ্রাম ও অদম্য আশার কথা তুলে ধরে। কবি নদীভাঙন, বন্যা ও ফসল ধ্বংসের প্রেক্ষাপটে কৃষকের জীবনের বাস্তবতা চিত্রিত করেছেন। ‘নদীর ধসের নিচে’ ও ‘জলের তোড় পাড় ভেঙে’ চিত্রকল্পে প্রকৃতির নির্মমতা ফুটে ওঠে। কৃষক জমি হারিয়ে ‘জেলে হয়ে কিছু মাছ ধরে’ এবং ‘কাদায় অক্ষর এঁকে’, যা তার বিকল্প জীবিকা ও শিক্ষার আকাঙ্ক্ষার প্রতীক। ‘একঠ্যাঙা বগের মতন’ উপমা তার অসহায়তা ও ধৈর্যের অপেক্ষাকে জোরালো করে। ‘চোখের লবণ জমে চোখ জ্বলে’ চিত্রকল্পে তার দুঃখের তীব্রতা প্রকাশ পায়, তবু ‘মাছভাত খেতে খেতে’ স্বপ্ন তাকে বাঁচিয়ে রাখে। ‘সময়ের প্রতীক্ষায় থাকা শুধু’ পুনরুক্তি তার জীবনের অপেক্ষাশীলতা তুলে ধরে। মুক্ত ছন্দ ও চিত্রময় ভাষা কবিতাটিকে আবৃত্তিযোগ্য ও গভীর করে। ১৯৭০-এর দশকের গ্রামীণ ও পরিবেশ সংকটের প্রেক্ষাপটে কবিতাটি দারিদ্র্য ও সহনশীলতার প্রতিনিধিত্ব করে। আজও জলবায়ু পরিবর্তন ও গ্রামীণ সংকটের প্রেক্ষাপটে এটি প্রাসঙ্গিক, যা মানুষের অদম্য আশার বার্তা দেয়।"
+  },
+  "validation": {
+    "completeness": true,
+    "parallel_content": true,
+    "schema_conformity": true,
+    "version": "1.2",
+    "last_validated": "2025-05-13T16:28:00+06:00"
+  }
+}

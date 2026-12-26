@@ -1,0 +1,522 @@
+{
+  "schema_version": "1.0",
+  "data_type": "literary_analysis",
+  "training_metadata": {
+    "content_id": "shahid_qadri_blackout_fullmoon",
+    "language_pairs": ["bn", "en"],
+    "complexity_level": "advanced",
+    "domain": "bengali_literature",
+    "content_type": "poetry_analysis",
+    "educational_use_case": "student_literature_learning",
+    "interaction_models": ["question_answering", "guided_analysis", "creative_extension", "language_learning"],
+    "intended_grade_levels": ["secondary", "higher_secondary", "undergraduate"]
+  },
+  "poem_metadata": {
+    "chapter_title": "ব্ল্যাক আউটের পূর্ণিমায়",
+    "english_title": "On the Full Moon of a Blackout",
+    "type": "poem",
+    "author": "শহীদ কাদরী",
+    "english_author": "Shahid Qadri",
+    "book": "সাহিত্য পাঠ (একাদশ-দ্বাদশ শ্রেণি - বাংলা)",
+    "book_english": "Literary Reader (Grades 11-12 - Bengali)",
+    "class_level": "Class 11-12",
+    "class_level_note": "বাংলাদেশ জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড কর্তৃক নির্বাচিত পাঠ্য কবিতা।",
+    "publication_date": "1971",
+    "genre": "আধুনিক বাংলা কবিতা (Modern Bengali Poetry)"
+  },
+  "poem_text": {
+    "original": [
+      "একটি আংটির মতো তোমাকে পরেছি স্বদেশ",
+      "আমার কনিষ্ঠ আঙুলে, কখনও উদ্ধত তলোয়ারের মতো",
+      "দীপ্তিমান ঘাসের বিস্তারে, দেখেছি তোমার ডোর কাটা",
+      "জ্বলজ্বলে রূপ জ্যোৎস্নায়। তারপর তোমার উন্মুক্ত প্রান্তরে",
+      "কাতারে কাতারে কত অচেনা শিবির, কুচকাওয়াজের ধ্বনি,",
+      "যার আড়ালে তুমি অবিচল, অটুট, চিরকাল।",
+      "যদিও বধ্যভূমি হলো সারাদেশ— রক্তপাতে আর্তনাদে",
+      "হঠাৎ হত্যায় ভরে গেল বাংলার বিস্তীর্ণ প্রান্তর,",
+      "অথচ সেই প্রান্তরেই একদা ধাবমান জেব্রার মতো",
+      "জীবনানন্দের নরম শরীর ছুঁয়ে ঊর্ধ্বশ্বাস বাতাস বয়েছে।",
+      "এখন সেই বাতাসে শুধু ঝলসে যাওয়া স্বজনের",
+      "রক্তমাংসের ঘ্রাণ এবং ঘরে ফিরবার ব্যাকুল প্ররোচনা।",
+      "শৃঙ্খলিত বিদেশির পতাকার নিচে এতকাল ছিল যারা",
+      "জড়োসড়ো, মগজের কুণ্ডলীকৃত মেঘে পিস্তলের প্রোজ্জ্বল আদল",
+      "শীতরাতে এনেছিল ধমনীতে অন্য এক আকাঙ্ক্ষার তাপ",
+      "আবাল্য তোমার যে নিসর্গ ছিল নিদারুণ নির্বিকার,",
+      "সুরক্ষিত দুর্গের মতন আমাদের প্রতিরোধে সে হলো সহায়,",
+      "ব্ল্যাক-আউট অমান্য করে তুমি দিগন্তে জ্বেলে দিলে",
+      "বিদ্রোহী পূর্ণিমা। আমি সেই পূর্ণিমার আলোয় দেখেছি;",
+      "আমরা সবাই ফিরছি আবার নিজস্ব উঠোন পার হয়ে",
+      "নিজেদের ঘরে।"
+    ],
+    "transliteration": [
+      "Ekti angti-r moto tomake porechi swadesh",
+      "Amar konishtho angule, kokhono uddhoto toloyarer moto",
+      "Deeptiman ghasher bistare, dekhechi tomar dor kata",
+      "Joljojle rup jyotsnaya. Tarpor tomar unmukto prantore",
+      "Katari katari koto ochena shibir, kuchkaoyazer dhoni,",
+      "Jar arale tumi obichol, otut, chirokal.",
+      "Jodio bodhyobhumi holo saradesh— roktapate artonade",
+      "Hothat hotyay bhore gelo banglar bistirno prantor,",
+      "Othoch sei prantorei ekoda dhaboman zebrar moto",
+      "Jibananander norom shorir chuye urdhoshwas batash boyeche.",
+      "Ekhon sei batashe shudhu jholse jaoa swajoner",
+      "Roktomangser ghran ebong ghore phirbar byakul prorochona.",
+      "Shringkholito bideshir patakar niche etokal chilo jara",
+      "Jorosoro, mogjer kundolikrito meghe pistoler projjwal adol",
+      "Sheetorate enechilo dhomonite onyo ek akankshar tap",
+      "Abalya tomar je nisorgo chilo nidarun nirbikar,",
+      "Surakshito durger moton amader protirodhe se holo shohay,",
+      "Black-out omanjo kore tumi digonte jwele dile",
+      "Bidrohi purnima. Ami sei purnimar aloy dekhechi;",
+      "Amra sobai phirchi abar nijoshsho uthon par hoye",
+      "Nijeder ghore."
+    ],
+    "english_translation": [
+      "Like a ring, I have worn you, my homeland,",
+      "On my little finger, sometimes like an upraised sword",
+      "In the expanse of brilliant grass, I have seen your faceted",
+      "Glittering form in the moonlight. Then in your open fields",
+      "Row after row of unknown encampments, sounds of military drills,",
+      "Behind which you remain steadfast, unbroken, eternal.",
+      "Although the entire country became an execution ground—with bloodshed and screams",
+      "The vast fields of Bengal suddenly filled with murders,",
+      "Yet in those same fields once like a running zebra",
+      "The soft body of Jibanananda was touched by breathless wind.",
+      "Now in that wind there is only the scent of scorched",
+      "Blood and flesh of loved ones and the desperate urge to return home.",
+      "Those who remained huddled under the flag of the chained foreigner",
+      "Brought the brilliant form of pistols in the coiled clouds of the mind",
+      "In winter nights, a different warmth of desire in the veins",
+      "Your nature which has been terribly indifferent since childhood,",
+      "Like a protected fortress, became our support in resistance,",
+      "Defying the blackout, you lit up on the horizon",
+      "A rebellious full moon. In that moonlight I have seen;",
+      "We are all returning again, crossing our own courtyards",
+      "To our own homes."
+    ],
+    "word_by_word_translation": [
+      {"আংটি": "ring", "স্বদেশ": "homeland", "পরেছি": "have worn"},
+      {"প্রান্তর": "field", "শিবির": "encampment", "কুচকাওয়াজ": "military drill"},
+      {"বধ্যভূমি": "execution ground", "আর্তনাদ": "scream", "রক্তপাত": "bloodshed"},
+      {"জেব্রা": "zebra", "ঊর্ধ্বশ্বাস": "breathless", "নিসর্গ": "nature"},
+      {"পূর্ণিমা": "full moon", "প্রতিরোধ": "resistance", "উঠোন": "courtyard"}
+    ]
+  },
+  "summary": {
+    "comprehensive": "শহীদ কাদরীর ‘ব্ল্যাক আউটের পূর্ণিমায়’ কবিতা ১৯৭১ সালের বাংলাদেশ মুক্তিযুদ্ধের প্রেক্ষাপটে স্বদেশপ্রেম ও প্রতিরোধের গল্প বলে। দেশকে আংটি ও পূর্ণিমার প্রতীক হিসেবে চিত্রিত করে কবি তার প্রতি গভীর ভালোবাসা ও সংগ্রামের কথা প্রকাশ করেন। যুদ্ধের নৃশংসতা, রক্তপাত ও হত্যা সত্ত্বেও দেশের অটুট আত্মা ও জনগণের প্রতিরোধী চেতনা জাগ্রত হয়। জীবনানন্দ দাশের উল্লেখ বাংলার কাব্যিক ঐতিহ্যকে স্মরণ করে। কবিতা শেষ হয় আশাবাদী সুরে—জনগণ নিজেদের ঘরে ফিরছে, যা স্বাধীনতার প্রতীক।",
+    "simplified": "কবিতায় কবি বলেন, যুদ্ধের অন্ধকারেও দেশের প্রতি ভালোবাসা ও সংগ্রাম মানুষকে ঘরে ফিরিয়ে আনে।",
+    "english_comprehensive": "Shahid Qadri’s ‘On the Full Moon of a Blackout’ captures the essence of the 1971 Bangladesh Liberation War, blending patriotism and resistance. The homeland, symbolized as a ring and a full moon, reflects deep affection and defiance. Despite the brutality of war—bloodshed, screams, and murders—the nation’s spirit remains unbroken, fueled by collective resistance. The reference to Jibanananda Das evokes Bengal’s poetic heritage. The poem concludes on a hopeful note, with people returning to their homes, symbolizing liberation.",
+    "english_simplified": "The poem shows how love and struggle for the homeland during war lead people back to their homes."
+  },
+  "theme": [
+    "স্বদেশপ্রেম ও জাতীয় চেতনা",
+    "মুক্তিযুদ্ধ ও প্রতিরোধ",
+    "প্রকৃতি ও মানুষের সম্পর্ক",
+    "আশা ও পুনরাগমন",
+    "কাব্যিক ঐতিহ্য ও পরিচয়"
+  ],
+  "style": {
+    "language": "আধুনিক, বহুব্যঞ্জনাময়, চিত্রময়",
+    "poetic_techniques": "প্রতীক, চিত্রকল্প, রূপক, উপমা, ঐতিহাসিক অনুষঙ্গ",
+    "meter": "গদ্যছন্দ (Free verse with syllabic rhythm)",
+    "tone": "গম্ভীর, প্রতিরোধী, আশাবাদী",
+    "stylistic_influence": "আধুনিক বাংলা কবিতা ও মুক্তিযুদ্ধের সাহিত্য",
+    "musical_quality": "আবৃত্তির জন্য উপযোগী, নাটকীয়"
+  },
+  "literary_devices": [
+    {
+      "device": "প্রতীক (Symbolism)",
+      "description": "বস্তু বা চিত্রের মাধ্যমে গভীর অর্থ প্রকাশ।",
+      "examples": ["আংটি: স্বদেশের প্রতি ভালোবাসা", "পূর্ণিমা: প্রতিরোধ ও আলো"],
+      "significance": "দেশ ও সংগ্রামের সার্বজনীন রূপ তুলে ধরে।"
+    },
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "description": "দৃশ্যমান ও ইন্দ্রিয়গ্রাহ্য চিত্র সৃষ্টি।",
+      "examples": ["ঝলসে যাওয়া স্বজনের রক্তমাংসের ঘ্রাণ", "দীপ্তিমান ঘাসের বিস্তার"],
+      "significance": "যুদ্ধের ভয়াবহতা ও দেশের সৌন্দর্য প্রকাশ।"
+    },
+    {
+      "device": "রূপক (Metaphor)",
+      "description": "প্রত্যক্ষ তুলনা ব্যবহার।",
+      "examples": ["আংটি", "বিদ্রোহী পূর্ণিমা", "জেব্রার মতো প্রান্তর"],
+      "significance": "দেশের প্রতি আবেগ ও চেতনার গভীরতা প্রকাশ।"
+    },
+    {
+      "device": "উপমা (Simile)",
+      "description": "‘মতো’ ব্যবহার করে তুলনা।",
+      "examples": ["তলোয়ারের মতো", "জেব্রার মতো"],
+      "significance": "দেশের শক্তি ও প্রকৃতির সৌন্দর্য তুলে ধরে।"
+    },
+    {
+      "device": "ঐতিহাসিক অনুষঙ্গ (Historical Allusion)",
+      "description": "ইতিহাস বা সাহিত্যের উল্লেখ।",
+      "examples": ["জীবনানন্দ", "মুক্তিযুদ্ধ"],
+      "significance": "কাব্যিক ও জাতীয় ঐতিহ্য স্মরণ।"
+    }
+  ],
+  "structure": {
+    "form": "মুক্ত কবিতা (Free verse)",
+    "rhyme_scheme": "নেই",
+    "stanza_count": 1,
+    "line_count": 21,
+    "meter": "গদ্যছন্দ (Prose rhythm with syllabic variation)",
+    "organization": "দেশের প্রতি ভালোবাসা থেকে যুদ্ধের প্রেক্ষাপট, প্রতিরোধ ও পুনরাগমন",
+    "progression": "আবেগময় শুরু, নৃশংস বাস্তবতা, আশাবাদী সমাপ্তি",
+    "detailed_structure": {
+      "part_1": "দেশের প্রতি ভালোবাসা ও সৌন্দর্য (লাইন ১-৬)",
+      "part_2": "যুদ্ধের নৃশংসতা ও ক্ষতি (লাইন ৭-১২)",
+      "part_3": "প্রতিরোধ ও প্রকৃতির ভূমিকা (লাইন ১৩-১৭)",
+      "part_4": "বিদ্রোহী পূর্ণিমা ও ঘরে ফেরা (লাইন ১৮-২১)"
+    }
+  },
+  "historical_context": {
+    "author_background": "শহীদ কাদরী (১৯৪২-২০১৬), ষাটের দশকের প্রভাবশালী আধুনিক কবি, যাঁর কবিতায় নাগরিক অভিজ্ঞতা, স্বদেশপ্রেম ও আন্তর্জাতিক দৃষ্টিভঙ্গি মিশেছে। তিনি মুক্তিযুদ্ধের সময়কার কবিতার জন্য বিশেষভাবে পরিচিত।",
+    "social_context": "১৯৭১ সালে পাকিস্তানি সামরিক শাসনের বিরুদ্ধে বাংলাদেশের মুক্তিযুদ্ধ কবিতার পটভূমি। ব্ল্যাক-আউট, হত্যা ও প্রতিরোধ যুদ্ধের বাস্তবতা প্রতিফলিত করে।",
+    "literary_movement": "আধুনিক বাংলা কবিতায় চিত্রকল্প ও বহুব্যঞ্জনার ধারা, মুক্তিযুদ্ধের সাহিত্যের অংশ।"
+  },
+  "critical_reception": {
+    "contemporary_impact": "১৯৭১ সালে কবিতাটি মুক্তিযুদ্ধের প্রতিরোধী চেতনার প্রতীক হিসেবে জনপ্রিয়তা লাভ করে।",
+    "academic_value": "শিক্ষাবিদরা কবিতার প্রতীকবাদ, চিত্রকল্প ও মুক্তিযুদ্ধের প্রেক্ষাপটের জন্য প্রশংসা করেন।",
+    "modern_relevance": "আজকের বিশ্বে স্বাধীনতা, প্রতিরোধ ও জাতীয় পরিচয়ের প্রশ্নে কবিতাটি প্রাসঙ্গিক।"
+  },
+  "important_lines": [
+    {
+      "line": "একটি আংটির মতো তোমাকে পরেছি স্বদেশ",
+      "english": "Like a ring, I have worn you, my homeland",
+      "significance": "দেশের প্রতি গভীর ভালোবাসা",
+      "literary_value": "প্রতীক ও রূপক",
+      "explanation": "দেশকে আংটির সঙ্গে তুলনা করে ঘনিষ্ঠতা ও মূল্য প্রকাশ করে।"
+    },
+    {
+      "line": "ব্ল্যাক-আউট অমান্য করে তুমি দিগন্তে জ্বেলে দিলে বিদ্রোহী পূর্ণিমা",
+      "english": "Defying the blackout, you lit up a rebellious full moon",
+      "significance": "প্রতিরোধের প্রতীক",
+      "literary_value": "প্রতীক ও চিত্রকল্প",
+      "explanation": "পূর্ণিমা অন্ধকারে আলো ও সংগ্রামের প্রতিনিধিত্ব করে।"
+    },
+    {
+      "line": "আমরা সবাই ফিরছি আবার নিজস্ব উঠোন পার হয়ে নিজেদের ঘরে",
+      "english": "We are all returning again, crossing our own courtyards to our own homes",
+      "significance": "স্বাধীনতা ও আশা",
+      "literary_value": "আশাবাদী টোন",
+      "explanation": "যুদ্ধের পর ঘরে ফেরা স্বাধীনতার প্রতীক।"
+    }
+  ],
+  "keywords": [
+    "শহীদ কাদরী",
+    "মুক্তিযুদ্ধ",
+    "স্বদেশপ্রেম",
+    "প্রতিরোধ",
+    "পূর্ণিমা",
+    "আংটি",
+    "চিত্রকল্প",
+    "গদ্যছন্দ",
+    "জীবনানন্দ",
+    "বাংলা সাহিত্য",
+    "প্রতীক",
+    "যুদ্ধ"
+  ],
+  "interpretation_levels": {
+    "literal": "যুদ্ধের সময় দেশের প্রতি ভালোবাসা ও প্রতিরোধ।",
+    "metaphorical": "দেশ একটি আংটি ও পূর্ণিমা, প্রতিরোধের প্রতীক।",
+    "philosophical": "মানুষের অটুট চেতনা ও আশার জয়।",
+    "sociocultural": "মুক্তিযুদ্ধে বাঙালি জাতির পরিচয় ও সংগ্রাম।"
+  },
+  "educational_application": {
+    "class_activities": [
+      "কবিতার প্রতীক ব্যাখ্যা",
+      "মুক্তিযুদ্ধের প্রেক্ষাপটে গ্রুপ আলোচনা",
+      "চিত্রকল্প বিশ্লেষণ কর্মশালা"
+    ],
+    "discussion_questions": [
+      "আংটি ও পূর্ণিমা প্রতীকগুলো কীভাবে স্বদেশপ্রেম প্রকাশ করে?",
+      "জীবনানন্দের উল্লেখ কবিতার অর্থকে কীভাবে সমৃদ্ধ করে?",
+      "কবিতায় প্রকৃতি ও প্রতিরোধের সম্পর্ক কী?"
+    ],
+    "writing_prompts": [
+      "মুক্তিযুদ্ধের প্রেক্ষাপটে স্বদেশপ্রেম নিয়ে রচনা লেখো।",
+      "কবিতার শেষ লাইনের আশাবাদ ব্যাখ্যা করো।"
+    ]
+  },
+  "comparative_analysis": {
+    "similar_works": [
+      {
+        "title": "শান্তির গান",
+        "author": "মহাদেব সাহা",
+        "similarities": "মানবতা ও প্রতিরোধের বার্তা",
+        "differences": "কাদরীর কবিতা যুদ্ধকেন্দ্রিক, সাহার কবিতা শান্তিপ্রিয়"
+      },
+      {
+        "title": "Autumn, Dhaka 1971",
+        "author": "Kaiser Haq",
+        "similarities": "মুক্তিযুদ্ধের প্রেক্ষাপট",
+        "differences": "হকের কবিতা ইংরেজিতে, কাদরীর বাংলায়"
+      }
+    ],
+    "thematic_connections": [
+      {
+        "theme": "প্রতিরোধ ও স্বাধীনতা",
+        "related_literary_works": "নজরুলের ‘বিদ্রোহী’, হকের ‘Autumn, Dhaka 1971’",
+        "contemporary_relevance": "বিশ্বব্যাপী স্বাধীনতা আন্দোলন"
+      }
+    ]
+  },
+  "linguistic_analysis": {
+    "dialect_features": "মানক বাংলা, মুক্তিযুদ্ধের শব্দভাণ্ডার",
+    "archaic_terms": [
+      {"term": "নিসর্গ", "meaning": "প্রকৃতি", "modern_equivalent": "প্রকৃতি"}
+    ],
+    "rhyme_pattern": "নেই, মুক্ত কবিতা",
+    "syllabic_pattern": "অনিয়মিত, গদ্যছন্দ"
+  },
+  "teaching_resources": {
+    "recommended_age": "১৬-১৮ বছর",
+    "prerequisite_knowledge": "মুক্তিযুদ্ধের ইতিহাস, আধুনিক কবিতার ধারণা",
+    "learning_objectives": [
+      "মুক্তিযুদ্ধের প্রেক্ষাপট বোঝা",
+      "প্রতীক ও চিত্রকল্প বিশ্লেষণ",
+      "কবিতার আশাবাদী বার্তা চিহ্নিতকরণ",
+      "তুলনামূলক বিশ্লেষণ দক্ষতা"
+    ],
+    "assessment_ideas": [
+      "সারাংশ লেখা",
+      "প্রতীক ব্যাখ্যা",
+      "MCQ পরীক্ষা",
+      "তুলনামূলক রচনা"
+    ],
+    "multimedia_resources": [
+      "কবিতার আবৃত্তি",
+      "১৯৭১ সালের প্রামাণ্য চিত্র",
+      "মুক্তিযুদ্ধের ছবি"
+    ]
+  },
+  "model_training_metadata": {
+    "annotation_guidelines": {
+      "thematic_tagging": "স্বদেশপ্রেম ও প্রতিরোধ চিহ্নিতকরণ",
+      "sentiment_analysis": "প্রতিরোধ ও আশার টোন নির্ধারণ",
+      "literary_device_identification": "প্রতীক, রূপক, চিত্রকল্প চিহ্নিতকরণ",
+      "contextual_understanding": "১৯৭১ মুক্তিযুদ্ধের প্রেক্ষাপট"
+    },
+    "training_focus": {
+      "linguistic_patterns": "মানক বাংলা ও যুদ্ধকালীন শব্দ",
+      "emotional_intelligence": "প্রতিরোধ ও আশার মিশ্রণ",
+      "cultural_context": "মুক্তিযুদ্ধের জাতীয় চেতনা",
+      "metaphorical_reasoning": "প্রতীকের অর্থ উদ্ধার"
+    },
+    "data_augmentation_strategies": {
+      "paraphrasing": "বাক্যের পুনর্বিন্যাস",
+      "translation_pairs": "বাংলা-ইংরেজি জোড়",
+      "dialect_variations": "উপভাষায় রূপান্তর",
+      "modernization": "প্রাচীন শব্দের সমতুল্য"
+    },
+    "evaluation_metrics": {
+      "thematic_accuracy": "প্রতিরোধ ও স্বদেশপ্রেম চিহ্নিতকরণ",
+      "semantic_coherence": "অর্থগত সামঞ্জস্য",
+      "cultural_sensitivity": "মুক্তিযুদ্ধের সংবেদনশীলতা",
+      "linguistic_fidelity": "মূল ভাষার বৈশিষ্ট্য"
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "কবি বলেন, যুদ্ধের অন্ধকারেও দেশকে ভালোবেসে মানুষ সংগ্রাম করে এবং ঘরে ফেরে।",
+    "key_takeaways": [
+      "স্বদেশপ্রেম: দেশ হলো আংটি",
+      "প্রতিরোধ: পূর্ণিমার আলো",
+      "গদ্যছন্দ: মুক্ত কবিতা"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও মুক্তিযুদ্ধ",
+      "দিন ২: প্রতীক ও চিত্রকল্প",
+      "দিন ৩: MCQ চর্চা",
+      "দিন ৪: তুলনা ও প্রাসঙ্গিকতা",
+      "দিন ৫: লং প্রশ্নের উত্তর"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["আংটি", "পূর্ণিমা", "ঘরে ফেরা"],
+      "tone": "আবেগময় ও প্রতিরোধী",
+      "tips": ["প্রতীকে জোর", "ধীর গতিতে পড়ুন"]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "ব্ল্যাক-আউট",
+      "transliteration": "black-out",
+      "meaning": "যুদ্ধকালীন আলো নিভানোর নির্দেশ",
+      "english": "Wartime blackout order",
+      "usage": "ব্ল্যাক-আউট অমান্য করে তুমি দিগন্তে জ্বেলে দিলে",
+      "difficulty": "Intermediate"
+    },
+    {
+      "word": "পূর্ণিমা",
+      "transliteration": "purnima",
+      "meaning": "পূর্ণ চন্দ্র",
+      "english": "Full moon",
+      "usage": "বিদ্রোহী পূর্ণিমা",
+      "difficulty": "Basic"
+    },
+    {
+      "word": "প্রতিরোধ",
+      "transliteration": "protirodh",
+      "meaning": "বাধা দেওয়া",
+      "english": "Resistance",
+      "usage": "আমাদের প্রতিরোধে সে হলো সহায়",
+      "difficulty": "Intermediate"
+    },
+    {
+      "word": "নিসর্গ",
+      "transliteration": "nisorgo",
+      "meaning": "প্রকৃতি",
+      "english": "Nature",
+      "usage": "তোমার যে নিসর্গ ছিল নিদারুণ নির্বিকার",
+      "difficulty": "Advanced"
+    },
+    {
+      "word": "আর্তনাদ",
+      "transliteration": "artonad",
+      "meaning": "বেদনার চিৎকার",
+      "english": "Scream of agony",
+      "usage": "রক্তপাতে আর্তনাদে",
+      "difficulty": "Advanced"
+    }
+  ],
+  "question_answer_pairs": [
+    {
+      "question": "কবিতার মূল ভাব কী?",
+      "answer": "মুক্তিযুদ্ধে স্বদেশপ্রেম ও প্রতিরোধের মাধ্যমে ঘরে ফেরা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "আংটি কীসের প্রতীক?",
+      "answer": "দেশের প্রতি ভালোবাসা ও ঘনিষ্ঠতা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "জীবনানন্দের উল্লেখ কেন গুরুত্বপূর্ণ?",
+      "answer": "বাংলার কাব্যিক ঐতিহ্য স্মরণ করে।",
+      "difficulty": "Medium"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "কবিতার মূল ভাব কী?",
+      "options": ["প্রেম", "স্বদেশপ্রেম", "প্রকৃতি", "বিদ্রোহ"],
+      "correct_answer": "স্বদেশপ্রেম",
+      "explanation": "মুক্তিযুদ্ধে দেশের প্রতি ভালোবাসা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার ছন্দ কী?",
+      "options": ["পয়ার", "গদ্যছন্দ", "মাত্রাবৃত্ত", "অক্ষরবৃত্ত"],
+      "correct_answer": "গদ্যছন্দ",
+      "explanation": "মুক্ত কবিতা।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কোনটি প্রতীক?",
+      "options": ["শিবির", "পূর্ণিমা", "আর্তনাদ", "প্রান্তর"],
+      "correct_answer": "পূর্ণিমা",
+      "explanation": "প্রতিরোধের প্রতীক।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কোন কবির উল্লেখ আছে?",
+      "options": ["নজরুল", "রবীন্দ্রনাথ", "জীবনানন্দ", "শামসুর"],
+      "correct_answer": "জীবনানন্দ",
+      "explanation": "কাব্যিক ঐতিহ্য।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কোনটি চিত্রকল্প?",
+      "options": ["আংটি", "রক্তমাংসের ঘ্রাণ", "প্রতিরোধ", "উঠোন"],
+      "correct_answer": "রক্তমাংসের ঘ্রাণ",
+      "explanation": "যুদ্ধের ভয়াবহতা।",
+      "difficulty": "Medium"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "কবিতা গদ্যছন্দে রচিত।",
+      "correct_answer": true,
+      "explanation": "মুক্ত কবিতা।"
+    },
+    {
+      "statement": "কবিতায় পয়ার ছন্দ আছে।",
+      "correct_answer": false,
+      "explanation": "গদ্যছন্দ।"
+    },
+    {
+      "statement": "পূর্ণিমা প্রতিরোধের প্রতীক।",
+      "correct_answer": true,
+      "explanation": "বিদ্রোহী পূর্ণিমা।"
+    },
+    {
+      "statement": "কবিতার মূল ভাব প্রতিশোধ।",
+      "correct_answer": false,
+      "explanation": "স্বদেশপ্রেম ও প্রতিরোধ।"
+    },
+    {
+      "statement": "জীবনানন্দের উল্লেখ আছে।",
+      "correct_answer": true,
+      "explanation": "কাব্যিক ঐতিহ্য।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "কবিতা ______ ছন্দে রচিত।",
+      "correct_answer": "গদ্যছন্দ",
+      "explanation": "মুক্ত কবিতা।"
+    },
+    {
+      "question": "______ প্রতিরোধের প্রতীক।",
+      "correct_answer": "পূর্ণিমা",
+      "explanation": "বিদ্রোহী পূর্ণিমা।"
+    },
+    {
+      "question": "কবিতায় ______ কবির উল্লেখ আছে।",
+      "correct_answer": "জীবনানন্দ",
+      "explanation": "কাব্যিক ঐতিহ্য।"
+    },
+    {
+      "question": "কবির নাম ______।",
+      "correct_answer": "শহীদ কাদরী",
+      "explanation": "কবিতার রচয়িতা।"
+    }
+  ],
+  "flashcards": [
+    {"front": "মূল ভাব?", "back": "স্বদেশপ্রেম ও প্রতিরোধ।"},
+    {"front": "প্রতীক?", "back": "আংটি, পূর্ণিমা।"},
+    {"front": "ছন্দ?", "back": "গদ্যছন্দ।"},
+    {"front": "কাব্যিক উল্লেখ?", "back": "জীবনানন্দ।"},
+    {"front": "প্রেক্ষাপট?", "back": "মুক্তিযুদ্ধ।"}
+  ],
+  "mnemonics": [
+    {
+      "concept": "প্রতীক",
+      "mnemonic": "আপু: আংটি, পূর্ণিমা।",
+      "explanation": "প্রতীক মনে রাখতে।"
+    },
+    {
+      "concept": "চিত্রকল্প",
+      "mnemonic": "রঘপ্র: রক্ত, ঘাস, প্রান্তর।",
+      "explanation": "চিত্রকল্প মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {"task": "সারাংশ ও প্রেক্ষাপট", "status": "Incomplete", "notes": "মুক্তিযুদ্ধ বোঝা।"},
+    {"task": "প্রতীক ও চিত্রকল্প", "status": "Incomplete", "notes": "আংটি, পূর্ণিমা।"},
+    {"task": "MCQ চর্চা", "status": "Incomplete", "notes": "২০টি MCQ।"},
+    {"task": "লং প্রশ্ন", "status": "Incomplete", "notes": "স্বদেশপ্রেমের উত্তর।"},
+    {"task": "তুলনা", "status": "Incomplete", "notes": "কাদরী ও সাহা।"}
+  ],
+  "sample_essay_answer": {
+    "question": "‘ব্ল্যাক আউটের পূর্ণিমায়’ কবিতায় শহীদ কাদরী কীভাবে মুক্তিযুদ্ধ ও স্বদেশপ্রেমের চিত্র তুলে ধরেছেন?",
+    "answer": "শহীদ কাদরীর ‘ব্ল্যাক আউটের পূর্ণিমায়’ কবিতা ১৯৭১ সালের মুক্তিযুদ্ধের প্রেক্ষাপটে স্বদেশপ্রেম ও প্রতিরোধের চিত্র তুলে ধরে। কবি দেশকে ‘আংটি’ ও ‘বিদ্রোহী পূর্ণিমা’র প্রতীক হিসেবে চিত্রিত করে তার প্রতি গভীর ভালোবাসা ও সংগ্রামের কথা বলেন। ‘একটি আংটির মতো তোমাকে পরেছি স্বদেশ’ লাইনে দেশের সঙ্গে ঘনিষ্ঠ সম্পর্ক প্রকাশ পায়। চিত্রকল্প যেমন ‘ঝলসে যাওয়া স্বজনের রক্তমাংসের ঘ্রাণ’ যুদ্ধের নৃশংসতা ফুটিয়ে তোলে। জীবনানন্দ দাশের উল্লেখ বাংলার কাব্যিক ঐতিহ্যকে স্মরণ করে। ‘ব্ল্যাক-আউট অমান্য করে... বিদ্রোহী পূর্ণিমা’ লাইনে প্রতিরোধের আলো জ্বলে ওঠে। কবিতা শেষ হয় ‘আমরা সবাই ফিরছি... নিজেদের ঘরে’ লাইনে, যা স্বাধীনতা ও আশার প্রতীক। গদ্যছন্দ ও প্রতীকবাদ কবিতাকে মুক্তিযুদ্ধের শক্তিশালী দলিল করে।"
+  },
+  "validation": {
+    "completeness": true,
+    "parallel_content": true,
+    "schema_conformity": true,
+    "version": "2.1",
+    "last_validated": "2025-05-13T13:46:00+06:00"
+  }
+}

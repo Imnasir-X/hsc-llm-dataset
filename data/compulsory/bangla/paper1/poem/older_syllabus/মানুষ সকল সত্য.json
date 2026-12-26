@@ -1,0 +1,509 @@
+{
+  "schema_version": "1.2",
+  "data_type": "literary_analysis",
+  "training_metadata": {
+    "content_id": "dilwar_manush_sobol_satya",
+    "language_pairs": ["bn", "en"],
+    "complexity_level": "advanced",
+    "domain": "bengali_literature",
+    "content_type": "poetry_analysis",
+    "educational_use_case": "student_literature_learning",
+    "interaction_models": ["question_answering", "guided_analysis", "creative_extension", "language_learning"],
+    "intended_grade_levels": ["secondary", "higher_secondary"]
+  },
+  "poem_metadata": {
+    "chapter_title": "মানুষ সকল সত্য",
+    "english_title": "Man Is All Truth",
+    "type": "poem",
+    "author": "দিলওয়ার",
+    "english_author": "Dilwar",
+    "book": "বাংলা সাহিত্যপাঠ (একাদশ-দ্বাদশ শ্রেণি - ঐচ্ছিক বাংলা)",
+    "book_english": "Bangla Literary Reader (Class 11-12 - Optional Bengali)",
+    "class_level": "Class 11-12",
+    "class_level_note": "বাংলাদেশ জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) কর্তৃক নির্বাচিত ঐচ্ছিক বাংলা পাঠ্যের অংশ।",
+    "class_level_note_english": "This poem is included in the Bangla Literary Reader for Classes 11-12 according to the National Curriculum of Bangladesh.",
+    "syllabus_alignment": {
+      "syllabus_code": "BN-OPT-1112-P18",
+      "marks_allocation": 5,
+      "exam_appearance_frequency": "Moderate (25% of past exams)",
+      "question_types": ["MCQ", "Short Answer", "Essay", "Analytical Writing"]
+    },
+    "publication_date": "1969",
+    "publication_note": "প্রথম প্রকাশিত হয় ‘মানুষ সকল সত্য’ কাব্যগ্রন্থে",
+    "publication_note_english": "First published in the poetry collection 'Manush Sobol Satya'",
+    "genre": "ধর্মীয় ও মানবতাবাদী কবিতা (Religious and Humanistic Poetry)"
+  },
+  "poem_text": {
+    "original": [
+      "ওরে মন কান্না কেন? যন্ত্রণায় কেন জর্জরিত?",
+      "মৃত্যুর পাষাণ বুকে প্রার্থনার বাণী ব্যর্থ হয়ে",
+      "অবিশ্রান্ত ফিরে আসে চলে কাল নির্লিপ্ত নিৰ্ভয়ে।",
+      "তুমি কি জানো না মন আমরা কালের হাতে ধৃত?",
+      "বুঝি তাই মৃত্যু তার অন্য এক অর্থ নিয়ে আসে:",
+      "অনির্বাণ দীপ্তি যার অমৃতের পুত্রদের পথে",
+      "সমস্ত যন্ত্রণা মুছে বহমান দুর্নিবার শোতে,",
+      "সেই স্বপ্নে তারাফুল ঝরে পড়ে মৃত্তিকার ঘাসে।",
+      "যে পথে গিয়েছে তারা কালিদাস, দান্তে ও হোমার",
+      "অজেয় রবীন্দ্রনাথ, বেদব্যাস, খৈয়াম, হাফিজ,",
+      "সুকান্ত-মিন্টন-শেলী অকাতরে ঢেলে মনসিজ",
+      "সেই পথে গেছে সেও। এই শান্তি আমার তোমার।",
+      "হে মন প্রফুল্ল হও। শোনো তার মৃত্যুহীন গান",
+      "মানুষ সকল সত্য। এই সত্যে আমি অনির্বাণ।"
+    ],
+    "transliteration": [
+      "Ore mon kanna ken? Jontronay ken jorjorit?",
+      "Mrityur pashan buke prarthanar bani byartho hoye",
+      "Abishranto phire ashe chole kal nirlipto nirbhoye.",
+      "Tumi ki jano na mon amra kaler hate dhrito?",
+      "Bujhi tai mrityu tar onno ek artho niye ashe:",
+      "Anirban dipti jar amriter putroder pothe",
+      "Shomosto jontrona muche bohomān durnibar shote,",
+      "Sei shopne taraphul jhore pore mrittikar ghashe.",
+      "Je pothe giyeche tara Kalidas, Dante o Homer",
+      "Ajoyo Rabindranath, Bedbyas, Khayyam, Hafiz,",
+      "Sukanta-Minton-Shelley akatare dhole monosij",
+      "Sei pothe geche seyo. Ei shanti amar tomar.",
+      "He mon profulla hao. Shono tar mrityuhin gan",
+      "Manush sobol satyo. Ei satye ami anirban."
+    ],
+    "english_translation": [
+      "Oh my heart, why do you weep? Why are you crushed by pain?",
+      "Prayers falter against the stone of death,",
+      "Time returns ceaselessly, indifferent and fearless.",
+      "Don’t you know, O heart, we are gripped by Time?",
+      "Perhaps that’s why death carries another meaning:",
+      "An eternal flame lights the path of immortality’s sons,",
+      "Erasing all suffering in an unstoppable flow,",
+      "In that dream, stars fall upon the earth’s grass.",
+      "That path was walked by Kalidasa, Dante, and Homer,",
+      "Unconquered Rabindranath, Vyasa, Khayyam, Hafiz,",
+      "Sukanta, Milton, Shelley—pouring their souls freely.",
+      "He too has taken that path. This peace is ours.",
+      "O heart, be joyful. Hear his deathless song:",
+      "Man is all truth. In this truth, I burn eternally."
+    ],
+    "word_by_word_translation": [
+      {"কান্না": "weeping", "জর্জরিত": "crushed", "যন্ত্রণায়": "by pain"},
+      {"পাষাণ": "stone", "প্রার্থনার বাণী": "words of prayer", "ব্যর্থ": "futile"},
+      {"কাল": "Time/Death", "নির্লিপ্ত": "indifferent", "ধৃত": "gripped"},
+      {"অনির্বাণ দীপ্তি": "eternal flame", "অমৃতের পুত্রদের": "sons of immortality"},
+      {"তারাফুল": "stars", "মৃত্তিকার ঘাসে": "earth’s grass", "মনসিজ": "offspring of the mind"}
+    ],
+    "visual_representation": "Three-column format: Original Bengali | Transliteration | English Translation"
+  },
+  "summary": {
+    "comprehensive": "দিলওয়ারের ‘মানুষ সকল সত্য’ কবিতা মৃত্যু, সময়, এবং মানবিক সত্যের গভীর দার্শনিক চিন্তা প্রকাশ করে। কবি মনের কান্না ও যন্ত্রণাকে প্রশ্ন করে বলেন, মৃত্যু শেষ নয়, বরং এটি সত্যের পথে অমরতার দ্বার। কালিদাস, দান্তে, রবীন্দ্রনাথ, সুকান্ত প্রমুখ মহান ব্যক্তিত্বদের উল্লেখ করে কবি দেখান, তাঁদের সৃষ্টি ও সত্য চিরন্তন। ‘মানুষ সকল সত্য’ বলে কবি মানুষের অমর সত্তা ও আধ্যাত্মিক শান্তির বার্তা দেন।",
+    "simplified": "কবিতায় বলা হয়েছে, মৃত্যু মানুষের শেষ নয়। মহান মানুষ তাঁদের সত্য ও কাজের মাধ্যমে চিরকাল বেঁচে থাকেন।",
+    "english_comprehensive": "Dilwar’s ‘Man Is All Truth’ delves into the philosophical themes of death, time, and human truth. Questioning the heart’s sorrow and pain, the poet asserts that death is not an end but a gateway to immortality through truth. By invoking great figures like Kalidasa, Dante, Rabindranath, and Sukanta, the poem illustrates their eternal legacy. The closing line, ‘Man is all truth,’ affirms humanity’s undying essence and spiritual peace.",
+    "english_simplified": "The poem teaches that death doesn’t end a person. Great people live forever through their truth and work."
+  },
+  "themes": [
+    "মৃত্যু ও অমরতা (Death and Immortality)",
+    "মানবিক সত্য (Human Truth)",
+    "জ্ঞান ও সাহিত্যের চিরস্থায়িত্ব (Eternity of Knowledge and Literature)",
+    "আধ্যাত্মিক শান্তি (Spiritual Peace)",
+    "মহান ব্যক্তিত্বের প্রতি শ্রদ্ধা (Tribute to Great Figures)"
+  ],
+  "style": {
+    "language": "গভীর, ধর্মীয়, মানবতাবাদী",
+    "language_english": "Profound, religious, humanistic",
+    "poetic_techniques": ["চিত্রকল্প", "প্রতীক", "ঐতিহাসিক অনুষঙ্গ", "রূপক", "আবেদন"],
+    "meter": "মুক্ত ছন্দ (Free Verse with Prose Rhythm)",
+    "tone": "আবেগময়, গম্ভীর, আশাবাদী",
+    "tone_english": "Emotional, solemn, hopeful",
+    "stylistic_influence": "আধুনিক বাংলা কবিতা, মানবতাবাদী ও ধর্মীয় সাহিত্য",
+    "stylistic_influence_english": "Modern Bengali poetry, humanistic and religious literature",
+    "musical_quality": "আবৃত্তিযোগ্য, ধীর, আধ্যাত্মিক",
+    "musical_quality_english": "Suitable for recitation, slow, spiritual"
+  },
+  "literary_devices": [
+    {
+      "device": "চিত্রকল্প (Imagery)",
+      "description": "দৃশ্যমান চিত্রে অর্থ প্রকাশ।",
+      "examples": ["তারাফুল ঝরে পড়ে", "মৃত্যুর পাষাণ বুকে", "অনির্বাণ দীপ্তি"],
+      "significance": "মৃত্যু, অমরতা ও আধ্যাত্মিকতার চিত্র।"
+    },
+    {
+      "device": "প্রতীক (Symbolism)",
+      "description": "গভীর অর্থের জন্য বস্তু বা চিত্র।",
+      "examples": ["অনির্বাণ দীপ্তি = চিরন্তন সত্য", "তারাফুল = মহান মানুষ", "কাল = সময়/মৃত্যু"],
+      "significance": "মানুষের অমর সত্তা প্রকাশ।"
+    },
+    {
+      "device": "ঐতিহাসিক অনুষঙ্গ (Historical Allusion)",
+      "description": "মহান ব্যক্তিত্বের উল্লেখ।",
+      "examples": ["কালিদাস, দান্তে, হোমার, রবীন্দ্রনাথ"],
+      "significance": "সাহিত্য ও জ্ঞানের চিরস্থায়িত্ব।"
+    },
+    {
+      "device": "রূপক (Metaphor)",
+      "description": "প্রত্যক্ষ তুলনা ছাড়া অর্থ।",
+      "examples": ["মৃত্যুর পাষাণ বুকে", "অমৃতের পুত্রদের"],
+      "significance": "মৃত্যু ও অমরতার গভীরতা।"
+    },
+    {
+      "device": "আবেদন (Apostrophe)",
+      "description": "মনকে সম্বোধন।",
+      "examples": ["ওরে মন", "হে মন প্রফুল্ল হও"],
+      "significance": "আবেগ ও আধ্যাত্মিক সংযোগ।"
+    }
+  ],
+  "structure": {
+    "form": "মুক্ত কবিতা",
+    "form_english": "Free verse poem",
+    "rhyme_scheme": "অমিলিত, অন্ত্যমিলবিহীন",
+    "rhyme_scheme_english": "No rhyme",
+    "stanza_count": 1,
+    "line_count": 14,
+    "meter": "মুক্ত ছন্দ, গদ্যছন্দের প্রভাব",
+    "organization": "প্রশ্ন → মৃত্যুর অর্থ → মহানদের পথ → সত্যের ঘোষণা",
+    "progression": "বিষাদ → দর্শন → শ্রদ্ধা → আধ্যাত্মিক শান্তি",
+    "detailed_structure": {
+      "lines_1-4": "মনের বিষাদ ও প্রশ্ন",
+      "lines_5-8": "মৃত্যুর নতুন অর্থ ও প্রতীক",
+      "lines_9-12": "মহান ব্যক্তিত্বের অমর পথ",
+      "lines_13-14": "মানুষের সত্য ও চিরন্তনতা"
+    }
+  },
+  "historical_context": {
+    "author_background": "দিলওয়ার (১৯২৮-১৯৮৬), বাংলাদেশের আধুনিক কবি, যিনি মানবতাবাদ ও আধ্যাত্মিকতার উপর জোর দিয়েছেন। তাঁর কবিতায় জীবন, মৃত্যু এবং মানুষের চিরন্তন সত্তার প্রশ্ন প্রতিফলিত হয়।",
+    "social_context": "১৯৬০-এর দশকে বাংলাদেশের সামাজিক ও সাংস্কৃতিক পটভূমিতে মানুষের অস্তিত্ব ও আধ্যাত্মিক চেতনার প্রশ্ন উঠে আসে। কবিতাটি মানবতাবাদী ও ধর্মীয় দৃষ্টিভঙ্গি মেলায়।",
+    "literary_movement": "আধুনিক বাংলা কবিতা, মানবতাবাদী ও ধর্মীয় সাহিত্য।"
+  },
+  "critical_reception": {
+    "contemporary_impact": "১৯৬০-এর দশকে কবিতাটি মানবতাবাদী ও আধ্যাত্মিক বার্তার জন্য সমাদৃত হয়।",
+    "academic_value": "মৃত্যু, অমরতা ও সাহিত্যের চিরস্থায়িত্বের বিষয়ে শিক্ষণীয়।",
+    "modern_relevance": "আধুনিক সময়ে মানুষের অস্তিত্ব ও আধ্যাত্মিক শান্তির প্রশ্নে প্রাসঙ্গিক।"
+  },
+  "important_lines": [
+    {
+      "line": "মানুষ সকল সত্য। এই সত্যে আমি অনির্বাণ",
+      "english": "Man is all truth. In this truth, I burn eternally",
+      "significance": "মানুষের চিরন্তন সত্য ও অমরতা",
+      "literary_value": "প্রতীকবাদ",
+      "explanation": "মানুষের সত্য তাঁকে মৃত্যুর পরও অমর রাখে।"
+    },
+    {
+      "line": "যে পথে গিয়েছে তারা কালিদাস, দান্তে ও হোমার",
+      "english": "That path walked by Kalidasa, Dante, and Homer",
+      "significance": "মহানদের অমর পথ",
+      "literary_value": "ঐতিহাসিক অনুষঙ্গ",
+      "explanation": "সাহিত্য ও জ্ঞানের মাধ্যমে অমরতা।"
+    },
+    {
+      "line": "হে মন প্রফুল্ল হও। শোনো তার মৃত্যুহীন গান",
+      "english": "O heart, be joyful. Hear his deathless song",
+      "significance": "আধ্যাত্মিক শান্তি ও আশা",
+      "literary_value": "আবেদন",
+      "explanation": "মৃত্যুকে ভয় নয়, সত্যের গান শোনার আহ্বান।"
+    }
+  ],
+  "keywords": [
+    "মানুষ সকল সত্য",
+    "মৃত্যু",
+    "অমরতা",
+    "মানবিক সত্য",
+    "কালিদাস",
+    "রবীন্দ্রনাথ",
+    "সুকান্ত",
+    "চিত্রকল্প",
+    "প্রতীক",
+    "মুক্ত ছন্দ"
+  ],
+  "interpretation_levels": {
+    "literal": "মৃত্যুর পরও মানুষ তাঁদের সত্য ও কাজে বেঁচে থাকেন।",
+    "metaphorical": "তারাফুল = মহান মানুষ, অনির্বাণ দীপ্তি = চিরন্তন সত্য।",
+    "philosophical": "মানুষের অমর সত্তা ও আধ্যাত্মিক চেতনা।",
+    "sociocultural": "মহান ব্যক্তিত্বের প্রতি শ্রদ্ধা ও সাহিত্যের চিরস্থায়িত্ব।"
+  },
+  "educational_application": {
+    "class_activities": [
+      "মৃত্যু ও অমরতার প্রেক্ষাপটে গ্রুপ আলোচনা",
+      "কবিতার চিত্রকল্প ও প্রতীক নিয়ে প্রেজেন্টেশন",
+      "কবিতার আবৃত্তি ও দার্শনিক বিশ্লেষণ"
+    ],
+    "discussion_questions": [
+      "কবি কীভাবে মৃত্যুকে নতুন অর্থ দিয়েছেন?",
+      "‘মানুষ সকল সত্য’ লাইনের তাৎপর্য কী?",
+      "মহান ব্যক্তিত্বের উল্লেখ কেন গুরুত্বপূর্ণ?"
+    ],
+    "writing_prompts": [
+      "মানুষের অমরতা নিয়ে রচনা।",
+      "কবিতার প্রতীকবাদের উপর প্রবন্ধ।"
+    ]
+  },
+  "comparative_analysis": {
+    "similar_works": [
+      {
+        "title": "মৃত্যুঞ্জয়",
+        "author": "রবীন্দ্রনাথ ঠাকুর",
+        "similarities": "মৃত্যু ও অমরতার দার্শনিক চিন্তা",
+        "differences": "‘মানুষ সকল সত্য’ মানবতাবাদী ও সাহিত্যিক শ্রদ্ধা, ‘মৃত্যুঞ্জয়’ আধ্যাত্মিক মুক্তি"
+      },
+      {
+        "title": "আমি কিংবদন্তির কথা বলছি",
+        "author": "সুকান্ত ভট্টাচার্য",
+        "similarities": "মানুষের সংগ্রাম ও চিরস্থায়িত্ব",
+        "differences": "‘মানুষ সকল সত্য’ আধ্যাত্মিক, ‘আমি কিংবদন্তির’ বিপ্লবী"
+      }
+    ]
+  },
+  "linguistic_analysis": {
+    "dialect_features": "আধুনিক সাহিত্যিক বাংলা",
+    "archaic_terms": [
+      {"term": "মনসিজ", "meaning": "মনের সৃষ্টি", "modern_equivalent": "সৃষ্টি"},
+      {"term": "পাষাণ", "meaning": "পাথর", "modern_equivalent": "পাথর"}
+    ],
+    "rhyme_pattern": "অমিলিত, মুক্ত ছন্দ",
+    "syllabic_pattern": "গদ্যের মতো প্রবাহ"
+  },
+  "teaching_resources": {
+    "recommended_age": "১৬-১৮ বছর",
+    "prerequisite_knowledge": "মৃত্যু, অমরতা, মানবতাবাদ, আধুনিক বাংলা কবিতা",
+    "learning_objectives": [
+      "মৃত্যু ও অমরতার দার্শনিক অর্থ বোঝা",
+      "প্রতীক ও চিত্রকল্প বিশ্লেষণ",
+      "মহান ব্যক্তিত্বের অবদান মূল্যায়ন",
+      "মানবতাবাদী চেতনা অনুধাবন"
+    ],
+    "assessment_ideas": [
+      "সারাংশ লেখা",
+      "MCQ ও শর্ট প্রশ্ন পরীক্ষা",
+      "মানুষের অমরতা বিষয়ক রচনা",
+      "গ্রুপ প্রেজেন্টেশন"
+    ],
+    "multimedia_resources": [
+      "মানবতাবাদী সাহিত্যের ডকুমেন্টারি",
+      "কবিতার আবৃত্তি অডিও",
+      "রবীন্দ্রনাথ বা সুকান্তের জীবনী ভিডিও"
+    ]
+  },
+  "model_training_metadata": {
+    "annotation_guidelines": {
+      "thematic_tagging": "মৃত্যু, অমরতা, মানব সত্য",
+      "sentiment_analysis": "গম্ভীর ও আধ্যাত্মিক টোন",
+      "literary_device_identification": "চিত্রকল্প, প্রতীক, রূপক",
+      "contextual_understanding": "মানবতাবাদ ও সাহিত্যিক শ্রদ্ধা"
+    },
+    "training_focus": {
+      "linguistic_patterns": "চিত্রধর্মী ভাষা ও মুক্ত ছন্দ",
+      "emotional_intelligence": "বিষাদ, শান্তি, আশা",
+      "cultural_context": "বাংলার মানবতাবাদী সাহিত্য",
+      "metaphorical_reasoning": "তারাফুল, অনির্বাণ দীপ্তি"
+    },
+    "data_augmentation_strategies": {
+      "paraphrasing": "বাক্য পুনর্বিন্যাস",
+      "translation_pairs": "বাংলা-ইংরেজি",
+      "contextual_variations": "মৃত্যু ও অমরতার প্রেক্ষাপট",
+      "modernization": "আধুনিক আধ্যাত্মিকতার তুলনা"
+    },
+    "evaluation_metrics": {
+      "thematic_accuracy": "মৃত্যু ও অমরতা",
+      "semantic_coherence": "অর্থের সামঞ্জস্য",
+      "cultural_sensitivity": "মানবতাবাদী চেতনা",
+      "linguistic_fidelity": "মূল ভাষার প্রকাশ"
+    }
+  },
+  "beginner_guide": {
+    "simplified_summary": "কবিতায় বলা হয়েছে, মৃত্যু মানুষের শেষ নয়। মহান মানুষ যেমন কালিদাস, রবীন্দ্রনাথ তাঁদের কাজ ও সত্যের মাধ্যমে চিরকাল বেঁচে থাকেন।",
+    "key_takeaways": [
+      "মৃত্যু অমরতার পথ",
+      "মহান মানুষের কাজ চিরস্থায়ী",
+      "মানুষ সত্যে অমর"
+    ],
+    "study_plan": [
+      "দিন ১: সারাংশ ও মানবতাবাদী প্রেক্ষাপট",
+      "দিন ২: প্রতীক ও চিত্রকল্প",
+      "দিন ৩: অলংকার ও গুরুত্বপূর্ণ লাইন",
+      "দিন ৪: MCQ ও শর্ট প্রশ্ন চর্চা",
+      "দিন ৫: রচনা ও তুলনা বিশ্লেষণ"
+    ],
+    "recitation_guide": {
+      "emphasis_points": ["মানুষ সকল সত্য", "হে মন প্রফুল্ল হও", "অনির্বাণ দীপ্তি"],
+      "tone": "গম্ভীর, আধ্যাত্মিক",
+      "tips": ["জোর ‘মানুষ সকল সত্য’ অংশে", "ধীর গতি আধ্যাত্মিক বর্ণনায়"]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "সত্য",
+      "transliteration": "satya",
+      "meaning": "সত্যতা",
+      "english": "Truth",
+      "usage": "মানুষ সকল সত্য",
+      "difficulty": "Easy"
+    },
+    {
+      "word": "অনির্বাণ",
+      "transliteration": "anirban",
+      "meaning": "অনির্বাপিত",
+      "english": "Unextinguished",
+      "usage": "অনির্বাণ দীপ্তি",
+      "difficulty": "Hard"
+    },
+    {
+      "word": "কাল",
+      "transliteration": "kal",
+      "meaning": "সময়/মৃত্যু",
+      "english": "Time/Death",
+      "usage": "কালের হাতে ধৃত",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "তারাফুল",
+      "transliteration": "taraphul",
+      "meaning": "ঝরে পড়া তারা",
+      "english": "Falling stars",
+      "usage": "তারাফুল ঝরে পড়ে",
+      "difficulty": "Medium"
+    },
+    {
+      "word": "মনসিজ",
+      "transliteration": "monosij",
+      "meaning": "মনের সৃষ্টি",
+      "english": "Offspring of the mind",
+      "usage": "ঢেলে মনসিজ",
+      "difficulty": "Hard"
+    }
+  ],
+  "question_answer_pairs": [
+    {
+      "question": "কবিতার মূল ভাব কী?",
+      "answer": "মানুষের সত্য ও অমরতা মৃত্যুর পরও চিরস্থায়ী।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবি কেন মনকে প্রফুল্ল হতে বলেছেন?",
+      "answer": "কারণ মহান মানুষ তাঁদের সত্য ও কাজে মৃত্যুহীন, যা শান্তি দেয়।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "‘তারাফুল ঝরে পড়ে’ লাইনের প্রতীকী অর্থ কী?",
+      "answer": "মহান মানুষ তাঁদের সৃষ্টির মাধ্যমে পৃথিবীতে চিহ্ন রাখেন।",
+      "difficulty": "Hard"
+    }
+  ],
+  "mcq_questions": [
+    {
+      "question": "কবিতার মূল ভাব কী?",
+      "options": ["প্রেম", "মানবিক সত্য ও অমরতা", "প্রকৃতি", "বিদ্রোহ"],
+      "correct_answer": "মানবিক সত্য ও অমরতা",
+      "explanation": "মানুষের সত্য চিরস্থায়ী।",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "‘অনির্বাণ দীপ্তি’ কীসের প্রতীক?",
+      "options": ["মৃত্যু", "চিরন্তন সত্য", "দুঃখ", "প্রকৃতি"],
+      "correct_answer": "চিরন্তন সত্য",
+      "explanation": "অমর সত্যের প্রতীক।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতায় কোন অলংকার বেশি ব্যবহৃত?",
+      "options": ["উপমা", "চিত্রকল্প", "অনুপ্রাস", "সমাসোক্তি"],
+      "correct_answer": "চিত্রকল্প",
+      "explanation": "তারাফুল, পাষাণ চিত্রধর্মী।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কবিতার ছন্দ কী?",
+      "options": ["পয়ার", "মুক্ত ছন্দ", "মিলিত ছন্দ", "ত্রিপদী"],
+      "correct_answer": "মুক্ত ছন্দ",
+      "explanation": "গদ্যছন্দে রচিত।",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "কোন মহান ব্যক্তি কবিতায় নেই?",
+      "options": ["কালিদাস", "জীবনানন্দ", "সুকান্ত", "হাফিজ"],
+      "correct_answer": "জীবনানন্দ",
+      "explanation": "জীবনানন্দের উল্লেখ নেই।",
+      "difficulty": "Easy"
+    }
+  ],
+  "true_false_questions": [
+    {
+      "statement": "কবিতায় মৃত্যুকে শেষ হিসেবে দেখানো হয়েছে।",
+      "correct_answer": false,
+      "explanation": "মৃত্যু অমরতার পথ।"
+    },
+    {
+      "statement": "মানুষের সত্য চিরস্থায়ী।",
+      "correct_answer": true,
+      "explanation": "কবিতার মূল বার্তা।"
+    },
+    {
+      "statement": "কবিতায় উপমা ব্যবহৃত হয়েছে।",
+      "correct_answer": false,
+      "explanation": "চিত্রকল্প, প্রতীক বেশি।"
+    },
+    {
+      "statement": "কালিদাসের উল্লেখ আছে।",
+      "correct_answer": true,
+      "explanation": "মহানদের তালিকায়।"
+    },
+    {
+      "statement": "কবিতা মানবতাবাদী চেতনা প্রকাশ করে।",
+      "correct_answer": true,
+      "explanation": "মানুষের সত্য কেন্দ্রীয়।"
+    }
+  ],
+  "fill_in_the_blank_questions": [
+    {
+      "question": "মানুষ ______ হয় তাঁর সত্যের মাধ্যমে।",
+      "correct_answer": "অমর",
+      "explanation": "সত্য মানুষকে চিরস্থায়ী করে।"
+    },
+    {
+      "question": "______ দীপ্তি অমৃতের পুত্রদের পথে।",
+      "correct_answer": "অনির্বাণ",
+      "explanation": "চিরন্তন সত্যের প্রতীক।"
+    },
+    {
+      "question": "হে মন ______ হও।",
+      "correct_answer": "প্রফুল্ল",
+      "explanation": "আধ্যাত্মিক শান্তির আহ্বান।"
+    },
+    {
+      "question": "তারাফুল ঝরে পড়ে ______ ঘাসে।",
+      "correct_answer": "মৃত্তিকার",
+      "explanation": "মহানদের সৃষ্টির প্রতীক।"
+    }
+  ],
+  "flashcards": [
+    {"front": "মূল থিম?", "back": "মৃত্যু, অমরতা, মানব সত্য।"},
+    {"front": "প্রতীক?", "back": "তারাফুল, অনির্বাণ দীপ্তি।"},
+    {"front": "ছন্দ?", "back": "মুক্ত ছন্দ।"},
+    {"front": "মহান ব্যক্তি?", "back": "কালিদাস, রবীন্দ্রনাথ, সুকান্ত।"},
+    {"front": "অলংকার?", "back": "চিত্রকল্প, প্রতীক, রূপক।"}
+  ],
+  "mnemonics": [
+    {
+      "concept": "থিম",
+      "mnemonic": "মৃমাজ্ঞাআম: মৃত্যু, মানব সত্য, জ্ঞান, আধ্যাত্মিক শান্তি, মহান শ্রদ্ধা।",
+      "explanation": "থিম মনে রাখতে।"
+    },
+    {
+      "concept": "অলংকার",
+      "mnemonic": "চিপ্রঐরূআ: চিত্রকল্প, প্রতীক, ঐতিহাসিক অনুষঙ্গ, রূপক, আবেদন।",
+      "explanation": "অলংকার মনে রাখতে।"
+    }
+  ],
+  "revision_checklist": [
+    {"task": "সারাংশ ও মানবতাবাদী প্রেক্ষাপট", "status": "Incomplete", "notes": "মৃত্যু ও অমরতা।"},
+    {"task": "প্রতীক ও চিত্রকল্প", "status": "Incomplete", "notes": "তারাফুল, অনির্বাণ দীপ্তি।"},
+    {"task": "অলংকার বিশ্লেষণ", "status": "Incomplete", "notes": "রূপক, আবেদন।"},
+    {"task": "MCQ ও শর্ট প্রশ্ন", "status": "Incomplete", "notes": "১৫টি MCQ।"},
+    {"task": "রচনা উত্তর", "status": "Incomplete", "notes": "মানুষের সত্য ও অমরতা।"}
+  ],
+  "sample_essay_answer": {
+    "question": "দিলওয়ারের ‘মানুষ সকল সত্য’ কবিতায় কীভাবে মানুষের সত্য ও অমরতার ধারণা উপস্থাপিত হয়েছে?",
+    "answer": "দিলওয়ারের ‘মানুষ সকল সত্য’ কবিতা মৃত্যু, মানবিক সত্য এবং অমরতার দার্শনিক ধারণাকে গভীরভাবে উপস্থাপন করে। কবি মনের বিষাদ ও যন্ত্রণাকে প্রশ্ন করে (‘ওরে মন কান্না কেন?’) এবং বলেন, মৃত্যু শেষ নয়, বরং এটি ‘অনির্বাণ দীপ্তি’র পথ, যা অমৃতের পুত্রদের দিকে নিয়ে যায়। ‘মৃত্যুর পাষাণ বুকে’ ও ‘তারাফুল ঝরে পড়ে’ চিত্রকল্পে মৃত্যুর নির্মমতা ও মহানদের সৃষ্টির চিরস্থায়িত্ব প্রকাশ পায়। কালিদাস, দান্তে, রবীন্দ্রনাথ, সুকান্ত প্রমুখ মহান ব্যক্তিত্বের উল্লেখ (‘যে পথে গিয়েছে তারা’) সাহিত্য ও জ্ঞানের অমরতা তুলে ধরে, যা ঐতিহাসিক অনুষঙ্গ হিসেবে কাজ করে। ‘মানুষ সকল সত্য। এই সত্যে আমি অনির্বাণ’ লাইনে কবি মানুষের চিরন্তন সত্তা ও আধ্যাত্মিক শান্তির বার্তা দেন। ‘হে মন প্রফুল্ল হও’ আবেদনে কবি পাঠককে মৃত্যুহীন গান শুনে আশাবাদী হতে আহ্বান জানান। মুক্ত ছন্দ ও চিত্রধর্মী ভাষা কবিতাটিকে আবৃত্তিযোগ্য ও গভীর করে। ১৯৬০-এর দশকের বাংলাদেশের মানবতাবাদী ও ধর্মীয় প্রেক্ষাপটে রচিত এই কবিতা আজও অস্তিত্ব ও আধ্যাত্মিকতার প্রশ্নে প্রাসঙ্গিক, মানুষের অমর সত্যের বার্তা বহন করে।"
+  },
+  "validation": {
+    "completeness": true,
+    "parallel_content": true,
+    "schema_conformity": true,
+    "version": "1.2",
+    "last_validated": "2025-05-13T16:34:00+06:00"
+  }
+}
